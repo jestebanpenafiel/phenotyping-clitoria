@@ -1,0 +1,10 @@
+﻿torch
+torchvision
+timm
+scikit-learn
+easyocr
+opencv-python
+Pillow
+numpy
+tqdm
+ipykernel

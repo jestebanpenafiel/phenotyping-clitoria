@@ -1,0 +1,9 @@
+*.CR3
+*.JPG
+*.jpg
+*.jpeg
+*.png
+data/
+*.pkl
+__pycache__/
+.ipynb_checkpoints/
