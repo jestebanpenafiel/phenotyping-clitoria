@@ -1,0 +1,9 @@
+Esta carpeta NO tiene trabajo pendiente.
+
+Contiene 363 fotos que se tomaron en campo pero nunca se copiaron al
+proyecto (estaban solo en OneDrive). Ya fueron clasificadas por organo
+(191 vainas, 172 hojas) y se les leyo la etiqueta (344 identificadas).
+Estan integradas en metadata/image_metadata.csv con carpeta_origen
+= 'recuperadas'.
+
+El nombre de la carpeta es historico. Ver PROGRESS.md, Fase 4.

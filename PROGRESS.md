@@ -28,7 +28,8 @@ de lectura humana (`ojo`).
 1. **Truncamiento silencioso de accesión.** El OCR leyó `CIAT217O0` (letra O
    por cero) y el regex `CIAT(\d+)` se detuvo en la O, produciendo `CIAT217`
    — un número plausible y por tanto indetectable a posteriori. Corregido
-   capturando el token completo y normalizando O→0, marcando la fila como
+   capturando el token completo y no
+   rmalizando O→0, marcando la fila como
    REVISAR porque la sustitución no es verificable automáticamente.
 
 2. **Falso positivo de parcela introducido por el propio código.** Los
@@ -65,3 +66,110 @@ la misma accesión): las 54 pasaron los tres criterios.
 Cinco accesiones con una sola foto de vaina y ocho con más de cinco sugieren
 error de clasificación por órgano, no pérdida de muestreo. Se verifica
 marcando `hojas` y `flores` y cruzando por accesión.
+
+## Fase 4 — Recuperación de fotos no copiadas
+
+### El hallazgo que invalida la Fase 3
+La tabla de vacíos de muestreo estaba equivocada. 363 fotos tomadas en campo
+nunca se copiaron al proyecto: existían en `D:\OneDrive - CGIAR\FOTOS CLITORIA`
+pero no en el directorio de trabajo. Como el pipeline opera sobre las carpetas
+del proyecto, fueron invisibles desde el inicio.
+
+Se detectaron comparando nombres base de CR3 contra JPG: 2338 CR3 frente a
+1978 JPG. 343 de las 363 faltantes caían en `IMG_8266–8674`, el tramo de los
+surcos 1 a 7, con un bloque de 240 fotos consecutivas sin ninguna conversión.
+
+**Antes:** 49 accesiones con vacíos, 24 sin hoja ni vaina.
+**Después:** 27 con vacíos, 1 sin hoja ni vaina. 109 de 136 completas.
+
+Lección: verificar la integridad del conjunto de datos contra su origen
+**antes** de sacar conclusiones sobre el muestreo. Casi generamos un plan de
+trabajo de campo para material que ya estaba fotografiado.
+
+### Descartado: convertir los CR3
+Se evaluó convertir los RAW con `rawpy`. Se descartó al medir la diferencia
+contra el JPG de cámara: el brillo medio caía a la mitad (167→85, factor ~1.96
+constante en cuatro pruebas). Canon aplica su *picture style* al generar el
+JPG; `rawpy` con parámetros neutros no. Convertir solo las 363 habría creado
+dos poblaciones con procesamiento distinto, y como esas fotos son casi todas
+de los surcos 1 a 7, la diferencia habría quedado **confundida con la posición
+en campo**. Las JPG originales estaban disponibles, así que no hizo falta.
+
+Efecto secundario útil: `rawpy` aplica la orientación EXIF y la cámara no.
+Eso explica el problema de rotación de las primeras sesiones — las fotos
+siempre estuvieron horizontales, pero llevaban una marca EXIF que PIL ignora
+al abrir y otros visores sí aplican.
+
+### El diseño de campo como validación externa
+`SURCO` y `CELDA` del diseño corresponden exactamente al código de parcela de
+la etiqueta (`P1N-surco-celda`). 27 de 27 comprobaciones manuales coinciden.
+Es la primera validación contra una referencia independiente del pipeline.
+
+### Hallazgo: el hueco de flores es contiguo
+Las 10 accesiones sin ninguna flor ocupan posiciones consecutivas en campo,
+del surco 6 celda 2 al surco 7 celda 6 (más `CIAT21698` en 7-6 con 3
+faltantes). Las parcelas inmediatamente anterior y posterior están completas.
+La sesión de flores saltó ese tramo; no es ausencia de floración.
+
+### Bug corregido: fragmentos pegados en el parseo
+`parse_accesion` hacía `texto.replace(" ", "")`, innecesario porque el regex
+ya lleva `\s*`. Al unir fragmentos del OCR con espacio y luego quitarlos,
+pegaba tokens vecinos: `CIAT32155` + `14` (del código de parcela) producía
+`CIAT3215514`. Saltó por tener 7 dígitos, pero `CIAT712` + `2` habría dado
+`CIAT7122` — cuatro dígitos, plausible, indetectable. Tercer bug de la misma
+familia: **el preprocesamiento fabricando datos que el OCR nunca leyó**.
+
+### Bug de diseño: dependencia circular
+La celda de carga leía `image_metadata.csv`, que es la salida de la celda de
+consolidación. Al re-ejecutar en orden, las 1937 filas de los tres órganos se
+releyeron como si fueran solo vainas y el conjunto creció a 3340. Corregido
+leyendo siempre de los `ocr_*.csv` y añadiendo `assert` sobre el número de
+filas y la unicidad de nombres.
+
+### Estado
+2300 fotos, 2241 identificadas (97.4%), 136 accesiones — todas las del diseño.
+109 completas en los tres órganos. Pendientes en
+`results/tables/vacios_muestreo.csv`.
+## Fase 5 — Conjunto balanceado
+
+135 accesiones × 5 hojas × 5 vainas = 1350 filas.
+`CIAT955` excluida: no tiene ninguna foto de hoja ni de vaina.
+
+### Criterio de selección, y el que se descartó
+Primero se probó seleccionar por nitidez (varianza del laplaciano). **Se
+descartó al ver los datos**: el rango entre percentiles 1 y 99 fue de 125 a
+193, un factor de 1.55. Un desenfoque apenas perceptible reduce esa medida
+unas 46 veces, así que un factor 1.55 no es enfoque — es contenido. Lo
+confirmó la comparación por órgano: hojas 161.9 contra vainas 146.5 de
+mediana, con el mismo montaje y enfoque. La métrica mide cantidad de bordes.
+
+Usarla habría seleccionado las hojas con más foliolos y las vainas más
+texturadas: una variable correlacionada con los rasgos morfológicos que se
+van a medir. Sesgo dirigido, peor que elegir al azar.
+
+**Criterio adoptado:** descartar fotos sin ColorChecker (no calibrables) y
+tomar las 5 primeras por orden de captura. Transparente, ligado a una
+necesidad real del análisis, e independiente de la morfología.
+
+### Hallazgo derivado
+La foto con menor "nitidez" (`IMG_8638`, 89 frente a ~148 de sus compañeras)
+no estaba desenfocada: **le faltaba el ColorChecker**. La carta aporta 24
+parches saturados que dominan la varianza del laplaciano.
+
+Eso llevó a un detector específico —número de sectores de tono con píxeles
+saturados— que dio separación total: `IMG_8638` con 3, las otras 1436 entre
+12 y 16. Es la única foto no calibrable del conjunto.
+
+### Duplicación
+4 filas duplicadas (0.30%): `CIAT22450` en vainas, y `CIAT22624`, `CIAT7883`
+y `CIAT9343` en hojas, todas con 4 fotos disponibles. Marcadas con
+`es_duplicado = si` en `conjunto_balanceado.csv` para poder excluirlas en un
+análisis de sensibilidad.
+
+A esta escala el efecto sobre la varianza intra-accesión es despreciable.
+Con proporciones mayores no sería defendible.
+
+### Nada se borró
+La selección es un dato, no una operación sobre archivos. Las 90 fotos
+recortadas siguen en su carpeta y en `image_metadata.csv`. El criterio se
+puede cambiar y volver a correr sin pérdida.
