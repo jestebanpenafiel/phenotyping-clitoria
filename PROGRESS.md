@@ -173,3 +173,69 @@ Con proporciones mayores no sería defendible.
 La selección es un dato, no una operación sobre archivos. Las 90 fotos
 recortadas siguen en su carpeta y en `image_metadata.csv`. El criterio se
 puede cambiar y volver a correr sin pérdida.
+## Fase 6 — Extracción de rasgos de vaina (prototipo)
+
+### Escala: el hallazgo más importante
+La altura de la cámara **varió un 32% entre fotos**. Se detectó porque el
+cuadro de calibración de 1 cm² medía entre 104 y 138 px. Se confirmó que era
+real y no error de detección: la carta de color escala junto con el cuadro
+(razón entre ambos constante al 4.8%, correlación 0.985).
+
+Sin corregir, ese 32% en escala lineal es un **70% en área**, indistinguible
+de variación biológica entre accesiones. El cuadro no es accesorio del
+protocolo: sin él estos datos no permiten comparar tamaños.
+
+Precisión de la escala: 0.4% entre fotos. Sesgo sistemático de 2% entre medir
+el cuadro por √área o por su borde exterior (esquinas redondeadas del papel);
+se usa el borde exterior. **Pendiente:** medir el cuadro con calibrador — si
+es recortado a mano, su error de fabricación puede superar ese 2%.
+
+### Sesgo por curvatura, corregido
+`minAreaRect` sobre una vaina arqueada da un ancho que incluye la flecha del
+arco. Verificado con cintas sintéticas de ancho constante: minRect reporta de
+40 a 119 px según la curvatura; el ancho derivado del esqueleto se mantiene
+entre 39.8 y 42.9.
+
+En los datos reales, la razón minRect/ancho-máximo va de 1.09 en las vainas
+rectas a 1.42 en la más curvada. Como la curvatura varía entre accesiones,
+el sesgo se habría confundido con señal biológica.
+
+Se usan largo del eje medial y ancho medio (área/eje). La curvatura relativa
+pasa a ser un **rasgo fenotípico** propio.
+
+### Forma: Fourier elíptico
+Implementado en `src/features/efourier.py`. Invariancia verificada a escala,
+rotación, traslación y punto de inicio: coeficientes idénticos en las cuatro
+transformaciones. La forma no depende de cómo quedó colocada la vaina.
+
+### Color: alcance real de la calibración
+La carta es CameraTrax 24ColorCard, no X-Rite. `cv2.mcc` asume la X-Rite y
+habría aplicado valores de referencia equivocados de forma silenciosa. Sin
+valores de fábrica **no hay colorimetría absoluta**; se normaliza a una escala
+neutra común usando la fila de grises, ajustando en espacio lineal.
+
+Validación con los 18 parches de color, que no intervienen en el ajuste:
+dE de 2.55 a 1.89 (−25.8%); grises de 2.32 a 0.82 (−64.8%).
+
+**Matiz:** en los parches de color `L*` mejora un 67% pero `a*` empeora
+(0.91→1.27). La corrección de **luminancia** es sólida; la **cromática** es
+marginal. Con 5 grises para 3 rectas y sin anclaje colorimétrico, no da para
+más. La deriva de exposición era el problema serio y queda resuelta.
+
+### Errores de método detectados por el camino
+1. **Detección por saturación, frágil.** Fallaba en las fotos más oscuras
+   (w/h caía de 2.05 a 1.51). Sustituida por detección de regiones planas,
+   estable frente a exposición y que además incluye los grises.
+2. **Intrusos en la rejilla.** La vaina y el cuadro también son planos y
+   entraban como parches falsos. Se filtran por proximidad.
+3. **Emparejamiento geométrico erróneo.** El sentido de las columnas se
+   invertía con la rotación, espejando las filas centrales: se comparaban
+   parches distintos (dE de 16, implausible en photobox). Un resultado previo
+   de −2.9% era espurio. Corregido emparejando por color.
+4. **Cuantización en Lab.** Convertir a uint8 antes de pasar a Lab cuantiza
+   `a*` y `b*` a pasos de 1 unidad, del orden de la dispersión a medir. Se
+   calcula en punto flotante.
+
+### Pendiente
+Validar la calibración sobre las 5 repeticiones de una misma accesión, donde
+toda la variación es técnica más diferencias entre vainas individuales.
