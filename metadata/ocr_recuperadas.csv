@@ -1,0 +1,364 @@
+archivo_original,organo,accesion,parcela,confianza,rotacion_grados,normalizada,alerta,texto_ocr_crudo,estado
+IMG_8209.JPG,hoja,,,0.0,,False,,24ColorCard | TM | Craxcom | Cornera,NO_LEIDO
+IMG_8210.JPG,hoja,,,0.0,,False,,24ColorCard | Craxcom | Cosnero,NO_LEIDO
+IMG_8211.JPG,hoja,,,0.0,,False,,24ColorCard Camera€ratom | TM,NO_LEIDO
+IMG_8212.JPG,hoja,,,0.0,,False,,24ColorCard Casera Cratzom | TM,NO_LEIDO
+IMG_8213.JPG,hoja,,,0.0,,False,,TM | 24ColorCard | ComeroCraxcom,NO_LEIDO
+IMG_8214.JPG,hoja,,,0.0,,False,,TM | 24ColorCard | CobncroCraxcom,NO_LEIDO
+IMG_8215.JPG,vaina,,,0.0,,False,,M | 24ColorCard CamcraCraricom,NO_LEIDO
+IMG_8216.JPG,vaina,,,0.0,,False,,TM | 24ColorCard | ComeroCraxcom,NO_LEIDO
+IMG_8217.JPG,vaina,,,0.0,,False,,24Colorcard Camcra cratzon,NO_LEIDO
+IMG_8224.JPG,hoja,,,0.0,,False,,24ColorCard ComeraCraticom,NO_LEIDO
+IMG_8225.JPG,hoja,,,0.0,,False,,24ColorCard Camera Crascom,NO_LEIDO
+IMG_8226.JPG,hoja,,,0.0,,False,,U | 24ColorCard | CobneroCraecom,NO_LEIDO
+IMG_8227.JPG,hoja,,,0.0,,False,,Ti | 24ColorCard CaseraCraxcom,NO_LEIDO
+IMG_8228.JPG,vaina,,,0.0,,False,,TM | 24ColorCard | CosneroCraxcom,NO_LEIDO
+IMG_8229.JPG,vaina,,,0.0,,False,,TM | 24ColorCard CamcraCraticom,NO_LEIDO
+IMG_8230.JPG,vaina,,,0.0,,False,,S | 24ColorCard CamcraCratcom,NO_LEIDO
+IMG_8231.JPG,vaina,,,0.0,,False,,TM | 24ColorCard CamcraCraticom,NO_LEIDO
+IMG_8267.JPG,hoja,CIAT712,,0.991,180,False,,TM | 24ColorCard CameraCraxcon | CIAT712 | PIN - | 1 | HOJAS | 2/16/2026 | LMF | 1 -,OK
+IMG_8268.JPG,vaina,CIAT712,P1N-1-1,0.961,180,False,,24ColorCard | TM | Craxcom | CIAT712 | PIN_1_1 | HOJAS | 2/16/2026 | LMF | Conera,OK
+IMG_8269.JPG,hoja,CIAT712,P1N-1-1,0.72,180,False,,24ColorCard CaseraCratiom | TM | CIAT712 | PIN-1_1 | HOJAS | 2/16/2026 | LMF,BAJA_CONFIANZA
+IMG_8271.JPG,vaina,CIAT712,P1N-1-1,0.974,180,False,,TM | 24ColorCard CosneraCraticom | CIAT712 | PIN-1_1 | HOJAS | 2/16/2026 | LMF,OK
+IMG_8275.JPG,hoja,CIAT712,P1N-1-1,0.993,180,False,,TM | 24ColorCard CameraCraticom | CIAT712 | PIN-1-1 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8276.JPG,vaina,CIAT712,P1N-1-1,0.996,180,False,,TM | 24ColorCard CamneraCroricom | CIAT712 | P1n_1-1 | HOJAS | 2/16/2026 | LMF ,OK
+IMG_8277.JPG,hoja,CIAT712,P1N-1-1,0.997,180,False,,TM | 24ColorCard CameraCratcom | CIAT712 | Pin-1-1 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8278.JPG,vaina,CIAT712,P1N-1-1,0.875,180,False,,TM | 24ColorCard ComeroCraTiom | CIAT712 | P1N-1-1 | HOJAS | 2/16/2026 | LMF @,OK
+IMG_8279.JPG,hoja,CIAT712,P1N-1-1,0.993,180,False,,WM | 24ColorCard ComeroCraTrom | CIAT712 | PiN_1-1 | HOJAS | LMF @ | 2/16/2026,OK
+IMG_8280.JPG,vaina,CIAT712,P1N-1-1,0.995,180,False,,TM | 24ColorCard ComeraCratiom | CIAT712 | Pin_1-1 | HOJAS | LMF @ | 2/16/2026,OK
+IMG_8281.JPG,vaina,CIAT712,P1N-1-1,0.996,180,False,,TM | 24ColorCard ComneraCraTiom | CIAT712 | Pin-1-1 | HOJAS | LMF @ | 2/16/2026,OK
+IMG_8282.JPG,hoja,CIAT768,P1N-1-2,0.995,180,False,,TM | 24ColorCard CamcraCrarcom | CIAT768 | Pin-1-2 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8283.JPG,vaina,CIAT768,P1N-1-2,0.992,180,False,,TM | 24ColorCard Camcra CraTicom | CIAT768 | Pin_1-2 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8284.JPG,hoja,CIAT768,P1N-1-2,0.994,180,False,,TM | 24ColorCard | ComneraCrascom | CIAT768 | Pin-1-2 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8286.JPG,vaina,CIAT768,P1N-1-2,0.874,180,False,,TM | 24ColorCard | ConeraCroecom | CIAT768 | Pin-1-2 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8287.JPG,hoja,CIAT768,P1N-1-2,0.975,180,False,,TM | 24ColorCard | ComneraCrascom | CIAT768 | PiN-1-2 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8288.JPG,vaina,CIAT768,P1N-1-2,0.743,180,False,,TM | 24ColorCard | ConcraCrascom | CIAT768 | Pin-1-2 | HOJAS | LMF 8 | 2/16/2026,BAJA_CONFIANZA
+IMG_8289.JPG,hoja,CIAT768,P1N-1-2,0.997,180,False,,TM | 24ColorCard | ComcroCroxcom | CIAT768 | Pin-_1-2 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8291.JPG,vaina,CIAT768,P1N-1-2,0.992,180,False,,TM | 24ColorCard | ConeraCrascom | CIAT768 | PIN-1-2 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8293.JPG,hoja,CIAT768,P1N-1-2,0.983,180,False,,TM | 24ColorCard | CamneraCro _com | CIAT768 | Pin-1-2 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8294.JPG,vaina,CIAT768,P1N-1-2,0.996,180,False,,TM | 24ColorCard | ConcraCrascom | CIAT768 | PiN_1-2 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8299.JPG,hoja,CIAT772,P1N-1-3,0.991,180,False,,TM | 24ColorCard ComeraCratiom | CIAT772 | P1n-1-3 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8300.JPG,hoja,CIAT772,P1N-1-3,0.996,180,False,,TM | 24ColorCard | Craxcom | CIAT772 | PIN_1-3 | HOJAS | 2/16/2026 | LMF 8 | Cosnct0,OK
+IMG_8301.JPG,hoja,CIAT772,P1N-1-3,0.997,180,False,,TM | 24ColorCard CameraCraTrom | CIAT772 | P1n_1-3 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8303.JPG,hoja,CIAT772,P1N-1-3,0.998,180,False,,24ColorCard Casera €ratcom | TM | CIAT772 | P1n-1-3 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8304.JPG,hoja,CIAT772,P1N-1-3,0.995,180,False,,24ColorCard CaseraCraticom | TM | CIAT772 | P1n-1-3 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8305.JPG,vaina,CIAT772,P1N-1-3,0.964,180,False,,24ColorCard | Craxcom | CIAT772 | PIN-1-3 | HOJAS | 2/16/2026 | LMF 8 | Coneta,OK
+IMG_8306.JPG,vaina,CIAT772,P1N-1-3,0.997,180,False,,24ColorCard | CraTkom | CIAT772 | Pin_1-3 | HOJAS | 2/16/2026 | LMF 8 | Conet0,OK
+IMG_8307.JPG,vaina,CIAT772,P1N-1-3,0.997,180,False,,24ColorCard Camera CraTicom | TM | CIAT772 | PIN_1-3 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8308.JPG,vaina,CIAT772,P1N-1-3,0.998,180,False,,24ColorCard | TM | Craxcom | CIAT772 | Pin-1-3 | HOJAS | 2/16/2026 | LMF 8 | Concta,OK
+IMG_8309.JPG,vaina,CIAT772,P1N-1-3,0.674,180,False,,24ColorCard | TM | Craxcom | CIAT772 | PIn_1-3 | HOJAS | 2/16/2026 | LMF 8 | Concta,BAJA_CONFIANZA
+IMG_8310.JPG,hoja,CIAT931,P1N-1-4,0.997,180,False,,TM | 24ColorCard Camera | com | CIAT931 | P1N-1-4 | HOJAS | LMF 8 | 2/16/2026 | Cros,OK
+IMG_8311.JPG,hoja,CIAT931,P1N-1-4,0.803,180,False,,TM | 24ColorCard CameraCroTiom | CIAT931 | PIn-1-4 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8312.JPG,hoja,CIAT931,P1N-1-4,0.998,180,False,,TM | 24ColorCard CameraCraTrom | CIAT931 | P1N_1-4 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8313.JPG,hoja,CIAT931,P1N-1-4,0.985,180,False,,TM | 24ColorCard ComeraCraTiom | CIAT931 | P1N-1-4 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8314.JPG,hoja,CIAT931,P1N-1-4,0.996,180,False,,TM | 24ColorCard CameraCraTiom | CIAT931 | P1N_1-4 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8315.JPG,vaina,CIAT931,P1N-1-4,0.966,180,False,,24ColorCard CameraCraticom | CIAT931 | PiN-1-4 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8316.JPG,vaina,CIAT931,P1N-1-4,0.986,180,False,,TM | 24ColorCard ComeraCratrom | CIAT931 | PIN-1-4 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8317.JPG,vaina,CIAT931,P1N-1-4,0.998,180,False,,TM | 24ColorCard CameraCraTiom | CIAT931 | PIN-1-4 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8318.JPG,vaina,CIAT931,,0.902,180,False,,TM | 24ColorCard ComeraCraTiom | CIAT931 | PIN | ~ | 1-4 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8319.JPG,vaina,CIAT931,P1N-1-4,0.89,180,False,,TM | 24ColorCard ComeraCraticom | CIAT931 | PIN-1-4 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8331.JPG,hoja,CIAT956,P1N-1-6,0.611,180,False,,TM | 24ColorCard ComeraCratiom | CIAt956 | PIN-1-6 | HOJAS | 2/16/2026 | LMF 8,BAJA_CONFIANZA
+IMG_8332.JPG,hoja,CIAT956,P1N-1-6,0.863,180,False,,TM | 24ColorCard CameraCratiom | CIAT956 | Pin-1-6 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8334.JPG,hoja,CIAT956,P1N-1-6,0.933,180,False,,TM | 24ColorCard Camera Craticom | CIAT956 | PIN-1-6 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8335.JPG,hoja,CIAT956,P1N-1-6,0.935,180,False,,TM | 24ColorCard | ComncroCraxcom | CIAT956 | P1N-1-6 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8336.JPG,vaina,CIAT956,P1N-1-6,0.989,180,False,,TM | 24ColorCard | ConcraCrax com | CIAT956 | PIN-1-6 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8337.JPG,vaina,CIAT956,P1N-1-6,0.978,180,False,,TM | 24ColorCard | ConeraCraxcom | CIAT956 | PIN-1-6 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8338.JPG,vaina,CIAT956,P1N-1-6,0.585,180,False,,TM | 24ColorCard | ComneraCrax com | CIAT956 | PIN-1-6 | HOJAS | 2/16/2026 | LMF 8,BAJA_CONFIANZA
+IMG_8339.JPG,vaina,CIAT956,P1N-1-6,0.609,180,False,,TM | 24ColorCard | ConcraCrascom | CIAT956 | PIN-1-6 | HOJAS | 2/16/2026 | LMF 8,BAJA_CONFIANZA
+IMG_8340.JPG,vaina,CIAT956,P1N-1-6,0.85,180,False,,TM | 24ColorCard | ComneraCraxcom | CIAT956 | PIN-1-6 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8341.JPG,hoja,CIAT4846,P1N-2-1,0.82,180,False,,TM | 24ColorCard CameraCraTiom | CIAT4846 | PIN-2-1 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8342.JPG,hoja,CIAT4846,P1N-2-1,0.94,180,False,,24ColorCard | Craxcom | CIAT4846 | PIN-2-1 | HOJAS | 2/16/2026 | LMF 8 | TM | Coneto,OK
+IMG_8343.JPG,hoja,CIAT4846,P1N-2-1,0.911,180,False,,24ColorCard | TM | Craxcom | CIAT4846 | PIN-2-1 | HOJAS | 2/16/2026 | LMF 8 | Cosnera,OK
+IMG_8344.JPG,hoja,CIAT4846,P1N-2-1,0.796,180,False,,24ColorCard | Craxcom | TM | CIAT4846 | PIN-2-1 | HOJAS | 2/16/2026 | LMF 8 | Conera,BAJA_CONFIANZA
+IMG_8345.JPG,hoja,CIAT4846,P1N-2-1,0.651,180,False,,24ColorCard | TM | Craxcom | CIAT4846 | PIN-2-1 | HOJAS | 2/16/2026 | LMF 8 | Conera,BAJA_CONFIANZA
+IMG_8346.JPG,vaina,CIAT4846,P1N-2-1,0.967,180,False,,24ColorCard CameraCraticom | CIAT4846 | Pin-2-1 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8347.JPG,vaina,CIAT4846,P1N-2-1,0.942,180,False,,24ColorCard | TM | Craxcom | CIAT4846 | PIN-2-1 | HOJAS | 2/16/2026 | LMF | Coneto,OK
+IMG_8348.JPG,vaina,CIAT4846,P1N-2-1,0.994,180,False,,TM | 24ColorCard CameraCratrom | CIAT4846 | PIN-2-1 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8349.JPG,vaina,CIAT4846,P1N-2-1,0.979,180,False,,TM | 24ColorCard CameraCraTrom | CIAT4846 | PiN-2-1 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8350.JPG,vaina,CIAT4846,P1N-2-1,0.98,180,False,,TM | 24ColorCard | Craxcom | CIAT4846 | P1n-2-1 | HOJAS | 2/16/2026 | LMF 8 | Coneta,OK
+IMG_8351.JPG,vaina,CIAT4846,P1N-2-1,0.995,180,False,,TM | 24ColorCard ComeraCraTKom | CIAT4846 | P1N-2-1 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8352.JPG,hoja,CIAT7469,P1N-2-2,0.995,180,False,,TM | 24ColorCard | Coneraeroxcom | CIAT7469 | PIN-2-2 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8353.JPG,hoja,CIAT7469,P1N-2-2,0.997,180,False,,TM | 24ColorCard CameraCratcom | CIAT7469 | P1N-2-2 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8354.JPG,hoja,CIAT7469,P1N-2-2,0.963,180,False,,TM | 24ColorCard CameraCraTrom | CIAT7469 | PiN-2-2 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8355.JPG,hoja,CIAT7469,P1N-2-2,0.927,180,False,,TM | 24ColorCard Camera Craxcom | CIAT7469 | Pin-2-2 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8356.JPG,hoja,CIAT7469,P1N-2-2,0.988,180,False,,TM | 24ColorCard | Craxcom | CIAT7469 | PiN-2-2 | HOJAS | 2/16/2026 | LMF 8 | Coneta,OK
+IMG_8357.JPG,vaina,CIAT7469,P1N-2-2,0.993,180,False,,TM | 24ColorCard CameraCraTMom | CIAT7469 | P1N-2-2 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8358.JPG,vaina,CIAT7469,P1N-2-2,0.992,180,False,,TM | 24ColorCard ComeraCraticom | CIAT7469 | PiN-2-2 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8359.JPG,vaina,CIAT7469,P1N-2-2,0.992,180,False,,TM | 24ColorCard ComcraCraxcom | CIAT7469 | Pin-2-2 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8360.JPG,vaina,CIAT7469,P1N-2-2,0.991,180,False,,TM | 24ColorCard CameraCrascom | CIAT7469 | Pin-2-2 | HOJAS | 2/16/2026 | LMF @,OK
+IMG_8361.JPG,vaina,CIAT7469,P1N-2-2,0.983,180,False,,TM | 24ColorCard Camero Cra com | CIAT7469 | PiN-2-2 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8362.JPG,vaina,CIAT7469,P1N-2-2,0.994,180,False,,TM | 24ColorCard CameraCraTKom | CIAT7469 | Pin-2-2 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8363.JPG,hoja,CIAT7757,P1N-2-3,0.999,180,False,,24ColorCard CameraCraticom | CIAT7757 | Pin-2-3 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8364.JPG,hoja,CIAT7757,P1N-2-3,0.991,180,False,,24ColorCard CamcraCraticom | TM | CIAT7757 | Pin-2-3 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8365.JPG,hoja,CIAT7757,P1N-2-3,0.996,180,False,,24ColorCard CameraCratiom | CIAT7757 | PiN-2-3 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8366.JPG,hoja,CIAT7757,P1N-2-3,0.991,180,False,,24ColorCard CameraCratiom | CIAT7757 | Pin-2-3 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8367.JPG,hoja,CIAT7757,P1N-2-3,0.993,180,False,,24ColorCard CameraCratiom | CIAT7757 | Pin-2-3 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8368.JPG,vaina,CIAT7757,P1N-2-3,0.93,180,False,,TM | 24ColorCard CamcraCraxcom | CIAT7757 | PIN-2-3 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8369.JPG,vaina,CIAT7757,P1N-2-3,0.987,180,False,,TM | 24ColorCard Comera Craxcom | CIAT7757 | PiN-2-3 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8370.JPG,vaina,CIAT7757,P1N-2-3,0.997,180,False,,TM | 24ColorCard | ComncraCraxcom | CIAT7757 | Pin-2-3 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8371.JPG,vaina,CIAT7757,P1N-2-3,0.998,180,False,,TM | 24ColorCard CameraCrarcom | CIAT7757 | PiN-2-3 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8372.JPG,vaina,CIAT7757,P1N-2-3,0.987,180,False,,TM | 24ColorCard Camcra Craticom | CIAT7757 | PiN-2-3 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8373.JPG,hoja,CIAT9336,P1N-3-3,0.994,180,False,,TM | 24ColorCard | ComneraCrascom | CIAT9336 | PiN-3-3 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8375.JPG,hoja,CIAT9336,P1N-3-3,0.976,180,False,,TM | 24ColorCard CameroCrarcom | CIAT9336 | Pin-3-3 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8376.JPG,hoja,CIAT9336,P1N-3-3,0.984,180,False,,TM | 24ColorCard | Coneracroxcom | CIAT9336 | PiN-3-3 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8377.JPG,hoja,CIAT9336,P1N-3-3,0.955,180,False,,TM | 24ColorCard CamcraCraxcom | CIAT9336 | P1N-3-3 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8378.JPG,hoja,CIAT9336,P1N-3-3,0.995,180,False,,TM | 24ColorCard CamcraCratcom | CIAT9336 | PIN-3-3 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8379.JPG,vaina,CIAT9336,P1N-3-3,0.996,180,False,,TM | 24ColorCard | ConeraCraxcom | CIAT9336 | Pin-3-3 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8380.JPG,vaina,CIAT9336,P1N-3-3,0.991,180,False,,TM | 24ColorCard Camera Cratcom | CIAT9336 | P1N-3-3 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8381.JPG,vaina,CIAT9336,P1N-3-3,0.997,180,False,,TM | 24ColorCard Camcra Craticom | CIAT9336 | PiN-3-3 | HOJAS | LMF 8@ | 2/16/2026,OK
+IMG_8382.JPG,vaina,CIAT9336,P1N-3-3,0.992,180,False,,TM | 24ColorCard CameraCraticom | CIAT9336 | Pin-3-3 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8383.JPG,vaina,CIAT9336,P1N-3-3,0.991,180,False,,TM | 24ColorCard | ComncroCraecom | CIAT9336 | PIN-3-3 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8384.JPG,hoja,CIAT7759,P1N-2-4,0.998,180,False,,24ColorCard Camcra Crasicom | CIAT7759 | Pin_2-4 | HOJAS | LMF | 2/16/2026,OK
+IMG_8385.JPG,hoja,CIAT7759,P1N-2-4,0.997,180,False,,TM | 24ColorCard CameraCraticom | CIAT7759 | P1N-2-4 | HOJAS | 2/16/2026 | LMF,OK
+IMG_8386.JPG,hoja,CIAT7759,P1N-2-4,0.993,180,False,,TM | 24ColorCard CasneraCraticom | CIAT7759 | PIN-2-4 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8387.JPG,hoja,CIAT7759,P1N-2-4,0.997,180,False,,24ColorCard CamcraCraticom | CIAT7759 | Pin-2-4 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8388.JPG,hoja,CIAT7759,P1N-2-4,0.675,180,False,,TM | 24ColorCard | Crazcom | CIAT7759 | Pin-2-4 | HOJAS | 2/16/2026 | LMF 8 | Conct0,BAJA_CONFIANZA
+IMG_8389.JPG,hoja,CIAT7759,P1N-2-4,0.997,180,False,,TM | 24ColorCard CamcraCraxcom | CIAT7759 | PiN-2-4 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8390.JPG,hoja,CIAT7759,P1N-2-4,0.998,180,False,,TM | 24ColorCard | Craxcom | CIAT7759 | PIN-2-4 | HOJAS | 2/16/2026 | LMF | Concta,OK
+IMG_8391.JPG,vaina,CIAT7759,P1N-2-4,0.998,180,False,,24ColorCard Camera Cra icom | TM | CIAT7759 | Pin-2-4 | HOJAS | 2/16/2026 | LMF,OK
+IMG_8392.JPG,vaina,CIAT7759,P1N-2-4,0.993,180,False,,24ColorCard | CraTiom | CIAT7759 | PIN-2-4 | HOJAS | 2/16/2026 | LMF 8 | Concra,OK
+IMG_8393.JPG,vaina,CIAT7759,P1N-2-4,0.995,180,False,,24ColorCard CameraCratr | Tiom | CIAT7759 | PIN-2-4 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8394.JPG,vaina,CIAT7759,P1N-2-4,0.992,180,False,,24ColorCard | Craxcom | CIAT7759 | PIN-2-4 | HOJAS | 2/16/2026 | LMF 8 | Concta,OK
+IMG_8395.JPG,vaina,CIAT7759,P1N-2-4,0.993,180,False,,24ColorCard Camera€raticom | CIAT7759 | PIN-2-4 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8396.JPG,hoja,CIAT7883,P1N-2-5,0.99,180,False,,TM | 24ColorCard | ConcraCrascom | CIAT7883 | Pin-2-5 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8397.JPG,hoja,CIAT7883,P1N-2-5,0.968,180,False,,TM | 24ColorCard | Comera Crancom | CIAT7883 | Pin-2-5 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8398.JPG,hoja,CIAT7883,P1N-2-5,0.981,180,False,,TM | 24ColorCard | CocraCrancom | CIAT7883 | Pin-2-5 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8399.JPG,hoja,CIAT7883,P1N-2-5,0.996,180,False,,TM | 24ColorCard | ComneraCrascom | CIAT7883 | Pin-2-5 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8401.JPG,vaina,CIAT7883,P1N-2-5,0.986,180,False,,TM | 24ColorCard Comera Cratcom | CIAT7883 | Pin-2-5 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8402.JPG,vaina,CIAT7883,P1N-2-5,0.984,180,False,,TM | 24ColorCard | ComneraCrancom | CIAT7883 | PIN-2-5 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8403.JPG,vaina,CIAT7883,P1N-2-5,0.988,180,False,,TM | 24ColorCard | ConcraCrancom | CIAT7883 | PIN-2-5 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8404.JPG,vaina,CIAT7883,P1N-2-5,0.994,180,False,,TM | 24ColorCard Camera Cratcom | CIAT7883 | Pin-2-5 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8405.JPG,vaina,CIAT7883,P1N-2-5,0.982,180,False,,24ColorCard Camcra Cra com | CIAT7883 | Pin-2-5 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8406.JPG,vaina,CIAT7883,P1N-2-5,0.983,180,False,,TM | 24ColorCard Camera Cratcom | CIAT7883 | Pin-2-5 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8408.JPG,hoja,CIAT9134,P1N-2-6,1.0,180,False,,TM | 24ColorCard ComeraCraTiom | CIAT9134 | P1n-2-6 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8409.JPG,hoja,CIAT9134,P1N-2-6,1.0,180,False,,24ColorCard CameraCraTiom | CIAT9134 | P1N-2-6 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8410.JPG,hoja,CIAT9134,P1N-2-6,0.999,180,False,,TM | 24ColorCard CamneraCratrom | CIAT9134 | P1N-2-6 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8411.JPG,hoja,CIAT9134,P1N-2-6,0.999,180,False,,24ColorCard CameraCratrom | CIAT9134 | PIN-2-6 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8412.JPG,hoja,CIAT9134,P1N-2-6,0.999,180,False,,TM | 24ColorCard ComeraCraTiom | CIAT9134 | PIN-2-6 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8413.JPG,vaina,CIAT9134,P1N-2-6,1.0,180,False,,TM | 24ColorCard CameraCraticom | CIAT9134 | PIN-2-6 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8414.JPG,vaina,CIAT9134,P1N-2-6,0.999,180,False,,TM | 24ColorCard ComeraCraTiom | CIAT9134 | PIN-2-6 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8415.JPG,vaina,CIAT9134,P1N-2-6,0.937,180,False,,TM | 24ColorCard CameraCra com | CIAT9134 | PIN-2-6 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8416.JPG,vaina,CIAT9134,P1N-2-6,0.999,180,False,,Tn | 24ColorCard | Craxcom | CIAT9134 | PIN-2-6 | HOJAS | LMF 8 | 2/16/2026 | Conct0,OK
+IMG_8417.JPG,vaina,CIAT9134,P1N-2-6,1.0,180,False,,TM | 24ColorCard | Craxcom | CIAT9134 | PIN-2-6 | HOJAS | LMF 8 | 2/16/2026 | Conct0,OK
+IMG_8418.JPG,vaina,CIAT9134,P1N-2-6,1.0,180,False,,"TM | 24ColorCard CascraCra""com | CIAT9134 | P1N-2-6 | HOJAS | LMF 8 | 2/16/2026",OK
+IMG_8419.JPG,hoja,CIAT9135,P1N-3-1,0.999,180,False,,TM | 24ColorCard Camcra CraTicom | CIAT9135 | Pin-3-1 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8420.JPG,hoja,CIAT9135,P1N-3-1,0.998,180,False,,TM | 24ColorCard CamcraCrarcom | CIAT9135 | Pin-3-1 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8421.JPG,hoja,CIAT9135,P1N-3-1,0.999,180,False,,24ColorCard Camcra Cracom | CIAT9135 | Pin-3-1 | HOJAS | 2/16/2026 | LMF,OK
+IMG_8422.JPG,hoja,CIAT9135,P1N-3-1,0.999,180,False,,TM | 24ColorCard CamcraCratiom | CIAT9135 | PiN-3-1 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8423.JPG,hoja,CIAT9135,P1N-3-1,0.998,180,False,,TM | 24ColorCard CamcraCraticom | CIAT9135 | Pin-3-1 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8424.JPG,vaina,CIAT9135,P1N-3-1,0.999,180,False,,TM | 24ColorCard ComcraCratrom | CIAT9135 | Pin-3-1 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8425.JPG,vaina,CIAT9135,P1N-3-1,0.999,180,False,,TM | 24ColorCard ComcraCraTrom | CIAT9135 | Pin-3-1 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8426.JPG,vaina,CIAT9135,P1N-3-1,0.999,180,False,,TM | 24ColorCard CasneraCraticom | CIAT9135 | Pin-3-1 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8427.JPG,vaina,CIAT9135,P1N-3-1,0.999,180,False,,TM | 24ColorCard CameraCratiom | CIAT9135 | Pin-3-1 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8428.JPG,vaina,CIAT9135,P1N-3-1,0.999,180,False,,TM | 24ColorCard CoseraCraticom | CIAT9135 | Pin-3-1 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8429.JPG,hoja,CIAT9136,P1N-3-2,0.993,180,False,,TM | 24ColorCard CasmncraCraecom | CIAT9136 | PiN-3-2 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8430.JPG,hoja,CIAT9136,P1N-3-2,0.998,180,False,,TM | 24ColorCard ComeraCraticom | CIAT9136 | PIN-3-2 | HOJAS | LMF | 2/16/2026,OK
+IMG_8431.JPG,hoja,CIAT9136,P1N-3-2,0.995,180,False,,TM | 24ColorCard | Craxcom | CIAT9136 | PIN-3-2 | HOJAS | LMF 8 | 2/16/2026 | Conct0,OK
+IMG_8432.JPG,hoja,CIAT9136,P1N-3-2,0.997,180,False,,TM | 24ColorCard | Craxcom | CIAT9136 | P1N-3-2 | HOJAS | LMF 8 | 2/16/2026 | Conct0,OK
+IMG_8433.JPG,hoja,CIAT9136,P1N-3-2,0.998,180,False,,TM | 24ColorCard CameraCraticom | CIAT9136 | PIN-3-2 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8434.JPG,vaina,CIAT9136,P1N-3-2,0.802,180,False,,"TM | 24ColorCard ComcraCrascom | CIAT9136 | PIN-3-2 | HOJAS | 2/16/2026 | LMF""",OK
+IMG_8435.JPG,vaina,CIAT9136,P1N-3-2,0.998,180,False,,24ColorCard Comcra Crascom | CIAT9136 | PIN-3-2 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8436.JPG,vaina,CIAT9136,P1N-3-2,0.998,180,False,,24ColorCard CamcraCrarcom | CIAT9136 | P1N-3-2 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8437.JPG,vaina,CIAT9136,P1N-3-2,0.966,180,False,,TM | 24ColorCard CamcraCrarcom | CIAT9136 | PIN-3-2 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8438.JPG,vaina,CIAT9136,P1N-3-2,0.998,180,False,,TM | 24ColorCard ComeraCraticom | CIAT9136 | P1N-3-2 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8439.JPG,hoja,CIAT9343,P1N-3-4,0.993,180,False,,TM | 24ColorCard | Craxcom | CIAT9343 | PIN-3-4 | HOJAS | 2/16/2026 | LMF 8 | Corncro,OK
+IMG_8441.JPG,hoja,CIAT9343,P1N-3-4,0.987,180,False,,TM | 24ColorCard | CosneroCraxcom | CIAT9343 | PIN-3-4 | HOJAS | 2/16/2026 | LMF,OK
+IMG_8442.JPG,hoja,CIAT9343,P1N-3-4,0.994,180,False,,TM | 24ColorCard CamcraCraTiom | CIAT9343 | PIN-3-4 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8443.JPG,vaina,CIAT9343,P1N-3-4,0.985,180,False,,TM | 24ColorCard Camcra CraTicom | CIAT9343 | PIN-3-4 | HOJAS | 2/16/2026 | LMF,OK
+IMG_8444.JPG,vaina,CIAT9343,P1N-3-4,0.985,180,False,,TM | 24ColorCard CamcraCraTiom | CIAT9343 | PIN-3-4 | HOJAS | 2/16/2026 | LMF,OK
+IMG_8445.JPG,vaina,CIAT9343,P1N-3-4,0.986,180,False,,TM | 24ColorCard Camcra CraTiom | CIAT9343 | PIN-3-4 | HOJAS | 2/16/2026 | LMF,OK
+IMG_8446.JPG,vaina,CIAT9343,P1N-3-4,0.987,180,False,,TM | 24ColorCard CameroCraxcom | CIAT9343 | PIN-3-4 | HOJAS | 2/16/2026 | LMF,OK
+IMG_8447.JPG,vaina,CIAT9343,P1N-3-4,0.984,180,False,,TM | 24ColorCard | ComneraCraxcom | CIAT9343 | PIN-3-4 | HOJAS | 2/16/2026 | LMF,OK
+IMG_8448.JPG,hoja,CIAT9433,P1N-3-6,0.994,180,False,,TM | 24ColorCard | Craxcom | CIAT9433 | P1N-3-6 | HOJAS | LMF 8 | 2/16/2026 | Conct,OK
+IMG_8449.JPG,hoja,CIAT9433,P1N-3-6,0.993,180,False,,TM | 24ColorCard | Craxcom | CIAT9433 | PIn-3-6 | HOJAS | LMF 8 | 2/16/2026 | Conct0,OK
+IMG_8450.JPG,hoja,CIAT9433,P1N-3-6,0.766,180,False,,TM | 24ColorCard CamcraCraticom | CIAT9433 | P1N-3-6 | HOJAS | LMF 8 | 2/16/2026,BAJA_CONFIANZA
+IMG_8451.JPG,hoja,CIAT9433,P1N-3-6,0.881,180,False,,TM | 24ColorCard | ConcraCrascom | CIAT9433 | PiN-3-6 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8452.JPG,hoja,CIAT9433,P1N-3-6,0.975,180,False,,TM | 24ColorCard | ConcraCra com | CIAT9433 | PiN-3_6 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8453.JPG,vaina,CIAT9433,P1N-3-6,0.864,180,False,,TM | 24ColorCard | ComncraCraxcom | CIAT9433 | PIN-3-6 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8454.JPG,vaina,CIAT9433,P1N-3-6,0.548,180,False,,TM | 24ColorCard | ConcraCra com | CIAT9433 | PIN-3-6 | HOJAS | LMF 8 | 2/16/2026,BAJA_CONFIANZA
+IMG_8455.JPG,vaina,CIAT9433,P1N-3-6,0.79,180,False,,TM | 24ColorCard | ConeraCrax com | CIAT9433 | P1N-3-_6 | HOJAS | LMF 8 | 2/16/2026,BAJA_CONFIANZA
+IMG_8456.JPG,vaina,CIAT9433,P1N-3-6,0.613,180,False,,TM | 24ColorCard | ComncraCrascom | CIAT9433 | PIN-3_6 | HOJAS | LMF 8 | 2/16/2026,BAJA_CONFIANZA
+IMG_8457.JPG,vaina,CIAT9433,P1N-3-6,0.92,180,False,,TM | 24ColorCard CasneraCraxcom | CIAT9433 | PiN-3_6 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8458.JPG,vaina,CIAT9433,P1N-3-6,0.697,180,False,,24ColorCard CamneraCraecom | CIAT9433 | PIN-3-6 | HOJAS | LMF 8 | 2/16/2026,BAJA_CONFIANZA
+IMG_8459.JPG,hoja,CIAT9434,P1N-4-1,0.988,180,False,,TM | 24ColorCard | ComncraCraxcom | CIAT9434 | Pin_4-1 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8460.JPG,hoja,CIAT9434,P1N-4-1,0.847,180,False,,TM | 24ColorCard | ComneraCraccom | CIAT9434 | PiN_4-1 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8462.JPG,hoja,CIAT9434,P1N-4-1,0.894,180,False,,TM | 24ColorCard | ComeraCrascom | CIAT9434 | Pin_4-1 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8463.JPG,hoja,CIAT9434,P1N-4-1,0.993,180,False,,TM | 24ColorCard | Concra Craxcom | CIAT9434 | PIN_4-1 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8464.JPG,hoja,CIAT9434,P1N-4-1,0.94,180,False,,24ColorCard CameraCraxcom | CIAT9434 | PIn_4-1 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8465.JPG,vaina,CIAT9434,P1N-4-1,0.992,180,False,,TM | 24ColorCard CamcraCrat com | CIAT9434 | Pin_4-1 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8466.JPG,vaina,CIAT9434,P1N-4-1,0.924,180,False,,TM | Crarcom | Comnera | CIAT9434 | Pin_4-1 | HOJAS | LMF 8 | 2/16/2026 | 24ColorCard,OK
+IMG_8467.JPG,vaina,CIAT9434,P1N-4-1,0.976,180,False,,TM | 24ColorCard CamcraCraticom | CIAT9434 | PIN_4-1 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8468.JPG,vaina,CIAT9434,P1N-4-1,0.942,180,False,,TM | 24ColorCard Conera Cra com | CIAT9434 | P1N_4-1 | HOJAS | LMF  | 2/16/2026,OK
+IMG_8469.JPG,vaina,CIAT9434,P1N-4-1,0.99,180,False,,TM | 24ColorCard | ConcraCraxcom | CIAT9434 | Pin_4-1 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8470.JPG,hoja,CIAT17365,P1N-4-4,0.996,180,False,,TM | 24ColorCard Camera Cratcom | CIAT17365 | Pin-4-4 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8472.JPG,hoja,CIAT17365,P1N-4-4,0.997,180,False,,TM | 24ColorCard CamcraCrarcom | CIAT17365 | Pin-4-4 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8473.JPG,hoja,CIAT17365,P1N-4-4,0.998,180,False,,TM | 24ColorCard CameraCrarcom | CIAT17365 | Pin-4-4 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8474.JPG,hoja,CIAT17365,P1N-4-4,0.998,180,False,,TM | 24ColorCard CameraCrarcom | CIAT17365 | Pin-4-4 | HOJAS | 2/16/2026 | LMF @,OK
+IMG_8475.JPG,hoja,CIAT17365,P1N-4-4,0.999,180,False,,TM | 24ColorCard | ConeraCraxcom | CIAT17365 | Pin-4-4 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8476.JPG,vaina,CIAT17365,P1N-4-4,0.997,180,False,,24ColorCard Camera Cra Ticom | TM | CIAT17365 | Pin-4-4 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8479.JPG,vaina,CIAT17365,P1N-4-4,0.999,180,False,,24ColorCard | Craecom | CIAT17365 | P1n-4-4 | HOJAS | 2/16/2026 | LMF 8 | TM | Coneta,OK
+IMG_8480.JPG,vaina,CIAT17365,P1N-4-4,0.995,180,False,,TM | 24ColorCard Camera Cratiom | CIAT17365 | Pin-4-4 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8481.JPG,vaina,CIAT17365,P1N-4-4,0.997,180,False,,TM | 24ColorCard CameraCratrom | CIAT17365 | Pin-4-4 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8482.JPG,vaina,CIAT17365,P1N-4-4,0.996,180,False,,TM | 24ColorCard Camera Cratrom | CIAT17365 | Pin-4-4 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8483.JPG,hoja,CIAT17768,P1N-4-5,0.916,180,False,,TM | 24ColorCard Cacra Crarcom | CIAT17768 | PiN_4-5 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8485.JPG,hoja,CIAT17768,P1N-4-5,0.941,180,False,,TM | 24ColorCard | ComneroCrascom | CIAT17768 | Pin_4-5 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8486.JPG,hoja,CIAT17768,P1N-4-5,0.998,180,False,,TM | 24ColorCard | ComcroCras_com | Pin_4-5 | LMF 8 | CIAT17768 | HOJAS | 2/16/2026,OK
+IMG_8487.JPG,hoja,CIAT17768,P1N-4-5,0.993,180,False,,TM | 24ColorCard | ComcroCra _com | 8 | CIAT17768 | Pin-4-5 | HOJAS | LMF | 2/16/2026,OK
+IMG_8488.JPG,hoja,CIAT17768,P1N-4-5,0.991,180,False,,TM | 24ColorCard | CascroCrascom | PiN_4-5 | LMF  | CIAT17768 | HOJAS | 2/16/2026,OK
+IMG_8489.JPG,hoja,CIAT17768,P1N-4-5,0.99,180,False,,TM | Concto | Crancom | 24ColorCard | HOJAS | LMF 8 | CIAT17768 | P1n-4-5 | 2/16/2026,OK
+IMG_8490.JPG,vaina,CIAT17768,P1N-4-5,0.992,180,False,,TM | 24ColorCard CamcraCraecom | LMF 8 | CIAT17768 | P1n-4-5 | HOJAS | 2/16/2026,OK
+IMG_8492.JPG,vaina,CIAT17768,P1N-4-5,0.998,180,False,,TM | 24ColorCard CameraCraTiom | LMF 8 | CIAT17768 | P1n-4-5 | HOJAS | 2/16/2026,OK
+IMG_8493.JPG,vaina,CIAT17768,P1N-4-5,0.987,180,False,,TM | 24ColorCard CosncraCraTrom | 8 | CIAT17768 | P1n-4-5 | HOJAS | LMF | 2/16/2026,OK
+IMG_8494.JPG,vaina,CIAT17768,P1N-4-5,0.996,180,False,,24ColorCard Camera Craticom | LMF 8 | TM | CIAT17768 | Pin-4-5 | HOJAS | 2/16/2026,OK
+IMG_8495.JPG,vaina,CIAT17768,P1N-4-5,0.981,180,False,,TM | 24ColorCard CameraCraTrom | 8 | CIAT17768 | Pin-4-5 | HOJAS | LMF | 2/16/2026,OK
+IMG_8496.JPG,hoja,CIAT9466,P1N-4-2,0.734,180,False,,TM | 24ColorCard | ComneroCraxcom | CIAT9466 | P1N_4-2 | HOJAS | LMF ' | 2/16/2026,BAJA_CONFIANZA
+IMG_8497.JPG,hoja,CIAT9466,P1N-4-2,0.861,180,False,,TM | 24ColorCard | Conero Crasccom | CIAT9466 | P1N-4-2 | HOJAS | LMF ' | 2/16/2026,OK
+IMG_8498.JPG,hoja,CIAT9466,P1N-4-2,0.908,180,False,,TM | 24ColorCard | ConcraCras_com | CIAT9466 | P1N-_4-2 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8499.JPG,hoja,CIAT9466,P1N-4-2,0.833,180,False,,TM | 24ColorCard | ComeraCrascom | CIAT9466 | P1N-4-2 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8500.JPG,hoja,CIAT9466,P1N-4-2,0.967,180,False,,TM | 24ColorCard CameraCraTiom | CIAT9466 | PIN-4-2 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8501.JPG,vaina,CIAT9466,P1N-4-2,0.987,180,False,,TM | 24ColorCard CameraCraticom | CIAT9466 | PiN-4-2 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8502.JPG,vaina,CIAT9466,P1N-4-2,0.869,180,False,,TM | 24ColorCard ComcraCraticom | CIAT9466 | Pin-4-2 | HOJAS | LMF | 2/16/2026,OK
+IMG_8503.JPG,vaina,CIAT9466,P1N-4-2,0.977,180,False,,TM | 24ColorCard CameraCraticom | CIAT9466 | Pin-4-2 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8504.JPG,vaina,CIAT9466,P1N-4-2,0.984,180,False,,TM | 24ColorCard CameraCraticom | CIAT9466 | Pin-4-2 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8505.JPG,vaina,CIAT9466,P1N-4-2,0.977,180,False,,TM | 24ColorCard ComeraCraticom | CIAT9466 | Pin-4-2 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8506.JPG,hoja,CIAT18445,P1N-4-6,0.961,180,False,,TM | 24ColorCard Camera Crarcom | CIAT18445 | Pin-4-6 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8507.JPG,hoja,CIAT18445,P1N-4-6,0.99,180,False,,TM | 24ColorCard | Conero Cro com | CIAT18445 | Pin-4-6 | HOJAS | LMF' | 2/16/2026,OK
+IMG_8508.JPG,hoja,CIAT18445,P1N-4-6,0.917,180,False,,TM | 24ColorCard | ConeraCrascom | CIAT18445 | Pin_4-6 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8509.JPG,hoja,CIAT18445,P1N-4-6,0.914,180,False,,"TM | 24ColorCard Camera Crarcom | CIAT18445 | Pin-4-6 | HOJAS | LMF "" | 2/16/2026",OK
+IMG_8510.JPG,hoja,CIAT18445,P1N-4-6,0.63,180,False,,TM | 24ColorCard CameraCrarcom | CIAT18445 | Pin-4-6 | HOJAS | LMF @ | 2/16/2026,BAJA_CONFIANZA
+IMG_8511.JPG,vaina,CIAT18445,P1N-4-6,0.992,180,False,,TM | 24ColorCard CamcraCratcom | CIAT18445 | Pin-4-6 | HOJAS | LMF' | 2/16/2026,OK
+IMG_8512.JPG,vaina,CIAT18445,P1N-4-6,0.985,180,False,,TM | 24ColorCard CamcraCratcom | CIAT18445 | Pin_4-6 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8513.JPG,vaina,CIAT18445,P1N-4-6,0.857,180,False,,TM | 24ColorCard CameraCra com | CIAT18445 | Pin-4-6 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8514.JPG,vaina,CIAT18445,P1N-4-6,0.958,180,False,,TM | 24ColorCard | CaneraCraxcom | CIAT18445 | PIN-4-6 | HOJAS | LMF ' | 2/18/2026,OK
+IMG_8515.JPG,vaina,CIAT18445,P1N-4-6,0.931,180,False,,TM | 24ColorCard CameraCratcom | CIAT18445 | PIN-4-6 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8516.JPG,hoja,CIAT17364,P1N-4-3,0.993,180,False,,TM | 24ColorCard Camera Cra com | CIAT17364 | PIn-4-3 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8517.JPG,hoja,CIAT17364,P1N-4-3,0.998,180,False,,TM | 24ColorCard CamcraCrarcom | CIAT17364 | PIn-4-3 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8518.JPG,hoja,CIAT17364,P1N-4-3,0.994,180,False,,TM | 24ColorCard Camera Craxcom | CIAT17364 | Pin-4-3 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8519.JPG,hoja,CIAT17364,P1N-4-3,0.934,180,False,,TM | 24ColorCard CameraCraTiom | CIAT17364 | Pin-4-3 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8520.JPG,hoja,CIAT17364,P1N-4-3,0.991,180,False,,TM | 24ColorCard CameroCraxcom | CIAT17364 | Pin-4-3 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8521.JPG,vaina,CIAT17364,P1N-4-3,0.997,180,False,,TM | 24ColorCard CosneroCraEcom | CIAT17364 | PIN-4-3 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8522.JPG,vaina,CIAT17364,P1N-4-3,0.995,180,False,,TM | 24ColorCard CosneroCra com | CIAT17364 | Pin-4-3 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8523.JPG,vaina,CIAT17364,P1N-4-3,0.995,180,False,,TM | 24ColorCard CamneraCraEcom | CIAT17364 | PIN-4-3 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8524.JPG,vaina,CIAT17364,P1N-4-3,0.993,180,False,,TM | 24ColorCard Camera Cratcom | CIAT17364 | P1N-4-3 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8525.JPG,vaina,CIAT17364,P1N-4-3,0.839,180,False,,24ColorCard ComeraCratrom | CIAT17364 | P1N-4-3 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8526.JPG,vaina,CIAT17364,P1N-4-3,0.794,180,False,,TM | 24ColorCard CasncraCraTrom | CIAT17364 | PiN-4-3 | HOJAS | LMF 8 | 2/16/2026,BAJA_CONFIANZA
+IMG_8527.JPG,hoja,CIAT18447,P1N-5-2,0.626,180,False,,TM | 24ColorCard | ComneraCrascom | CIAT18447 | PIN-5-2 | 8 | 2/16/2026 | HOJAS | LMF,BAJA_CONFIANZA
+IMG_8528.JPG,hoja,CIAT18447,P1N-5-2,0.483,180,False,,TM | 24ColorCard CameraCratcom | CiAT18447 | 8 | 2/16/2026 | Pin_5-2 | HOJAS | LMF,BAJA_CONFIANZA
+IMG_8530.JPG,hoja,CIAT18447,P1N-5-2,0.999,180,False,,24ColorCard Camera CraTiom | 8 | CIAT18447 | Pin_5-2 | HOJAS | LMF | 2/16/2026,OK
+IMG_8531.JPG,hoja,CIAT18447,P1N-5-2,0.633,180,False,,TM | 24ColorCard | ComneroCrax | CiAt18447 | 8 | 2/16/2026 | com | Pin_5_2 | HOJAS | LMF,BAJA_CONFIANZA
+IMG_8532.JPG,hoja,CIAT18447,P1N-5-2,0.994,180,False,,TM | 24ColorCard | CameroCra _com | PIN_5-2 | CIAT18447 | HOJAS | LMF | 2/16/2026,OK
+IMG_8533.JPG,vaina,CIAT18447,P1N-5-2,0.909,180,False,,TM | 24ColorCard | ConeroCrascom | LMF & | CIAT18447 | Pin_5-2 | HOJAS | 2/16/2026,OK
+IMG_8534.JPG,vaina,CIAT18447,P1N-5-2,0.786,180,False,,TM | 24ColorCard | ComcraCrascom | CIAT18447 | 8 | Pin-5_2 | HOJAS | LMF | 2/16/2026,BAJA_CONFIANZA
+IMG_8535.JPG,vaina,CIAT18447,P1N-5-2,0.973,180,False,,TM | CameraCra com | 24ColorCard | HOJAS | 8 | CIAT18447 | Pin_5-2 | LMF | 2/16/2026,OK
+IMG_8536.JPG,vaina,CIAT18447,P1N-5-2,0.998,180,False,,TM | Concra | Crazcom | LMF 8 | 24ColorCard | CIAT18447 | Pin-5_2 | HOJAS | 2/16/2026,OK
+IMG_8537.JPG,vaina,CIAT18447,P1N-5-2,0.998,180,False,,TM | CamcraCra com | 24ColorCard | CIAT18447 | Pin_5-2 | LMF 8 | HOJAS | 2/16/2026,OK
+IMG_8538.JPG,hoja,CIAT19213,P1N-5-6,0.951,180,False,,TM | 24ColorCard Camera Craxcom | CIAT19213 | HOJAS | @ | Pin_5-6 | LMF | 2/16/2026,OK
+IMG_8539.JPG,hoja,CIAT19213,P1N-5-6,0.921,180,False,,TM | 24ColorCard | ComneraCrascom | CIAT19213 | Pin_5-6 | 8 | 2/16/2026 | HOJAS | LMF,OK
+IMG_8540.JPG,hoja,CIAT19213,P1N-5-6,0.972,180,False,,TM | 24ColorCard Casncra Craxcom | CIAT19213 | HOJAS | 8 | Pin_5-6 | LMF | 2/16/2026,OK
+IMG_8541.JPG,hoja,CIAT19213,P1N-5-6,0.926,180,False,,TM | 24ColorCard CoscraCraxcom | CIAT19213 | HOJAS | 8 | Pin_5_6 | LMF | 2/16/2026,OK
+IMG_8542.JPG,hoja,CIAT19213,P1N-5-6,0.997,180,False,,TM | 24ColorCard | ConcroCra _com | HOJAS | LMF 8 | CIAT19213 | Pin_5-6 | 2/16/2026,OK
+IMG_8543.JPG,vaina,CIAT19213,P1N-5-6,0.997,180,False,,TM | 24ColorCard | ComncraCrascom | Pin-5-6 | 2/16/2026 | CIAT19213 | HOJAS | LMF,OK
+IMG_8544.JPG,vaina,CIAT19213,P1N-5-6,0.997,180,False,,TM | 24ColorCard | ConcraCraecom | Pin_5_6 | HOJAS | 8 | 2/16/2026 | CIAT19213 | LMF,OK
+IMG_8545.JPG,vaina,CIAT19213,P1N-5-6,0.902,180,False,,TM | 24ColorCard | ComncraCrascom | CIAT19213 | HOJAS | LMF8 | Pin_5-6 | 2/16/2026,OK
+IMG_8546.JPG,vaina,CIAT19213,P1N-5-6,0.999,180,False,,TM | 24ColorCard | CamncraCraxcom | HOJAS | LMF 8 | CIAT19213 | Pin_5_6 | 2/16/2026,OK
+IMG_8547.JPG,vaina,CIAT19213,P1N-5-6,0.998,180,False,,TM | 24ColorCard | CaoneroCrascom | LMF 8 | CIAT19213 | Pin_5-6 | HOJAS | 2/16/2026,OK
+IMG_8548.JPG,vaina,CIAT19213,P1N-5-6,0.987,180,False,,TM | 24ColorCard | ConeraCrascom | CIAT19213 | Pin-5-6 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8549.JPG,hoja,CIAT19092,P1N-5-3,0.984,180,False,,TM | 24ColorCard CameraCraticom | CIAT19092 | PIN-5-3 | HOJAS | LMF | 2/16/2026,OK
+IMG_8550.JPG,hoja,CIAT19092,P1N-5-3,0.997,180,False,,TM | 24ColorCard Camcra Craticom | CIAT19092 | P1N-5_3 | HOJAS | LMF | 2/16/2026,OK
+IMG_8551.JPG,hoja,CIAT19092,P1N-5-3,0.535,180,False,,TM | 24ColorCard Camera Craticom | CIAT19092 | PIN-5-3 | HOJAS | LMF 8 | 2/16/2026,BAJA_CONFIANZA
+IMG_8552.JPG,hoja,CIAT19092,P1N-5-3,0.892,180,False,,TM | 24ColorCard Camcra Cratcom | CIAT19092 | PIN-5-3 | HOJAS | LMF' | 2/16/2026,OK
+IMG_8554.JPG,vaina,CIAT19092,P1N-5-3,0.966,180,False,,TM | 24ColorCard ConcraCraticom | CIAT19092 | PIN-5-3 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8555.JPG,vaina,CIAT19092,P1N-5-3,0.902,180,False,,TM | 24ColorCard CamneraCrarcom | CIAT19092 | P1N_5-3 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8556.JPG,vaina,CIAT19092,P1N-5-3,0.983,180,False,,TM | 24ColorCard ComcraCraxcom | CIAT19092 | PIN_5-3 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8557.JPG,vaina,CIAT19092,P1N-5-3,0.963,180,False,,TM | 24ColorCard ConcraCraEcom | CIAT19092 | PIN_5-3 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8558.JPG,vaina,CIAT19092,P1N-5-3,0.983,180,False,,TM | 24ColorCard Coscro Craecom | CIAT19092 | P1N_5-3 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8559.JPG,hoja,CIAT19212,P1N-5-5,0.996,180,False,,TM | 24ColorCard CameraCraTiom | CIAT19212 | PIN-5 _5 | HOJAS | LMF | 2/16/2026,OK
+IMG_8560.JPG,hoja,CIAT19212,P1N-5-5,0.992,180,False,,TM | 24ColorCard CameraCraTiom | CIAT19212 | PIN-_5 _5 | HOJAS | LMF | 2/16/2026,OK
+IMG_8561.JPG,hoja,CIAT19212,P1N-5-5,0.997,180,False,,TM | 24ColorCard CameraCraTiom | CIAT19212 | PIN-5_5 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8562.JPG,hoja,CIAT19212,P1N-5-5,0.646,180,False,,TM | 24ColorCard Camcra Craxcom | CIAT19212 | PIN-5_5 | HOJAS | LMF 8 | 2/16/2026,BAJA_CONFIANZA
+IMG_8563.JPG,vaina,CIAT19212,P1N-5-5,0.94,180,False,,TM | 24ColorCard CamcraCrarcom | CIAT19212 | PIN-5_5 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8564.JPG,vaina,CIAT19212,P1N-5-5,0.998,180,False,,TM | 24ColorCard Camcro Crarcom | CIAT19212 | PIN-5_5 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8565.JPG,vaina,CIAT19212,P1N-5-5,0.998,180,False,,TM | 24ColorCard Camcra Craxcom | CIAT19212 | P1N-5_5 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8566.JPG,vaina,CIAT19212,P1N-5-5,0.997,180,False,,TM | 24ColorCard Camcra Crarcom | CIAT19212 | PIN-5_5 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8567.JPG,vaina,CIAT19212,P1N-5-5,0.848,180,False,,"TM | 24ColorCard CameraCra""com | CIAT19212 | PIN-5_5 | HOJAS | LMF | 2/16/2026",OK
+IMG_8568.JPG,hoja,CIAT19212,P1N-5-5,0.996,180,False,,TM | 24ColorCard CosncraCraEcom | CIAT19212 | PIN_5 _5 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8569.JPG,hoja,CIAT18446,P1N-5-1,0.988,180,False,,TM | 24ColorCard CameraCraTiom | CIAT18446 | PIN-5_1 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8570.JPG,hoja,CIAT18446,P1N-5-1,0.998,180,False,,TM | 24ColorCard ComeraCraTiom | CIAT18446 | PIN-5_1 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8576.JPG,vaina,CIAT18446,P1N-5-1,0.996,180,False,,TM | 24ColorCard | ComncraCra com | CIAT18446 | PIN_5-1 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8577.JPG,vaina,CIAT18446,P1N-5-1,0.898,180,False,,TM | 24ColorCard | ComncraCrascom | CIAT18446 | PIN_5-1 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8578.JPG,vaina,CIAT18446,P1N-5-1,0.998,180,False,,TM | 24ColorCard | ComncraCraecom | CIAT18446 | P1N-5_1 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8579.JPG,vaina,CIAT18446,P1N-5-1,0.998,180,False,,TM | 24ColorCard | ComncraCrascom | CIAT18446 | PIN_5 _1 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8580.JPG,vaina,CIAT18446,P1N-5-1,0.828,180,False,,TM | 24ColorCard | ComncraCrascom | CIAT18446 | P1N_5 _1 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8581.JPG,hoja,CIAT19447,P1N-6-2,0.993,180,False,,TM | 24ColorCard CameroCraxicom | CIAT19447 | P1n-6 -2 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8582.JPG,hoja,CIAT19447,P1N-6-2,0.997,180,False,,TM | 24ColorCard | ComeroCraxcom | CIAT19447 | Pin-6_2 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8583.JPG,hoja,CIAT19447,P1N-6-2,0.999,180,False,,TM | 24ColorCard | ComncraCraccom | CIAT19447 | Pin-6-2 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8584.JPG,hoja,CIAT19447,P1N-6-2,0.956,180,False,,TM | 24ColorCard | ComeroCraxcom | CIAT19447 | Pin-6_2 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8585.JPG,hoja,CIAT19447,P1N-6-2,0.997,180,False,,TM | 24ColorCard ComeraCrarrom | CIAT19447 | Pin-6_2 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8586.JPG,vaina,CIAT19447,P1N-6-2,0.961,180,False,,FM | 24ColorCard CameraCra Kom | CIAT19447 | P1n-6-2 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8587.JPG,vaina,CIAT19447,P1N-6-2,0.999,180,False,,TM | 24ColorCard | Craxcom | CIAT19447 | Pin-6-2 | HOJAS | 2/16/2026 | LMF 8 | Coneta,OK
+IMG_8588.JPG,vaina,CIAT19447,P1N-6-2,0.999,180,False,,24ColorCard | Crarkom | CIAT19447 | P1n-6-2 | HOJAS | 2/16/2026 | LMF 8 | Coneta,OK
+IMG_8589.JPG,vaina,CIAT19447,P1N-6-2,0.999,180,False,,24ColorCard CameraCra Icom | FM | CIAT19447 | P1N-6-2 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8590.JPG,vaina,CIAT19447,P1N-6-2,0.998,180,False,,24ColorCard | Craxkom | CIAT19447 | P1N-6-2 | HOJAS | 2/16/2026 | LMF 8 | Conet0,OK
+IMG_8591.JPG,hoja,CIAT19221,P1N-6-1,0.997,180,False,,TM | 24ColorCard | ComneraCraxcom | CIAT19221 | Pin-6 -1 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8592.JPG,hoja,CIAT19221,P1N-6-1,0.999,180,False,,TM | 24ColorCard CameraCrarcom | CIAT19221 | Pin-6 _1 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8593.JPG,hoja,CIAT19221,P1N-6-1,0.999,180,False,,TM | 24ColorCard | Coneracrascom | CIAT19221 | Pin-6_1 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8595.JPG,hoja,CIAT19221,P1N-6-1,0.998,180,False,,TM | 24ColorCard | ComncraCrascom | CIAT19221 | Pin-6 _1 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8596.JPG,vaina,CIAT19221,P1N-6-1,0.999,180,False,,TM | 24ColorCard | ConeraCrascom | CIAT19221 | PIN-6 _1 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8597.JPG,vaina,CIAT19221,P1N-6-1,0.998,180,False,,TM | 24ColorCard CamcraCratcom | CIAT19221 | P1n-6-1 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8598.JPG,vaina,CIAT19221,P1N-6-1,0.996,180,False,,TM | 24ColorCard | ConeraCras com | CIAT19221 | P1n-6 _1 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8600.JPG,vaina,CIAT19221,P1N-6-1,0.998,180,False,,TM | 24ColorCard | ConeraCrascom | CIAT19221 | Pin-6 -1 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8601.JPG,vaina,CIAT19221,P1N-6-1,0.999,180,False,,TM | 24ColorCard | ConcraCrascom | CIAT19221 | Pin-6 _1 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8602.JPG,hoja,CIAT19633,P1N-6-3,0.993,180,False,,TM | 24ColorCard CameraCrarcom | CIAT19633 | PiN-6_3 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8603.JPG,hoja,CIAT19633,P1N-6-3,0.972,180,False,,TM | 24ColorCard CameraCrarcom | CIAT19633 | Pin-6_3 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8604.JPG,hoja,CIAT19633,P1N-6-3,0.764,180,False,,TM | 24ColorCard ComneraCraxcom | CIAT19633 | PIN-6-3 | HOJAS | LMF 8 | 2/16/2026,BAJA_CONFIANZA
+IMG_8606.JPG,hoja,CIAT19633,P1N-6-3,0.0,180,False,prefijo_dudoso,TM | 24ColorCard | ComneraCrascom | CAT19633 | Pin-6-3 | HOJAS | LMF 8 | 2/16/2026,REVISAR
+IMG_8607.JPG,hoja,CIAT19633,P1N-6-3,0.997,180,False,,TM | 24ColorCard Camera Crazcom | CIAT19633 | Pin-6_3 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8608.JPG,vaina,CIAT19633,P1N-6-3,0.86,180,False,,TM | 24ColorCard | CaneraCroxcom | CIAT19633 | PIN-6-3 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8609.JPG,vaina,CIAT19633,P1N-6-3,0.983,180,False,,TM | 24ColorCard Camcra Crarcom | CIAT19633 | Pin_6-3 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8610.JPG,vaina,CIAT19633,P1N-6-3,0.665,180,False,,TM | 24ColorCard | CaoneraCraxcom | CIAT19633 | PiN-6-3 | HOJAS | LMF 8 | 2/16/2026,BAJA_CONFIANZA
+IMG_8611.JPG,vaina,CIAT19633,P1N-6-3,0.993,180,False,,TM | 24ColorCard | ConeraCrancom | CIAT19633 | PiN-6-3 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8612.JPG,vaina,CIAT19633,P1N-6-3,0.984,180,False,,TM | 24ColorCard | ComncraCrascom | CIAT19633 | Pin-6-3 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8613.JPG,hoja,CIAT19806,P1N-6-4,0.928,180,False,,TM | 24ColorCard CameraCratcom | CIAT19806 | P1n-6-4 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8616.JPG,hoja,CIAT19806,P1N-6-4,0.983,180,False,,TM | 24ColorCard | ComneraCraxcom | CIAT19806 | Pin-6-4 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8617.JPG,hoja,CIAT19806,P1N-6-4,0.993,180,False,,TM | 24ColorCard | ComncraCrascom | CIAT19806 | PIN-6_4 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8618.JPG,hoja,CIAT19806,P1N-6-4,0.976,180,False,,TM | 24ColorCard Camcra Cratcom | CIAT19806 | P1N-6-4 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8619.JPG,vaina,CIAT19806,P1N-6-4,0.99,180,False,,TM | 24ColorCard | ConcraCraxcom | CIAT19806 | Pin-6 -4 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8620.JPG,vaina,CIAT19806,P1N-6-4,0.988,180,False,,TM | 24ColorCard | ConcraCrancom | CIAT19806 | PiN-6 -4 | HOJAS | LMF @ | 2/16/2026,OK
+IMG_8621.JPG,vaina,CIAT19806,P1N-6-4,0.992,180,False,,TM | 24ColorCard Camcra Craticom | CIAT19806 | PIN-6-4 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8622.JPG,vaina,CIAT19806,P1N-6-4,0.99,180,False,,TM | 24ColorCard Camcra Craticom | CIAT19806 | P1N-6 -4 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8623.JPG,vaina,CIAT19806,P1N-6-4,0.991,180,False,,TM | 24ColorCard Camcra Craticom | CIAT19806 | P1N-6-4 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8624.JPG,hoja,CIAT19954,P1N-6-5,0.924,180,False,,TM | 24ColorCard | ConcraCraxcom | CIAT19954 | PIN-6 _5 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8626.JPG,hoja,CIAT19954,P1N-6-5,0.818,180,False,,TM | 24ColorCard | ComncraCrascom | CIAT19954 | Pin-6-5 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8627.JPG,hoja,CIAT19954,P1N-6-5,0.997,180,False,,TM | 24ColorCard CameraCrat com | CIAT19954 | Pin-6-5 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8628.JPG,hoja,CIAT19954,P1N-6-5,0.997,180,False,,TM | 24ColorCard Camera Cratiom | CIAT19954 | Pin-6-5 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8629.JPG,hoja,CIAT19954,P1N-6-5,0.988,180,False,,TM | 24ColorCard Camera Cratiom | CIAT19954 | Pin-6-5 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8630.JPG,vaina,CIAT19954,P1N-6-5,0.985,180,False,,TM | 24ColorCard CameraCraticom | CIAT19954 | Pin-6-5 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8631.JPG,vaina,CIAT19954,P1N-6-5,0.996,180,False,,TM | 24ColorCard Camera CraTiom | CIAT19954 | P1N-6_5 | HOJAS | 2/16/2026 | LMF8,OK
+IMG_8632.JPG,vaina,CIAT19954,P1N-6-5,0.995,180,False,,TM | 24ColorCard CameraCraricom | CIAT19954 | Pin-6-5 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8633.JPG,vaina,CIAT19954,P1N-6-5,0.996,180,False,,TM | 24ColorCard CameraCraricom | CIAT19954 | Pin-6-5 | HOJAS | 2/16/2026 | LMF8,OK
+IMG_8634.JPG,vaina,CIAT19954,P1N-6-5,0.919,180,False,,TM | 24ColorCard CameraCratcom | CIAT19954 | Pin-6-5 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8641.JPG,vaina,CIAT19955,P1N-6-6,0.987,180,False,,TM | 24ColorCard Camera Cratcom | CIAT19955 | P1n-6-6 | HOJAS | LMF | 2/16/2026,OK
+IMG_8642.JPG,vaina,CIAT19955,P1N-6-6,0.891,180,False,,TM | 24ColorCard CascraCratcom | CIAT19955 | Pin-6_6 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8643.JPG,vaina,CIAT19955,P1N-6-6,0.998,180,False,,TM | 24ColorCard Casera Cratcom | CIAT19955 | P1n-6 _6 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8644.JPG,vaina,CIAT19955,P1N-6-6,0.994,180,False,,TM | 24ColorCard CamcraCraxcom | CIAT19955 | P1n-6_6 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8645.JPG,vaina,CIAT19955,P1N-6-6,0.996,180,False,,TM | 24ColorCard CamcraCraxcom | CIAT19955 | PIn-6 _6 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8647.JPG,hoja,CIAT19956,P1N-7-1,0.987,180,False,,24ColorCard | Cratiom | CIAT19956 | Pin-7-1 | HOJAS | 2/16/2026 | LMF @ | Coneto,OK
+IMG_8648.JPG,hoja,CIAT19956,P1N-7-1,0.972,180,False,,24ColorCard CameraCraticom | TM | CIAT19956 | Pin-7-1 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8649.JPG,hoja,CIAT19956,P1N-7-1,0.964,180,False,,24ColorCard Cosera CraTiom | CIAT19956 | Pin-7-1 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8653.JPG,vaina,CIAT19956,P1N-7-1,0.998,180,False,,TM | 24ColorCard | ConeraCraxcom | CIAT19956 | PIN-7-1 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8654.JPG,vaina,CIAT19956,P1N-7-1,0.978,180,False,,TM | 24ColorCard CosneraCratrom | CIAT19956 | Pin-7-1 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8655.JPG,vaina,CIAT19956,P1N-7-1,0.985,180,False,,24ColorCard CaseraCraTiom | CIAT19956 | PiN-7-1 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8656.JPG,vaina,CIAT19956,P1N-7-1,0.991,180,False,,TM | 24ColorCard CameraCratiom | CIAT19956 | Pin-7-1 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8658.JPG,vaina,CIAT19956,P1N-7-1,0.975,180,False,,TM | 24ColorCard | Craxcom | CIAT19956 | Pin-7-1 | HOJAS | 2/16/2026 | LMF 8 | Conct0,OK
+IMG_8659.JPG,hoja,CIAT20692,P1N-7-2,0.699,180,False,,TM | 24ColorCard CaseraCraxcom | CIAT20692 | Pin-7_2 | HOJAS | 2/16/2026 | LMF 8,BAJA_CONFIANZA
+IMG_8666.JPG,vaina,CIAT20692,P1N-7-2,0.825,180,False,,TM | 24ColorCard | ComneraCrascom | CIAT20692 | P1n-7_2 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8667.JPG,vaina,CIAT20692,P1N-7-2,0.626,180,False,,TM | 24ColorCard | ComneraCrascom | CIAT20692 | P1n-7-2 | HOJAS | LMF 8 | 2/16/2026,BAJA_CONFIANZA
+IMG_8668.JPG,vaina,CIAT20692,P1N-7-2,0.799,180,False,,TM | 24ColorCard | ComncraCrax com | CIAT20692 | P1n-7-2 | HOJAS | LMF 8 | 2/16/2026,BAJA_CONFIANZA
+IMG_8669.JPG,vaina,CIAT20692,P1N-7-2,0.837,180,False,,TM | 24ColorCard | ComneraCraxcom | CIAT20692 | P1n-7_2 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8670.JPG,vaina,CIAT20692,P1N-7-2,0.823,180,False,,TM | 24ColorCard | ComncraCraxcom | CIAT20692 | PIn-7_2 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8671.JPG,hoja,CIAT21204,P1N-7-3,0.997,180,False,,24ColorCard CamcraCraTiom | CIAT21204 | Pin-7-3 | HOJAS | LMF 8 | 2/16/2026,OK
+IMG_8672.JPG,hoja,CIAT21204,P1N-7-3,0.996,180,False,,24ColorCard Cameracrati | Tiom | CIAT21204 | P1n-7-3 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8673.JPG,hoja,CIAT21204,P1N-7-3,0.967,180,False,,24ColorCard CameraCraticom | TM | CIAT21204 | Pin_7-3 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8677.JPG,hoja,CIAT21204,P1N-7-3,0.998,180,False,,TM | 24ColorCard CameraCratr | com | CIAT21204 | P1n-7-3 | HOJAS | 2/16/2026 | LMF 8,OK
+IMG_8905.JPG,hoja,,,0.0,,False,,TM | 24ColorCard ComneraCroTiom,NO_LEIDO
+IMG_9943.JPG,vaina,,,0.0,,False,,,NO_LEIDO

@@ -33,7 +33,9 @@ def parse_accesion(texto):
     ante una letra sustituida y trunca el numero silenciosamente
     (CIAT217O0 -> CIAT217, plausible y por tanto indetectable despues).
     """
-    t = texto.upper().replace(" ", "")
+        # NO borrar espacios: el regex ya lleva \s* para "CIAT 21697", y quitarlos
+    # pega fragmentos vecinos del OCR ("CIAT32155" + "14" -> CIAT3215514).
+    t = texto.upper()
     dudoso = False
     m = RE_ACC.search(t)
     if not m:
