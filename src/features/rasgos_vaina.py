@@ -149,7 +149,9 @@ def indices_color(rgb_cal):
     lab = rgb2lab((np.clip(px, 0, 255) / 255.).reshape(-1, 1, 3)).reshape(-1, 3)
     L, a_, b_ = lab[:, 0], lab[:, 1], lab[:, 2]
     return {
-        "R_med": np.median(R), "G_med": np.median(G), "B_med": np.median(B),
+                # Nombres distinguibles sin depender de mayusculas: 'B_med' (azul) y
+        # 'b_med' (Lab b*) chocan en Excel, R y PowerShell.
+        "R_rgb": np.median(R), "G_rgb": np.median(G), "B_rgb": np.median(B),
         "L_med": np.median(L), "a_med": np.median(a_), "b_med": np.median(b_),
         "L_sd": L.std(), "a_sd": a_.std(), "b_sd": b_.std(),
         "croma": np.median(np.hypot(a_, b_)),

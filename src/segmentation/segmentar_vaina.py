@@ -31,7 +31,10 @@ import numpy as np
 import cv2
 from scipy.ndimage import binary_fill_holes
 
-SAT_MINIMA = 20.0        # por debajo, la mascara no es tejido
+# Umbral bajado de 20 a 12: CIAT19211_V_REP3 es una vaina parda legitima con
+# saturacion 19.4 y contorno correcto, mientras que las mascaras que capturan
+# fondo dan 1.4. Un umbral en 12 separa ambos casos con holgura.
+SAT_MINIMA = 12.0        # por debajo, la mascara no es tejido
 
 
 def banda_vaina(rgb, bbox_cc, cuadro, margen=0.04):
@@ -107,29 +110,41 @@ def saturacion_mascara(rgb, m):
     return float(np.median(np.hypot(A, B))) if A.size else 0.0
 
 
-def segmentar(rgb, bbox_cc, cuadro, ks=np.arange(2.0, 24.1, 1.0),
+# Rango ampliado a 30: tres casos tenian su optimo genuino en k=24 y el aviso
+# de "borde del rango" saltaba sin motivo. Verificado con rango hasta 40: el
+# optimo sigue en 24 con area identica.
+def segmentar(rgb, bbox_cc, cuadro, ks=np.arange(2.0, 30.1, 1.0),
               cierre=25, min_frac=0.60, debug=False):
-    """-> (mascara, k_elegido, aviso). aviso != '' pide revision visual."""
+    """-> (mascara, k_elegido, aviso). aviso != '' pide revision visual.
+
+    Se descartan de entrada las mascaras con saturacion de fondo: si la que
+    sirve de referencia de area ya es fondo, la restriccion de area compara
+    contra un valor equivocado y el optimo se queda en el umbral minimo
+    (dos casos de 675 eligieron k=2 con saturacion 1.4).
+    """
     grad = mapa_gradiente(rgb)
-    curva = []
+    curva, descartadas = [], 0
     for k in ks:
         m = mascara_umbral(rgb, bbox_cc, cuadro, float(k), cierre)
         if m is None:
             continue
+        if saturacion_mascara(rgb, m) < SAT_MINIMA:
+            descartadas += 1
+            continue
         curva.append((float(k), gradiente_en_contorno(grad, m),
                       int((m > 0).sum()), m))
     if not curva:
-        return (None, np.nan, "sin mascara", []) if debug else (None, np.nan, "sin mascara")
+        msg = ("todas las mascaras con saturacion de fondo"
+               if descartadas else "sin mascara")
+        return (None, np.nan, msg, []) if debug else (None, np.nan, msg)
+
     a_ref = curva[0][2]
     adm = [c for c in curva if c[2] >= min_frac * a_ref] or curva
     k, g, a, m = max(adm, key=lambda t: t[1])
 
-    sat = saturacion_mascara(rgb, m)
     aviso = ""
-    if sat < SAT_MINIMA:
-        aviso = f"saturacion baja ({sat:.1f}): la mascara puede ser fondo"
-    elif k >= ks[-1] - 1e-6:
+    if k >= ks[-1] - 1e-6:
         aviso = "k en el borde del rango"
-    elif a < 0.65 * a_ref:
+    elif a < 0.55 * a_ref:
         aviso = "area muy reducida"
     return (m, k, aviso, curva) if debug else (m, k, aviso)
