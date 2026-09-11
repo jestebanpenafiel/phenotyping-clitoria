@@ -239,3 +239,51 @@ más. La deriva de exposición era el problema serio y queda resuelta.
 ### Pendiente
 Validar la calibración sobre las 5 repeticiones de una misma accesión, donde
 toda la variación es técnica más diferencias entre vainas individuales.
+## Fase 8 — Rasgos de vaina, versión definitiva
+
+**673 de 675 extraídos.** 2 errores, ambos por no detectar el parche
+*foliage* de la carta (sin él no hay factor de calibración de color).
+**132 de 135 accesiones con las 5 repeticiones completas.**
+
+### Rangos observados
+| rasgo | rango | mediana |
+|---|---|---|
+| largo_eje_mm | 28.3 – 78.2 | 53.7 |
+| ancho_medio_mm | 2.86 – 5.55 | 4.21 |
+| area_mm2 | 80 – 389 | 224 |
+| L* | 31.4 – 63.3 | 55.2 |
+| a* | −17.1 – −6.4 | −14.8 |
+| b* | 22.7 – 38.2 | 32.0 |
+
+Los dos largos fuera del rango de plausibilidad inicial [30, 90] se
+verificaron visualmente: son vainas reales, una pequeña y una larga, con
+contorno correcto. Los límites eran demasiado estrechos.
+
+Control interno: `px_por_mm` entre 10.5 y 15.4 (variación de altura de
+cámara), `saturacion_mascara` entre 19.4 y 48.4, `k_umbral` entre 5 y 24 sin
+alcanzar el borde del rango ampliado a 30.
+
+### Correcciones finales de segmentación
+- **Umbral de saturación de 20 a 12.** `CIAT19211` es una accesión de vainas
+  pardas con saturación 19.4 y contorno correcto; los fallos reales daban 1.4.
+- **Filtro de saturación dentro del bucle**, no al final. Antes, si la máscara
+  de referencia de área ya era fondo, la restricción comparaba contra un valor
+  equivocado y el óptimo quedaba en el umbral mínimo. Con el cambio, 2 casos
+  que medían fondo (k=2, saturación 1.4) pasaron a medir vaina real.
+- **Umbral de área reducida de 0.65 a 0.55.** Las 8 fotos que lo disparaban
+  estaban bien segmentadas: el aviso salta cuando el halo era grande, es decir
+  cuando la corrección más trabajó.
+- **Rango de k ampliado a 30.** Tres casos tenían óptimo genuino en k=24;
+  verificado con rango hasta 40, el óptimo y el área no cambian.
+
+Resultado: de 16 fotos marcadas, 13 pasaron a OK tras las correcciones.
+
+### Deuda técnica pendiente
+Las funciones de detección de la carta (`bbox_colorchecker`, `mascara_cuadro`,
+`parches_planos`, `ajustar_rejilla`, `parches_referencia`) están duplicadas
+entre el notebook y `scripts/procesar_vainas.py`, y no viven en ningún módulo.
+Conviene moverlas a `src/color_calibration/deteccion_carta.py` antes de
+empezar con hojas, donde se necesitarán igual.
+
+También hay una inconsistencia de firma: `mascara_cuadro` devuelve una tupla
+en el notebook y un solo valor en el script.

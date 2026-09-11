@@ -54,13 +54,28 @@ def esta_dentro(rect, x, y, w, h, margen=12):
     return (x > X-margen and y > Y-margen and x+w < X+W+margen and y+h < Y+H+margen)
 
 
-def bbox_colorchecker(rgb):
+def bbox_colorchecker(rgb, sat_min=40, lleno_min=0.70,
+                      aspecto=(0.40, 0.70), cierre=25):
+    """Cierre de 25 px: con 45 la carta se fusiona con la hoja cuando esta
+    queda cerca (aspecto del contorno 1.24-1.27 en vez de 0.51); con 15 o 9
+    la carta se fragmenta y ningun trozo pasa el filtro de area.
+    Medido en 18 fotos: 25 da 18/18, los otros valores 15/18."""
     hsv = cv2.cvtColor(rgb, cv2.COLOR_RGB2HSV)
     m = ((hsv[..., 1] > 90) | (hsv[..., 2] < 70)).astype(np.uint8)*255
-    m = cv2.morphologyEx(m, cv2.MORPH_CLOSE, np.ones((45, 45), np.uint8))
+    m = cv2.morphologyEx(m, cv2.MORPH_CLOSE, np.ones((cierre, cierre), np.uint8))
     ct, _ = cv2.findContours(m, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
-    ct = [c for c in ct if cv2.contourArea(c) > 8000]
-    return cv2.boundingRect(max(ct, key=cv2.contourArea)) if ct else None
+    cands = []
+    for c in ct:
+        area = cv2.contourArea(c)
+        if area < 8000:
+            continue
+        x, y, w, h = cv2.boundingRect(c)
+        s = float(np.median(cv2.cvtColor(rgb[y:y+h, x:x+w],
+                                         cv2.COLOR_RGB2HSV)[..., 1]))
+        if (s >= sat_min and area/(w*h) >= lleno_min
+                and aspecto[0] <= w/max(1, h) <= aspecto[1]):
+            cands.append((area, (x, y, w, h)))
+    return max(cands, key=lambda t: t[0])[1] if cands else None
 
 
 def mascara_cuadro(rgb, bbox_cc):
@@ -156,11 +171,67 @@ def parches_referencia(lin, vis):
 
 
 def procesar(ruta_cr3, ruta_mascara=None):
+    """Rasgos de hoja completa. NO se extraen rasgos del foliolo terminal:
+    dependen de separar foliolos, que resulto fragil (8 de 9 hojas con fusion
+    no detectada) y requeriria una referencia manual para calibrar. El area
+    foliar sale directa de la mascara, que si esta validada.
+    'n_foliolos' se conserva como dato con su aviso, pero no deriva nada."""
     lin, vis = rv.leer_raw_par(ruta_cr3)
     bb = bbox_colorchecker(vis)
+    if bb is None:
+        return None, "sin carta de color"
     cuadro = mascara_cuadro(vis, bb)
     if cuadro is None:
         return None, "sin cuadro de escala"
+    (_, _), (wq, hq), _ = cv2.minAreaRect(cuadro)
+    px_mm = ((wq + hq) / 2) / 10.0
+
+    m, info = mascara_hoja(vis, bb, cuadro, px_mm)
+    if m is None:
+        return None, "sin mascara"
+    cts = cv2.findContours(m, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_NONE)[0]
+    if not cts:
+        return None, "sin contorno"
+
+    # Sobre TODOS los componentes: usar solo el mayor daba bbox imposibles
+    # (31.5x8.2 mm con 434 mm2 de area) cuando la hoja quedaba partida.
+    pts = np.vstack([c.reshape(-1, 2) for c in cts]).reshape(-1, 1, 2)
+    hull = cv2.convexHull(pts)
+    (_, _), (w_, h_), _ = cv2.minAreaRect(pts)
+    A = float((m > 0).sum())
+    P = float(sum(cv2.arcLength(c, True) for c in cts))
+
+    fol = separar_foliolos(m, px_mm)
+    sols = []
+    for f in fol:
+        hh = cv2.convexHull(f["cont"])
+        sols.append(cv2.contourArea(f["cont"])/max(1e-6, cv2.contourArea(hh)))
+
+    d = {"px_por_mm": px_mm,
+         "n_componentes": len(cts),
+         "toca_borde": int(info["toca_borde"]),
+         "area_mm2": A/px_mm**2,
+         "perimetro_mm": P/px_mm,
+         "largo_bbox_mm": max(w_, h_)/px_mm,
+         "ancho_bbox_mm": min(w_, h_)/px_mm,
+         "razon_bbox": max(w_, h_)/max(1e-6, min(w_, h_)),
+         "area_hull_mm2": cv2.contourArea(hull)/px_mm**2,
+         # Solidez de hoja compuesta: descriptor de ARQUITECTURA, mide cuanto
+         # encierra el casco convexo frente al limbo real
+         "solidez": A/max(1e-6, cv2.contourArea(hull)),
+         "circularidad": 4*np.pi*A/max(1e-6, P**2),
+         "n_foliolos": len(fol),
+         "sol_min_foliolo": min(sols) if sols else float("nan"),
+         }
+    try:
+        c_may = max(cts, key=cv2.contourArea)
+        coef = efourier.efd(c_may.reshape(-1, 2).astype(float), n=10)
+        for k in range(10):
+            for j, nom in enumerate("abcd"):
+                d[f"efd_{nom}{k+1}"] = coef[k, j]
+    except Exception:
+        pass
+
     pr = parches_referencia(lin, vis)
     if pr is None:
         return None, "sin parches de la carta"
@@ -168,32 +239,27 @@ def procesar(ruta_cr3, ruta_mascara=None):
     pos = np.where(idx == rv.IDX_FOLIAGE)[0]
     if not len(pos):
         return None, "sin parche foliage"
+    fac = cal.a_lineal(cal.REFERENCIA[rv.IDX_FOLIAGE]) / np.maximum(
+        obs[pos[0]], 1e-9)
+    me = cv2.erode(m, np.ones((7, 7), np.uint8))
+    usar = me if (me > 0).sum() > 500 else m
+    d.update(rv.indices_color(cal.a_srgb(lin[usar > 0] * fac)))
 
-    mv, k, aviso = sv.segmentar(vis, bb, cuadro)
-    if mv is None:
-        return None, aviso or "sin mascara"
+    # Avisos independientes, para poder filtrarlos por separado.
+    # El numero par de foliolos indica fusion: verificado contra conteo
+    # manual en 9 hojas, los valores reales eran siempre 5 o 7.
+    avisos = []
+    if len(fol) % 2 == 0:
+        avisos.append(f"PAR:{len(fol)}")
+    if sols and min(sols) < 0.90:
+        avisos.append(f"SOLIDEZ:{min(sols):.2f}")
+    if info["toca_borde"]:
+        avisos.append("BORDE")
+    d["aviso"] = "; ".join(avisos)
 
-    (_, _), (wq, hq), _ = cv2.minAreaRect(cuadro)
-    px_mm = ((wq + hq) / 2) / 10.0
-    forma, contorno = rv.rasgos_forma(mv, px_mm)
-    if not forma:
-        return None, "esqueleto invalido"
-
-    d = {"px_por_mm": px_mm, "k_umbral": k, "n_parches": len(obs),
-         "saturacion_mascara": sv.saturacion_mascara(vis, mv), "aviso": aviso}
-    d.update(forma)
-    coef = efourier.efd(contorno.reshape(-1, 2).astype(float), n=rv.N_ARMONICOS)
-    for i in range(rv.N_ARMONICOS):
-        for j, nom in enumerate("abcd"):
-            d[f"efd_{nom}{i+1}"] = coef[i, j]
-
-    fac = cal.a_lineal(cal.REFERENCIA[rv.IDX_FOLIAGE]) / np.maximum(obs[pos[0]], 1e-9)
-    px = cal.a_srgb(lin[mv > 0] * fac)
-    d.update(rv.indices_color(px))
     if ruta_mascara:
-        Image.fromarray(mv).save(ruta_mascara)
+        Image.fromarray(m).save(ruta_mascara)
     return d, None
-
 
 def main():
     ap = argparse.ArgumentParser()
