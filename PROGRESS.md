@@ -287,3 +287,69 @@ empezar con hojas, donde se necesitarán igual.
 
 También hay una inconsistencia de firma: `mascara_cuadro` devuelve una tupla
 en el notebook y un solo valor en el script.
+
+## Fase 9 — Rasgos de hoja
+
+**672 de 675 extraídos (99.6%).** 3 errores por carta de color no detectable:
+en esas fotos la hoja toca físicamente la carta y ninguna operación
+morfológica las separa. **130 de 135 accesiones con las 5 repeticiones
+completas.**
+
+### Detección de la carta: cierre adaptativo
+Un cierre morfológico grande une los parches de la carta entre sí, pero si la
+hoja queda cerca también la engancha y el contorno abarca ambas (aspecto
+1.01-1.42 en vez de 0.50-0.57). Uno pequeño evita la fusión pero fragmenta la
+carta. Se prueban de mayor a menor —25, 19, 15, 11, 9, 7— y se toma el primero
+válido.
+
+Medido: con 25 fijo fallaban 18 de 675; con el adaptativo se recuperan 15, y
+las que ya funcionaban resuelven todas en el primer intento (30/30 con cierre
+25), así que el coste extra recae solo en las problemáticas.
+
+### Rasgos con límite inferior del IC ≥ 0.6
+
+| rasgo | repet. | IC 95% |
+|---|---|---|
+| a_med | 0.890 | [0.841, 0.918] |
+| tono_hab | 0.865 | [0.815, 0.900] |
+| exg | 0.834 | [0.761, 0.876] |
+| ancho_bbox_mm | 0.832 | [0.765, 0.873] |
+| area_mm2 | 0.831 | [0.775, 0.868] |
+| area_hull_mm2 | 0.823 | [0.760, 0.863] |
+| croma | 0.821 | [0.750, 0.868] |
+| b_med | 0.815 | [0.745, 0.864] |
+| largo_bbox_mm | 0.788 | [0.717, 0.831] |
+| L_med | 0.787 | [0.667, 0.860] |
+| solidez | 0.767 | [0.658, 0.836] |
+| perimetro_mm | 0.736 | [0.641, 0.797] |
+
+Las cifras apenas cambian al pasar de 117 a 130 accesiones (diferencia máxima
+0.023), lo que indica estimaciones estables.
+
+**Cautela con `verde_norm`, `gli` y `a_sd`:** estimaciones de 0.83-0.88 pero
+intervalos que bajan hasta 0.47, señal de que unas pocas accesiones dominan.
+
+### Descartes
+**Fourier:** solo dos armónicos superan 0.4 (`efd_b6` 0.444, `efd_d6` 0.425) y
+ambos con intervalos que bajan de 0.25. En vainas nueve superaban 0.6. El
+contorno de una hoja compuesta depende de cómo quedaron dispuestos los
+folíolos al colocarla.
+
+**Número de folíolos:** subestima sistemáticamente (14 hojas con 1 folíolo y
+49 con 2, imposibles en una imparipinnada; 38.5% da número par). Verificado
+que no contamina los demás rasgos: corr(n_foliolos, area_mm2) = −0.013 y las
+máscaras son correctas en inspección visual de 12 casos extremos. Se conserva
+como diagnóstico. El conteo manual de campo es la fuente válida.
+
+### Redundancia
+`area_hull_mm2`, `largo_bbox_mm` y `perimetro_mm` correlacionan >0.90 con
+`area_mm2`. `croma` y `exg` con `b_med` (0.993 y 0.939). `gli` y `verde_norm`
+son idénticos (r = 1.000).
+
+Conjunto no redundante sugerido: `area_mm2`, `ancho_bbox_mm`, `solidez`,
+`a_med`, `L_med`, `tono_hab`.
+
+### Variación biológica
+CV interno del área foliar: mediana 20.4%, 9 accesiones de 130 por encima del
+40%. Inspección visual confirmó máscaras correctas: la variación es real,
+hojas de distinto tamaño de la misma planta.
