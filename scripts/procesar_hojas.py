@@ -41,7 +41,7 @@ import sys
 import time
 from collections import Counter
 from pathlib import Path
-
+import traceback
 import numpy as np
 import cv2
 from PIL import Image
@@ -87,28 +87,42 @@ def esta_dentro(rect, x, y, w, h, margen=12):
 # Aspecto hasta 0.80, no 0.70: las 5 fotos de CIAT17768 tienen la carta con
 # aspecto 0.71-0.72 y quedaban rechazadas por dos centesimas. La hoja da
 # 1.22-1.37, asi que 0.80 sigue separando con margen.
+CIERRES_CARTA = [25, 19, 15, 11, 9, 7]
+
+
 def bbox_colorchecker(rgb, sat_min=40, lleno_min=0.70,
-                      aspecto=(0.40, 0.80), cierre=25):
-    """Cierre de 25 px: con 45 la carta se fusiona con la hoja cuando esta
-    queda cerca (aspecto del contorno 1.24-1.27 en vez de 0.51); con 15 o 9
-    la carta se fragmenta y ningun trozo pasa el filtro de area.
-    Medido en 18 fotos: 25 da 18/18, los otros valores 15/18."""
+                      aspecto=(0.40, 0.80), cierres=CIERRES_CARTA):
+    """Cierre adaptativo: se prueban de mayor a menor y se toma el primero
+    que produce un candidato valido.
+
+    Un cierre grande une los parches de la carta entre si, pero si la hoja
+    queda cerca tambien la engancha y el contorno abarca ambas (aspecto
+    1.01-1.42 en vez de 0.50-0.57). Uno pequeno evita la fusion pero puede
+    fragmentar la carta. Cada foto necesita el suyo.
+
+    Medido: con 25 fijo fallaban 18 de 675; con el adaptativo se recuperan 15
+    y las que ya funcionaban resuelven todas en el primer intento (30/30 con
+    cierre 25), asi que el coste extra recae solo en las problematicas.
+    """
     hsv = cv2.cvtColor(rgb, cv2.COLOR_RGB2HSV)
-    m = ((hsv[..., 1] > 90) | (hsv[..., 2] < 70)).astype(np.uint8)*255
-    m = cv2.morphologyEx(m, cv2.MORPH_CLOSE, np.ones((cierre, cierre), np.uint8))
-    ct, _ = cv2.findContours(m, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
-    cands = []
-    for c in ct:
-        area = cv2.contourArea(c)
-        if area < 8000:
-            continue
-        x, y, w, h = cv2.boundingRect(c)
-        s = float(np.median(cv2.cvtColor(rgb[y:y+h, x:x+w],
-                                         cv2.COLOR_RGB2HSV)[..., 1]))
-        if (s >= sat_min and area/(w*h) >= lleno_min
-                and aspecto[0] <= w/max(1, h) <= aspecto[1]):
-            cands.append((area, (x, y, w, h)))
-    return max(cands, key=lambda t: t[0])[1] if cands else None
+    base = ((hsv[..., 1] > 90) | (hsv[..., 2] < 70)).astype(np.uint8)*255
+    for cc in cierres:
+        m = cv2.morphologyEx(base, cv2.MORPH_CLOSE, np.ones((cc, cc), np.uint8))
+        ct, _ = cv2.findContours(m, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
+        cands = []
+        for c in ct:
+            area = cv2.contourArea(c)
+            if area < 8000:
+                continue
+            x, y, w, h = cv2.boundingRect(c)
+            s = float(np.median(cv2.cvtColor(rgb[y:y+h, x:x+w],
+                                             cv2.COLOR_RGB2HSV)[..., 1]))
+            if (s >= sat_min and area/(w*h) >= lleno_min
+                    and aspecto[0] <= w/max(1, h) <= aspecto[1]):
+                cands.append((area, (x, y, w, h)))
+        if cands:
+            return max(cands, key=lambda t: t[0])[1]
+    return None
 
 def mascara_cuadro(rgb, bbox_cc):
     hsv = cv2.cvtColor(rgb, cv2.COLOR_RGB2HSV)
@@ -372,9 +386,15 @@ def procesar(ruta_cr3, ruta_mascara=None):
         avisos.append("BORDE")
     if d["solidez"] < 0.35 or d["solidez"] > 0.85:
         avisos.append(f"SOLIDEZ_HOJA:{d['solidez']:.2f}")
-    d["aviso"] = "; ".join(avisos)
+        d["aviso"] = "; ".join(avisos)
+
+    if ruta_mascara:
+        Image.fromarray(m).save(ruta_mascara)
+    return d, None
+
 
 def main():
+
     ap = argparse.ArgumentParser()
     ap.add_argument("--limite", type=int, default=0)
     args = ap.parse_args()
@@ -419,7 +439,12 @@ def main():
                 try:
                     d, err = procesar(p, mascaras / nom_m)
                 except Exception as e:
-                    d, err = None, f"{type(e).__name__}: {e}"[:150]
+                    # Se registra la LINEA del fallo: un TypeError sin
+                    # contexto no dice que funcion lo produjo.
+                    tb = traceback.format_exc().strip().splitlines()
+                    ln = [x for x in tb if "procesar_hojas.py" in x]
+                    donde = ln[-1].split(",")[1].strip() if ln else "?"
+                    d, err = None, f"{type(e).__name__} en {donde}: {e}"[:150]
                 if d is None:
                     fila.update(estado="ERROR", nota=err)
                     d = {}
@@ -445,9 +470,20 @@ def main():
     print("\nESTADO")
     for e, n in Counter(f["estado"] for f in filas).most_common():
         print(f"  {e:10} {n:>4}")
-    print("\nAVISOS Y ERRORES")
-    for a, n in Counter(f["nota"] for f in filas if f["nota"]).most_common():
+    print("\nERRORES")
+    for a, n in Counter(f["nota"] for f in filas
+                        if f["estado"] == "ERROR").most_common():
         print(f"  {n:>4}  {a}")
+    print("\nAVISOS (agrupados)")
+    tipos = Counter()
+    for f in filas:
+        if f["estado"] != "REVISAR":
+            continue
+        for t in ["PAR", "SOLIDEZ", "BORDE"]:
+            if t in f["nota"]:
+                tipos[t] += 1
+    for t, n in tipos.most_common():
+        print(f"  {n:>4}  {t}")
 
 
 if __name__ == "__main__":
