@@ -50,7 +50,7 @@ La lista puede crecer con subnotebooks; los números ya usados no se reutilizan.
 Tomadas de la revisión bibliográfica y de las decisiones del proyecto:
 
 - **Cifras**: cada cifra que aparezca en una figura o tabla se compara con su identificador en `cifras_clave.csv`; si no coincide, el notebook se detiene.
-- **Particiones**: siempre por accesión, y por sesión de fotografía si se conoce (P-04). Las fotos de una accesión nunca se reparten entre entrenamiento y prueba.
+- **Particiones**: siempre por accesión, estratificadas por día de fotografía y grupo de color (F-27). Las fotos de una accesión nunca se reparten entre entrenamiento y prueba; las métricas se reportan también por día y por bloque de normalización del color.
 - **Referencia independiente**: las máscaras de referencia se anotan desde cero, sin partir de ningún método, y una parte se anota dos veces.
 - **Métricas**: máscara con IoU, Dice y HD95; descriptor con Bland-Altman, concordancia de Lin y error absoluto; repetibilidad en tres niveles (F-12); color con ΔE2000.
 - **Incertidumbre**: toda comparación entre métodos se reporta con intervalos de confianza.

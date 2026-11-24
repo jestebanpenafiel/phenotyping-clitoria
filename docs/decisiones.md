@@ -219,5 +219,13 @@ Cada decisión que cambia cómo se miden, procesan, interpretan o guardan los da
 - **Excepción a F-18**: `catalogo.csv` se versiona en Git, aunque las figuras no.
 - **Motivo**: un estilo coherente con las figuras de referencia del proyecto y válido para las normas de cada producto.
 - **Sustituye a**: la paleta `theme_clitoria` para las figuras nuevas; las anteriores no se rehacen. Las versiones previas del módulo quedan en los commits `ec1141b` (Palmer penguins) y `d7c63e2` (tres paletas).
-- **Precisión (2026-11-24)**: los rótulos de las figuras van en inglés; los nombres de órgano se traducen con `NOMBRE_ORGANO` (pod, leaf, flower).
+- **Precisión (2026-11-24)**: los rótulos y los pies de las figuras van en inglés; los nombres de órgano se traducen con `NOMBRE_ORGANO` (pod, leaf, flower).
+- **Estado**: vigente.
+### F-27 · Partición por accesión, estratificada por día y color
+- **Fecha**: 2026-11-24
+- **Decisión**: en la serie del artículo, entrenamiento, validación y prueba se separan por accesión: todas las fotos de una accesión, incluidas las tomas repetidas de una flor (F-03), van al mismo conjunto. La selección de accesiones se estratifica por día de fotografía y por grupo de color dominante (F-10), de modo que la prueba incluya los dos bloques de normalización del color (febrero, con fondo; marzo, con carta) y flores blancas o crema.
+- **Control**: como un mismo día puede quedar en entrenamiento y en prueba, las métricas se reportan también por día y por bloque de normalización. Si el tiempo lo permite, se añade como análisis de sensibilidad una validación que deja fuera un día completo.
+- **Motivo**: cada accesión se fotografió en un solo día (P-04); agrupar por accesión deja muchos más grupos que agrupar por día (6 días en flor) y permite equilibrar el color y el bloque de normalización.
+- **Fuente**: P-04; `results/tables/articulo/0.2-jep-calidad-imagen/sesiones_fotos.csv`.
+- **Sustituye a**: la regla "por sesión de fotografía si se conoce" de `estructura_proyecto.md` y `propuesta_articulo.md`.
 - **Estado**: vigente.

@@ -33,7 +33,7 @@ Evaluar si la caracterización por imagen reproduce la caracterización manual d
 
 ## Diseño, en resumen
 
-- **Partición por accesión**: todas las fotos de una accesión van al mismo grupo (prueba, validación o entrenamiento); si se conocen las sesiones de fotografía (P-04), también se separan por sesión.
+- **Partición por accesión**: todas las fotos de una accesión van al mismo grupo (prueba, validación o entrenamiento), con la selección estratificada por día de fotografía y grupo de color; las métricas se reportan también por día y por bloque de normalización del color (F-27).
 - **Máscaras de referencia**: unas 25 accesiones de prueba con 2 flores cada una, anotadas **desde cero** por dos personas, sin partir de la máscara de ningún método. Una parte se anota dos veces para medir la variación entre anotadores, que es el techo de cualquier método.
 - **Guía de anotación**: la flor incluye el cáliz y el pedúnculo, como la medida del calibrador (P-01); el borde translúcido de los pétalos blancos sí es flor; la sombra no (F-08).
 - **Métodos de entrenamiento**: el clasificador de píxeles y la red se entrenan con las máscaras del método clásico revisadas, en CPU (P-13).

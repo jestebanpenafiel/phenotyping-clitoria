@@ -24,12 +24,6 @@ Lo que todavía no sabemos, no hemos verificado o no hemos decidido. Cada pregun
 - **Cómo se resuelve**: buscar en los notebooks 08 y 09.
 - **Relacionada con**: F-03.
 
-### P-04 · ¿Cuántas sesiones o días de fotografía hubo?
-- **Pregunta**: solo consta que hubo al menos una sesión por órgano.
-- **Por qué importa**: cualquier modelo que aprenda de las imágenes debe separar entrenamiento y prueba también por sesión, para no aprender la iluminación de un día en lugar de la planta.
-- **Respuesta parcial (2026-11-24)**: el número de días varía según el órgano.
-- **Cómo se resuelve**: leer las fechas de captura de los metadatos de las fotos.
-
 ### P-05 · ¿Dónde está la tabla de equivalencias RHS a CIELAB?
 - **Pregunta**: un registro dice que los valores CIELAB publicados de la carta RHS no bastaron y que se construyó una tabla propia con fotos del proyecto. No se ha localizado el archivo.
 - **Por qué importa**: es la referencia para traducir el color medido a códigos RHS.
@@ -112,6 +106,10 @@ Lo que todavía no sabemos, no hemos verificado o no hemos decidido. Cada pregun
 
 ## Resueltas
 
+### P-04 · ¿Cuántas sesiones o días de fotografía hubo? — resuelta 2026-11-24
+- **Respuesta**: vainas y hojas se fotografiaron en 5 días (16, 17, 18, 19 y 23 de febrero de 2026) y flores en 6 (23 a 26 de febrero, 17 y 18 de marzo). Cada accesión se fotografió en un solo día por órgano, salvo una accesión de hoja. En flor, todas las fotos de febrero se normalizaron con el fondo y todas las de marzo con la carta.
+- **Método**: fecha de modificación de cada CR3, validada contra la fecha EXIF de su JPG (diferencia de 1 a 3 s en los 2 338 pares). Notebook `0.2-jep-calidad-imagen`, celdas 0.2-C04 a 0.2-C06; tabla `results/tables/articulo/0.2-jep-calidad-imagen/sesiones_fotos.csv`.
+- **Consecuencia**: la accesión está anidada en el día. La partición se decide en F-27.
 ### P-12 · ¿Cuál es el producto robusto? — resuelta 2026-11-24
 - **Respuesta**: la propuesta "From calipers to neural networks" (`docs/propuesta_articulo.md`), desarrollada primero con alcance acotado para la asignatura y después completa para CIAT.
 - **Decisión**: F-22.
