@@ -30,3 +30,6 @@ reports/salida/
 # --- Borradores de articulos y avances (no se versionan)
 borradores/
 *.docx
+
+# --- Versiones archivadas (su historia queda en Git; ver docs/archivo_manifiesto.csv)
+_archivo/
