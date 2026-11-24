@@ -1,125 +1,153 @@
 ﻿id,bloque,cifra,valor,unidad,fuente,calculo,generado,commit
-CO-01,coleccion,Accesiones en la tabla final,136,accesiones,tabla_accesiones_media.csv,filas,2026-11-23 22:12,2a8e1b0
-CO-02,coleccion,Accesiones con pais de origen en el pasaporte,43,accesiones,tabla_accesiones_media.csv:origin_country,valores no nulos,2026-11-23 22:12,2a8e1b0
-CO-03,coleccion,Paises de origen distintos,15,paises,tabla_accesiones_media.csv:origin_country,valores unicos,2026-11-23 22:12,2a8e1b0
-CB-01,cobertura,Accesiones con fotos de vaina,135,accesiones,tabla_accesiones_media.csv:n_vaina_imagen,> 0,2026-11-23 22:12,2a8e1b0
-CB-02,cobertura,Accesiones con medida manual de vaina,136,accesiones,tabla_accesiones_media.csv:vaina_man_pod_length_mm,valores no nulos,2026-11-23 22:12,2a8e1b0
-CB-03,cobertura,Fotos procesadas de vaina,675,fotos,rasgos_vainas.csv,filas,2026-11-23 22:12,2a8e1b0
-CB-04,cobertura,Individuos de vaina tras depurar,660,individuos,individuos_vaina.csv,filas,2026-11-23 22:12,2a8e1b0
-CB-05,cobertura,Individuos de vaina en el conjunto balanceado,660,individuos,balanceado_vaina.csv,filas,2026-11-23 22:12,2a8e1b0
-CB-06,cobertura,Accesiones con 5 individuos de vaina en el balanceado,120,accesiones,balanceado_vaina.csv,accesiones con 5 filas,2026-11-23 22:12,2a8e1b0
-CB-07,cobertura,Accesiones con fotos de hoja,135,accesiones,tabla_accesiones_media.csv:n_hoja_imagen,> 0,2026-11-23 22:12,2a8e1b0
-CB-08,cobertura,Accesiones con medida manual de hoja,136,accesiones,tabla_accesiones_media.csv:hoja_man_leaf_length_mm,valores no nulos,2026-11-23 22:12,2a8e1b0
-CB-09,cobertura,Fotos procesadas de hoja,675,fotos,rasgos_hojas.csv,filas,2026-11-23 22:12,2a8e1b0
-CB-10,cobertura,Individuos de hoja tras depurar,654,individuos,individuos_hoja.csv,filas,2026-11-23 22:12,2a8e1b0
-CB-11,cobertura,Individuos de hoja en el conjunto balanceado,654,individuos,balanceado_hoja.csv,filas,2026-11-23 22:12,2a8e1b0
-CB-12,cobertura,Accesiones con 5 individuos de hoja en el balanceado,114,accesiones,balanceado_hoja.csv,accesiones con 5 filas,2026-11-23 22:12,2a8e1b0
-CB-13,cobertura,Accesiones con fotos de flor,126,accesiones,tabla_accesiones_media.csv:n_flor_imagen,> 0,2026-11-23 22:12,2a8e1b0
-CB-14,cobertura,Accesiones con medida manual de flor,136,accesiones,tabla_accesiones_media.csv:flor_man_flower_length_mm,valores no nulos,2026-11-23 22:12,2a8e1b0
-CB-15,cobertura,Fotos procesadas de flor,804,fotos,rasgos_flores.csv,filas,2026-11-23 22:12,2a8e1b0
-CB-16,cobertura,Individuos de flor tras depurar,376,individuos,individuos_flor.csv,filas,2026-11-23 22:12,2a8e1b0
-CB-17,cobertura,Individuos de flor en el conjunto balanceado,375,individuos,balanceado_flor.csv,filas,2026-11-23 22:12,2a8e1b0
-CB-18,cobertura,Accesiones con 3 individuos de flor en el balanceado,124,accesiones,balanceado_flor.csv,accesiones con 3 filas,2026-11-23 22:12,2a8e1b0
-CL-01,color,Error de color frente a la carta: vaina,3.38,dE2000,metadata/calibracion_color.json:error_dE2000,registrado al calibrar,2026-11-23 22:12,2a8e1b0
-CL-02,color,Error de color frente a la carta: hoja,3.54,dE2000,metadata/calibracion_color.json:error_dE2000,registrado al calibrar,2026-11-23 22:12,2a8e1b0
-CL-03,color,Error de color frente a la carta: flor,2.84,dE2000,metadata/calibracion_color.json:error_dE2000,registrado al calibrar,2026-11-23 22:12,2a8e1b0
-CL-04,color,Error de color frente a la carta: flor_sin_carta,3.02,dE2000,metadata/calibracion_color.json:error_dE2000,registrado al calibrar,2026-11-23 22:12,2a8e1b0
-CL-05,color,Fotos de flor normalizadas con: fondo,515,fotos,flores_recalculadas.csv:fuente_gris,conteo,2026-11-23 22:12,2a8e1b0
-CL-06,color,Fotos de flor normalizadas con: carta,289,fotos,flores_recalculadas.csv:fuente_gris,conteo,2026-11-23 22:12,2a8e1b0
-CL-07,color,Fotos de flor del grupo purpura oscura,597,fotos,rasgos_flores.csv:grupo_color,conteo,2026-11-23 22:12,2a8e1b0
-CL-08,color,Fotos de flor del grupo blanca/crema,135,fotos,rasgos_flores.csv:grupo_color,conteo,2026-11-23 22:12,2a8e1b0
-CL-09,color,Fotos de flor del grupo azul,72,fotos,rasgos_flores.csv:grupo_color,conteo,2026-11-23 22:12,2a8e1b0
-CL-10,color,Accesiones con grupo dominante purpura oscura,96,accesiones,tabla_accesiones_media.csv:flor_grupo_dominante,conteo,2026-11-23 22:12,2a8e1b0
-CL-11,color,Accesiones con grupo dominante blanca/crema,19,accesiones,tabla_accesiones_media.csv:flor_grupo_dominante,conteo,2026-11-23 22:12,2a8e1b0
-CL-12,color,Accesiones con grupo dominante azul,11,accesiones,tabla_accesiones_media.csv:flor_grupo_dominante,conteo,2026-11-23 22:12,2a8e1b0
-CL-13,color,Accesiones con flor polimorfica en color,27,accesiones,tabla_accesiones_media.csv:flor_polimorfica,verdaderos,2026-11-23 22:12,2a8e1b0
-CL-14,color,Accesiones que segregan flor blanca,11,accesiones,tabla_accesiones_media.csv:flor_segrega_blanco,verdaderos,2026-11-23 22:12,2a8e1b0
-HA-01,halo,"Mediana del cambio de area por quitar el halo, todas las flores",-0.337,%,flores_recalculadas.csv:cambio_halo_pct,mediana,2026-11-23 22:12,2a8e1b0
-HA-02,halo,"Mediana del cambio de area por el halo, grupo azul",-0.503,%,flores_recalculadas.csv + rasgos_flores.csv,mediana por grupo de color,2026-11-23 22:12,2a8e1b0
-HA-03,halo,"Mediana del cambio de area por el halo, grupo blanca/crema",-1.882,%,flores_recalculadas.csv + rasgos_flores.csv,mediana por grupo de color,2026-11-23 22:12,2a8e1b0
-HA-04,halo,"Mediana del cambio de area por el halo, grupo purpura oscura",-0.287,%,flores_recalculadas.csv + rasgos_flores.csv,mediana por grupo de color,2026-11-23 22:12,2a8e1b0
-HA-05,halo,CIAT22624: area media antes de quitar el halo,1152.871,mm2,flores_recalculadas.csv:area_original_mm2,media de sus fotos,2026-11-23 22:12,2a8e1b0
-HA-06,halo,CIAT22624: area media despues de quitar el halo,937.519,mm2,flores_recalculadas.csv:area_mm2,media de sus fotos,2026-11-23 22:12,2a8e1b0
-RP-01,repetibilidad,Rasgos de imagen evaluados,232,rasgos,repetibilidad_final.csv,filas,2026-11-23 22:12,2a8e1b0
-RP-02,repetibilidad,Rasgos utiles (limite inferior del IC >= 0.6),76,rasgos,repetibilidad_final.csv,util,2026-11-23 22:12,2a8e1b0
-RP-03,repetibilidad,Rasgos utiles de flor,32 de 71,rasgos,repetibilidad_final.csv,util por organo,2026-11-23 22:12,2a8e1b0
-RP-04,repetibilidad,Rasgos utiles de hoja,19 de 59,rasgos,repetibilidad_final.csv,util por organo,2026-11-23 22:12,2a8e1b0
-RP-05,repetibilidad,Rasgos utiles de vaina,25 de 102,rasgos,repetibilidad_final.csv,util por organo,2026-11-23 22:12,2a8e1b0
-RP-06,repetibilidad,"Rasgos utiles: color, otros",44 de 53,rasgos,repetibilidad_final.csv,util por tipo y familia; Fourier = nombre con efd,2026-11-23 22:12,2a8e1b0
-RP-07,repetibilidad,"Rasgos utiles: forma/tamano, Fourier",14 de 151,rasgos,repetibilidad_final.csv,util por tipo y familia; Fourier = nombre con efd,2026-11-23 22:12,2a8e1b0
-RP-08,repetibilidad,"Rasgos utiles: forma/tamano, otros",18 de 28,rasgos,repetibilidad_final.csv,util por tipo y familia; Fourier = nombre con efd,2026-11-23 22:12,2a8e1b0
-RP-09,repetibilidad,Nivel robusto: IC inferior >= 0.6,76,rasgos,repetibilidad_final.csv,util,2026-11-23 22:12,2a8e1b0
-RP-10,repetibilidad,"Nivel con cautela: estimacion >= 0.6, IC inferior < 0.6",26,rasgos,repetibilidad_final.csv,no util y r_media >= 0.6,2026-11-23 22:12,2a8e1b0
-RP-11,repetibilidad,Nivel exploratorio: estimacion < 0.6,130,rasgos,repetibilidad_final.csv,r_media < 0.6,2026-11-23 22:12,2a8e1b0
-RP-12,repetibilidad,Rasgos utiles de flor: coeficientes de Fourier,1 de 37,rasgos,repetibilidad_final.csv,util por organo y familia; Fourier = nombre con efd,2026-11-23 22:12,2a8e1b0
-RP-13,repetibilidad,Rasgos utiles de flor: color y forma clasica,31 de 34,rasgos,repetibilidad_final.csv,util por organo y familia; Fourier = nombre con efd,2026-11-23 22:12,2a8e1b0
-RP-14,repetibilidad,Rasgos utiles de hoja: coeficientes de Fourier,0 de 37,rasgos,repetibilidad_final.csv,util por organo y familia; Fourier = nombre con efd,2026-11-23 22:12,2a8e1b0
-RP-15,repetibilidad,Rasgos utiles de hoja: color y forma clasica,19 de 22,rasgos,repetibilidad_final.csv,util por organo y familia; Fourier = nombre con efd,2026-11-23 22:12,2a8e1b0
-RP-16,repetibilidad,Rasgos utiles de vaina: coeficientes de Fourier,13 de 77,rasgos,repetibilidad_final.csv,util por organo y familia; Fourier = nombre con efd,2026-11-23 22:12,2a8e1b0
-RP-17,repetibilidad,Rasgos utiles de vaina: color y forma clasica,12 de 25,rasgos,repetibilidad_final.csv,util por organo y familia; Fourier = nombre con efd,2026-11-23 22:12,2a8e1b0
-RP-18,repetibilidad,"Nivel robusto, flor",32,rasgos,repetibilidad_final.csv,util,2026-11-23 22:12,2a8e1b0
-RP-19,repetibilidad,"Nivel con cautela, flor",5,rasgos,repetibilidad_final.csv,no util y r_media >= 0.6,2026-11-23 22:12,2a8e1b0
-RP-20,repetibilidad,"Nivel exploratorio, flor",34,rasgos,repetibilidad_final.csv,r_media < 0.6,2026-11-23 22:12,2a8e1b0
-RP-21,repetibilidad,"Nivel robusto, hoja",19,rasgos,repetibilidad_final.csv,util,2026-11-23 22:12,2a8e1b0
-RP-22,repetibilidad,"Nivel con cautela, hoja",1,rasgos,repetibilidad_final.csv,no util y r_media >= 0.6,2026-11-23 22:12,2a8e1b0
-RP-23,repetibilidad,"Nivel exploratorio, hoja",39,rasgos,repetibilidad_final.csv,r_media < 0.6,2026-11-23 22:12,2a8e1b0
-RP-24,repetibilidad,"Nivel robusto, vaina",25,rasgos,repetibilidad_final.csv,util,2026-11-23 22:12,2a8e1b0
-RP-25,repetibilidad,"Nivel con cautela, vaina",20,rasgos,repetibilidad_final.csv,no util y r_media >= 0.6,2026-11-23 22:12,2a8e1b0
-RP-26,repetibilidad,"Nivel exploratorio, vaina",57,rasgos,repetibilidad_final.csv,r_media < 0.6,2026-11-23 22:12,2a8e1b0
-VA-01,validacion,"vaina, largo: accesiones comparadas",135,accesiones,tabla_accesiones_media.csv:vaina_largo_eje_mm frente a vaina_man_pod_length_mm,medias por accesion,2026-11-23 22:12,2a8e1b0
-VA-02,validacion,"vaina, largo: media imagen",106.682,mm,tabla_accesiones_media.csv:vaina_largo_eje_mm frente a vaina_man_pod_length_mm,media,2026-11-23 22:12,2a8e1b0
-VA-03,validacion,"vaina, largo: media calibrador",103.763,mm,tabla_accesiones_media.csv:vaina_largo_eje_mm frente a vaina_man_pod_length_mm,media,2026-11-23 22:12,2a8e1b0
-VA-04,validacion,"vaina, largo: sesgo (imagen - calibrador)",2.919,mm,tabla_accesiones_media.csv:vaina_largo_eje_mm frente a vaina_man_pod_length_mm,Bland-Altman,2026-11-23 22:12,2a8e1b0
-VA-05,validacion,"vaina, largo: limite de acuerdo inferior",-5.429,mm,tabla_accesiones_media.csv:vaina_largo_eje_mm frente a vaina_man_pod_length_mm,sesgo - 1.96 DE,2026-11-23 22:12,2a8e1b0
-VA-06,validacion,"vaina, largo: limite de acuerdo superior",11.267,mm,tabla_accesiones_media.csv:vaina_largo_eje_mm frente a vaina_man_pod_length_mm,sesgo + 1.96 DE,2026-11-23 22:12,2a8e1b0
-VA-07,validacion,"vaina, largo: correlacion de Pearson",0.923,r,tabla_accesiones_media.csv:vaina_largo_eje_mm frente a vaina_man_pod_length_mm,,2026-11-23 22:12,2a8e1b0
-VA-08,validacion,"vaina, largo: concordancia de Lin",0.891,CCC,tabla_accesiones_media.csv:vaina_largo_eje_mm frente a vaina_man_pod_length_mm,,2026-11-23 22:12,2a8e1b0
-VA-09,validacion,"vaina, ancho medio: accesiones comparadas",135,accesiones,tabla_accesiones_media.csv:vaina_ancho_medio_mm frente a vaina_man_pod_width_mm,medias por accesion,2026-11-23 22:12,2a8e1b0
-VA-10,validacion,"vaina, ancho medio: media imagen",8.361,mm,tabla_accesiones_media.csv:vaina_ancho_medio_mm frente a vaina_man_pod_width_mm,media,2026-11-23 22:12,2a8e1b0
-VA-11,validacion,"vaina, ancho medio: media calibrador",9.66,mm,tabla_accesiones_media.csv:vaina_ancho_medio_mm frente a vaina_man_pod_width_mm,media,2026-11-23 22:12,2a8e1b0
-VA-12,validacion,"vaina, ancho medio: sesgo (imagen - calibrador)",-1.299,mm,tabla_accesiones_media.csv:vaina_ancho_medio_mm frente a vaina_man_pod_width_mm,Bland-Altman,2026-11-23 22:12,2a8e1b0
-VA-13,validacion,"vaina, ancho medio: limite de acuerdo inferior",-3.316,mm,tabla_accesiones_media.csv:vaina_ancho_medio_mm frente a vaina_man_pod_width_mm,sesgo - 1.96 DE,2026-11-23 22:12,2a8e1b0
-VA-14,validacion,"vaina, ancho medio: limite de acuerdo superior",0.717,mm,tabla_accesiones_media.csv:vaina_ancho_medio_mm frente a vaina_man_pod_width_mm,sesgo + 1.96 DE,2026-11-23 22:12,2a8e1b0
-VA-15,validacion,"vaina, ancho medio: correlacion de Pearson",0.424,r,tabla_accesiones_media.csv:vaina_ancho_medio_mm frente a vaina_man_pod_width_mm,,2026-11-23 22:12,2a8e1b0
-VA-16,validacion,"vaina, ancho medio: concordancia de Lin",0.174,CCC,tabla_accesiones_media.csv:vaina_ancho_medio_mm frente a vaina_man_pod_width_mm,,2026-11-23 22:12,2a8e1b0
-VA-17,validacion,"vaina, ancho maximo: accesiones comparadas",135,accesiones,tabla_accesiones_media.csv:vaina_ancho_max_mm frente a vaina_man_pod_width_mm,medias por accesion,2026-11-23 22:12,2a8e1b0
-VA-18,validacion,"vaina, ancho maximo: media imagen",10.885,mm,tabla_accesiones_media.csv:vaina_ancho_max_mm frente a vaina_man_pod_width_mm,media,2026-11-23 22:12,2a8e1b0
-VA-19,validacion,"vaina, ancho maximo: media calibrador",9.66,mm,tabla_accesiones_media.csv:vaina_ancho_max_mm frente a vaina_man_pod_width_mm,media,2026-11-23 22:12,2a8e1b0
-VA-20,validacion,"vaina, ancho maximo: sesgo (imagen - calibrador)",1.225,mm,tabla_accesiones_media.csv:vaina_ancho_max_mm frente a vaina_man_pod_width_mm,Bland-Altman,2026-11-23 22:12,2a8e1b0
-VA-21,validacion,"vaina, ancho maximo: limite de acuerdo inferior",-0.687,mm,tabla_accesiones_media.csv:vaina_ancho_max_mm frente a vaina_man_pod_width_mm,sesgo - 1.96 DE,2026-11-23 22:12,2a8e1b0
-VA-22,validacion,"vaina, ancho maximo: limite de acuerdo superior",3.137,mm,tabla_accesiones_media.csv:vaina_ancho_max_mm frente a vaina_man_pod_width_mm,sesgo + 1.96 DE,2026-11-23 22:12,2a8e1b0
-VA-23,validacion,"vaina, ancho maximo: correlacion de Pearson",0.523,r,tabla_accesiones_media.csv:vaina_ancho_max_mm frente a vaina_man_pod_width_mm,,2026-11-23 22:12,2a8e1b0
-VA-24,validacion,"vaina, ancho maximo: concordancia de Lin",0.267,CCC,tabla_accesiones_media.csv:vaina_ancho_max_mm frente a vaina_man_pod_width_mm,,2026-11-23 22:12,2a8e1b0
-VA-25,validacion,"hoja, largo: accesiones comparadas",135,accesiones,tabla_accesiones_media.csv:hoja_largo_bbox_mm frente a hoja_man_leaf_length_mm,medias por accesion,2026-11-23 22:12,2a8e1b0
-VA-26,validacion,"hoja, largo: media imagen",94.658,mm,tabla_accesiones_media.csv:hoja_largo_bbox_mm frente a hoja_man_leaf_length_mm,media,2026-11-23 22:12,2a8e1b0
-VA-27,validacion,"hoja, largo: media calibrador",105.516,mm,tabla_accesiones_media.csv:hoja_largo_bbox_mm frente a hoja_man_leaf_length_mm,media,2026-11-23 22:12,2a8e1b0
-VA-28,validacion,"hoja, largo: sesgo (imagen - calibrador)",-10.857,mm,tabla_accesiones_media.csv:hoja_largo_bbox_mm frente a hoja_man_leaf_length_mm,Bland-Altman,2026-11-23 22:12,2a8e1b0
-VA-29,validacion,"hoja, largo: limite de acuerdo inferior",-21.69,mm,tabla_accesiones_media.csv:hoja_largo_bbox_mm frente a hoja_man_leaf_length_mm,sesgo - 1.96 DE,2026-11-23 22:12,2a8e1b0
-VA-30,validacion,"hoja, largo: limite de acuerdo superior",-0.025,mm,tabla_accesiones_media.csv:hoja_largo_bbox_mm frente a hoja_man_leaf_length_mm,sesgo + 1.96 DE,2026-11-23 22:12,2a8e1b0
-VA-31,validacion,"hoja, largo: correlacion de Pearson",0.911,r,tabla_accesiones_media.csv:hoja_largo_bbox_mm frente a hoja_man_leaf_length_mm,,2026-11-23 22:12,2a8e1b0
-VA-32,validacion,"hoja, largo: concordancia de Lin",0.677,CCC,tabla_accesiones_media.csv:hoja_largo_bbox_mm frente a hoja_man_leaf_length_mm,,2026-11-23 22:12,2a8e1b0
-VA-33,validacion,"hoja, ancho: accesiones comparadas",135,accesiones,tabla_accesiones_media.csv:hoja_ancho_bbox_mm frente a hoja_man_leaf_width_mm,medias por accesion,2026-11-23 22:12,2a8e1b0
-VA-34,validacion,"hoja, ancho: media imagen",81.044,mm,tabla_accesiones_media.csv:hoja_ancho_bbox_mm frente a hoja_man_leaf_width_mm,media,2026-11-23 22:12,2a8e1b0
-VA-35,validacion,"hoja, ancho: media calibrador",80.993,mm,tabla_accesiones_media.csv:hoja_ancho_bbox_mm frente a hoja_man_leaf_width_mm,media,2026-11-23 22:12,2a8e1b0
-VA-36,validacion,"hoja, ancho: sesgo (imagen - calibrador)",0.051,mm,tabla_accesiones_media.csv:hoja_ancho_bbox_mm frente a hoja_man_leaf_width_mm,Bland-Altman,2026-11-23 22:12,2a8e1b0
-VA-37,validacion,"hoja, ancho: limite de acuerdo inferior",-11.158,mm,tabla_accesiones_media.csv:hoja_ancho_bbox_mm frente a hoja_man_leaf_width_mm,sesgo - 1.96 DE,2026-11-23 22:12,2a8e1b0
-VA-38,validacion,"hoja, ancho: limite de acuerdo superior",11.26,mm,tabla_accesiones_media.csv:hoja_ancho_bbox_mm frente a hoja_man_leaf_width_mm,sesgo + 1.96 DE,2026-11-23 22:12,2a8e1b0
-VA-39,validacion,"hoja, ancho: correlacion de Pearson",0.858,r,tabla_accesiones_media.csv:hoja_ancho_bbox_mm frente a hoja_man_leaf_width_mm,,2026-11-23 22:12,2a8e1b0
-VA-40,validacion,"hoja, ancho: concordancia de Lin",0.857,CCC,tabla_accesiones_media.csv:hoja_ancho_bbox_mm frente a hoja_man_leaf_width_mm,,2026-11-23 22:12,2a8e1b0
-VA-41,validacion,"flor, largo: accesiones comparadas",126,accesiones,tabla_accesiones_media.csv:flor_largo_mm frente a flor_man_flower_length_mm,medias por accesion,2026-11-23 22:12,2a8e1b0
-VA-42,validacion,"flor, largo: media imagen",51.183,mm,tabla_accesiones_media.csv:flor_largo_mm frente a flor_man_flower_length_mm,media,2026-11-23 22:12,2a8e1b0
-VA-43,validacion,"flor, largo: media calibrador",59.304,mm,tabla_accesiones_media.csv:flor_largo_mm frente a flor_man_flower_length_mm,media,2026-11-23 22:12,2a8e1b0
-VA-44,validacion,"flor, largo: sesgo (imagen - calibrador)",-8.121,mm,tabla_accesiones_media.csv:flor_largo_mm frente a flor_man_flower_length_mm,Bland-Altman,2026-11-23 22:12,2a8e1b0
-VA-45,validacion,"flor, largo: limite de acuerdo inferior",-14.185,mm,tabla_accesiones_media.csv:flor_largo_mm frente a flor_man_flower_length_mm,sesgo - 1.96 DE,2026-11-23 22:12,2a8e1b0
-VA-46,validacion,"flor, largo: limite de acuerdo superior",-2.056,mm,tabla_accesiones_media.csv:flor_largo_mm frente a flor_man_flower_length_mm,sesgo + 1.96 DE,2026-11-23 22:12,2a8e1b0
-VA-47,validacion,"flor, largo: correlacion de Pearson",0.809,r,tabla_accesiones_media.csv:flor_largo_mm frente a flor_man_flower_length_mm,,2026-11-23 22:12,2a8e1b0
-VA-48,validacion,"flor, largo: concordancia de Lin",0.315,CCC,tabla_accesiones_media.csv:flor_largo_mm frente a flor_man_flower_length_mm,,2026-11-23 22:12,2a8e1b0
-VA-49,validacion,"flor, ancho: accesiones comparadas",126,accesiones,tabla_accesiones_media.csv:flor_ancho_mm frente a flor_man_flower_width_mm,medias por accesion,2026-11-23 22:12,2a8e1b0
-VA-50,validacion,"flor, ancho: media imagen",34.892,mm,tabla_accesiones_media.csv:flor_ancho_mm frente a flor_man_flower_width_mm,media,2026-11-23 22:12,2a8e1b0
-VA-51,validacion,"flor, ancho: media calibrador",33.24,mm,tabla_accesiones_media.csv:flor_ancho_mm frente a flor_man_flower_width_mm,media,2026-11-23 22:12,2a8e1b0
-VA-52,validacion,"flor, ancho: sesgo (imagen - calibrador)",1.652,mm,tabla_accesiones_media.csv:flor_ancho_mm frente a flor_man_flower_width_mm,Bland-Altman,2026-11-23 22:12,2a8e1b0
-VA-53,validacion,"flor, ancho: limite de acuerdo inferior",-4.91,mm,tabla_accesiones_media.csv:flor_ancho_mm frente a flor_man_flower_width_mm,sesgo - 1.96 DE,2026-11-23 22:12,2a8e1b0
-VA-54,validacion,"flor, ancho: limite de acuerdo superior",8.213,mm,tabla_accesiones_media.csv:flor_ancho_mm frente a flor_man_flower_width_mm,sesgo + 1.96 DE,2026-11-23 22:12,2a8e1b0
-VA-55,validacion,"flor, ancho: correlacion de Pearson",0.781,r,tabla_accesiones_media.csv:flor_ancho_mm frente a flor_man_flower_width_mm,,2026-11-23 22:12,2a8e1b0
-VA-56,validacion,"flor, ancho: concordancia de Lin",0.739,CCC,tabla_accesiones_media.csv:flor_ancho_mm frente a flor_man_flower_width_mm,,2026-11-23 22:12,2a8e1b0
-IN-01,integracion,Rasgos seleccionados para la integracion,40,rasgos,integracion/I03_seleccion_final.csv,filas,2026-11-23 22:12,2a8e1b0
+CO-01,coleccion,Accesiones en la tabla final,136,accesiones,tabla_accesiones_media.csv,filas,2026-11-24 11:44,fdf7d68
+CO-02,coleccion,Accesiones con pais de origen en el pasaporte,43,accesiones,tabla_accesiones_media.csv:origin_country,valores no nulos,2026-11-24 11:44,fdf7d68
+CO-03,coleccion,Paises de origen distintos,15,paises,tabla_accesiones_media.csv:origin_country,valores unicos,2026-11-24 11:44,fdf7d68
+CB-01,cobertura,Accesiones con fotos de vaina,135,accesiones,tabla_accesiones_media.csv:n_vaina_imagen,> 0,2026-11-24 11:44,fdf7d68
+CB-02,cobertura,Accesiones con medida manual de vaina,136,accesiones,tabla_accesiones_media.csv:vaina_man_pod_length_mm,valores no nulos,2026-11-24 11:44,fdf7d68
+CB-03,cobertura,Fotos procesadas de vaina,675,fotos,rasgos_vainas.csv,filas,2026-11-24 11:44,fdf7d68
+CB-04,cobertura,Individuos de vaina tras depurar,660,individuos,individuos_vaina.csv,filas,2026-11-24 11:44,fdf7d68
+CB-05,cobertura,Individuos de vaina en el conjunto balanceado,660,individuos,balanceado_vaina.csv,filas,2026-11-24 11:44,fdf7d68
+CB-06,cobertura,Accesiones con 5 individuos de vaina en el balanceado,120,accesiones,balanceado_vaina.csv,accesiones con 5 filas,2026-11-24 11:44,fdf7d68
+CB-07,cobertura,Accesiones con fotos de hoja,135,accesiones,tabla_accesiones_media.csv:n_hoja_imagen,> 0,2026-11-24 11:44,fdf7d68
+CB-08,cobertura,Accesiones con medida manual de hoja,136,accesiones,tabla_accesiones_media.csv:hoja_man_leaf_length_mm,valores no nulos,2026-11-24 11:44,fdf7d68
+CB-09,cobertura,Fotos procesadas de hoja,675,fotos,rasgos_hojas.csv,filas,2026-11-24 11:44,fdf7d68
+CB-10,cobertura,Individuos de hoja tras depurar,654,individuos,individuos_hoja.csv,filas,2026-11-24 11:44,fdf7d68
+CB-11,cobertura,Individuos de hoja en el conjunto balanceado,654,individuos,balanceado_hoja.csv,filas,2026-11-24 11:44,fdf7d68
+CB-12,cobertura,Accesiones con 5 individuos de hoja en el balanceado,114,accesiones,balanceado_hoja.csv,accesiones con 5 filas,2026-11-24 11:44,fdf7d68
+CB-13,cobertura,Accesiones con fotos de flor,126,accesiones,tabla_accesiones_media.csv:n_flor_imagen,> 0,2026-11-24 11:44,fdf7d68
+CB-14,cobertura,Accesiones con medida manual de flor,136,accesiones,tabla_accesiones_media.csv:flor_man_flower_length_mm,valores no nulos,2026-11-24 11:44,fdf7d68
+CB-15,cobertura,Fotos procesadas de flor,804,fotos,rasgos_flores.csv,filas,2026-11-24 11:44,fdf7d68
+CB-16,cobertura,Individuos de flor tras depurar,376,individuos,individuos_flor.csv,filas,2026-11-24 11:44,fdf7d68
+CB-17,cobertura,Individuos de flor en el conjunto balanceado,375,individuos,balanceado_flor.csv,filas,2026-11-24 11:44,fdf7d68
+CB-18,cobertura,Accesiones con 3 individuos de flor en el balanceado,124,accesiones,balanceado_flor.csv,accesiones con 3 filas,2026-11-24 11:44,fdf7d68
+CL-01,color,Error de color frente a la carta: vaina,3.38,dE2000,metadata/calibracion_color.json:error_dE2000,registrado al calibrar,2026-11-24 11:44,fdf7d68
+CL-02,color,Error de color frente a la carta: hoja,3.54,dE2000,metadata/calibracion_color.json:error_dE2000,registrado al calibrar,2026-11-24 11:44,fdf7d68
+CL-03,color,Error de color frente a la carta: flor,2.84,dE2000,metadata/calibracion_color.json:error_dE2000,registrado al calibrar,2026-11-24 11:44,fdf7d68
+CL-04,color,Error de color frente a la carta: flor_sin_carta,3.02,dE2000,metadata/calibracion_color.json:error_dE2000,registrado al calibrar,2026-11-24 11:44,fdf7d68
+CL-05,color,Fotos de flor normalizadas con: fondo,515,fotos,flores_recalculadas.csv:fuente_gris,conteo,2026-11-24 11:44,fdf7d68
+CL-06,color,Fotos de flor normalizadas con: carta,289,fotos,flores_recalculadas.csv:fuente_gris,conteo,2026-11-24 11:44,fdf7d68
+CL-07,color,Fotos de flor del grupo purpura oscura,597,fotos,rasgos_flores.csv:grupo_color,conteo,2026-11-24 11:44,fdf7d68
+CL-08,color,Fotos de flor del grupo blanca/crema,135,fotos,rasgos_flores.csv:grupo_color,conteo,2026-11-24 11:44,fdf7d68
+CL-09,color,Fotos de flor del grupo azul,72,fotos,rasgos_flores.csv:grupo_color,conteo,2026-11-24 11:44,fdf7d68
+CL-10,color,Accesiones con grupo dominante purpura oscura,96,accesiones,tabla_accesiones_media.csv:flor_grupo_dominante,conteo,2026-11-24 11:44,fdf7d68
+CL-11,color,Accesiones con grupo dominante blanca/crema,19,accesiones,tabla_accesiones_media.csv:flor_grupo_dominante,conteo,2026-11-24 11:44,fdf7d68
+CL-12,color,Accesiones con grupo dominante azul,11,accesiones,tabla_accesiones_media.csv:flor_grupo_dominante,conteo,2026-11-24 11:44,fdf7d68
+CL-13,color,Accesiones con flor polimorfica en color,27,accesiones,tabla_accesiones_media.csv:flor_polimorfica,verdaderos,2026-11-24 11:44,fdf7d68
+CL-14,color,Accesiones que segregan flor blanca,11,accesiones,tabla_accesiones_media.csv:flor_segrega_blanco,verdaderos,2026-11-24 11:44,fdf7d68
+HA-01,halo,"Mediana del cambio de area por quitar el halo, todas las flores",-0.337,%,flores_recalculadas.csv:cambio_halo_pct,mediana,2026-11-24 11:44,fdf7d68
+HA-02,halo,"Mediana del cambio de area por el halo, grupo azul",-0.503,%,flores_recalculadas.csv + rasgos_flores.csv,mediana por grupo de color,2026-11-24 11:44,fdf7d68
+HA-03,halo,"Mediana del cambio de area por el halo, grupo blanca/crema",-1.882,%,flores_recalculadas.csv + rasgos_flores.csv,mediana por grupo de color,2026-11-24 11:44,fdf7d68
+HA-04,halo,"Mediana del cambio de area por el halo, grupo purpura oscura",-0.287,%,flores_recalculadas.csv + rasgos_flores.csv,mediana por grupo de color,2026-11-24 11:44,fdf7d68
+HA-05,halo,CIAT22624: area media antes de quitar el halo,1152.871,mm2,flores_recalculadas.csv:area_original_mm2,media de sus fotos,2026-11-24 11:44,fdf7d68
+HA-06,halo,CIAT22624: area media despues de quitar el halo,937.519,mm2,flores_recalculadas.csv:area_mm2,media de sus fotos,2026-11-24 11:44,fdf7d68
+RP-01,repetibilidad,Rasgos de imagen evaluados,232,rasgos,repetibilidad_final.csv,filas,2026-11-24 11:44,fdf7d68
+RP-02,repetibilidad,Rasgos utiles (limite inferior del IC >= 0.6),76,rasgos,repetibilidad_final.csv,util,2026-11-24 11:44,fdf7d68
+RP-03,repetibilidad,Rasgos utiles de flor,32 de 71,rasgos,repetibilidad_final.csv,util por organo,2026-11-24 11:44,fdf7d68
+RP-04,repetibilidad,Rasgos utiles de hoja,19 de 59,rasgos,repetibilidad_final.csv,util por organo,2026-11-24 11:44,fdf7d68
+RP-05,repetibilidad,Rasgos utiles de vaina,25 de 102,rasgos,repetibilidad_final.csv,util por organo,2026-11-24 11:44,fdf7d68
+RP-06,repetibilidad,"Rasgos utiles: color, otros",44 de 53,rasgos,repetibilidad_final.csv,util por tipo y familia; Fourier = nombre con efd,2026-11-24 11:44,fdf7d68
+RP-07,repetibilidad,"Rasgos utiles: forma/tamano, Fourier",14 de 151,rasgos,repetibilidad_final.csv,util por tipo y familia; Fourier = nombre con efd,2026-11-24 11:44,fdf7d68
+RP-08,repetibilidad,"Rasgos utiles: forma/tamano, otros",18 de 28,rasgos,repetibilidad_final.csv,util por tipo y familia; Fourier = nombre con efd,2026-11-24 11:44,fdf7d68
+RP-09,repetibilidad,Nivel robusto: IC inferior >= 0.6,76,rasgos,repetibilidad_final.csv,util,2026-11-24 11:44,fdf7d68
+RP-10,repetibilidad,"Nivel con cautela: estimacion >= 0.6, IC inferior < 0.6",26,rasgos,repetibilidad_final.csv,no util y r_media >= 0.6,2026-11-24 11:44,fdf7d68
+RP-11,repetibilidad,Nivel exploratorio: estimacion < 0.6,130,rasgos,repetibilidad_final.csv,r_media < 0.6,2026-11-24 11:44,fdf7d68
+RP-12,repetibilidad,Rasgos utiles de flor: coeficientes de Fourier,1 de 37,rasgos,repetibilidad_final.csv,util por organo y familia; Fourier = nombre con efd,2026-11-24 11:44,fdf7d68
+RP-13,repetibilidad,Rasgos utiles de flor: color y forma clasica,31 de 34,rasgos,repetibilidad_final.csv,util por organo y familia; Fourier = nombre con efd,2026-11-24 11:44,fdf7d68
+RP-14,repetibilidad,Rasgos utiles de hoja: coeficientes de Fourier,0 de 37,rasgos,repetibilidad_final.csv,util por organo y familia; Fourier = nombre con efd,2026-11-24 11:44,fdf7d68
+RP-15,repetibilidad,Rasgos utiles de hoja: color y forma clasica,19 de 22,rasgos,repetibilidad_final.csv,util por organo y familia; Fourier = nombre con efd,2026-11-24 11:44,fdf7d68
+RP-16,repetibilidad,Rasgos utiles de vaina: coeficientes de Fourier,13 de 77,rasgos,repetibilidad_final.csv,util por organo y familia; Fourier = nombre con efd,2026-11-24 11:44,fdf7d68
+RP-17,repetibilidad,Rasgos utiles de vaina: color y forma clasica,12 de 25,rasgos,repetibilidad_final.csv,util por organo y familia; Fourier = nombre con efd,2026-11-24 11:44,fdf7d68
+RP-18,repetibilidad,"Nivel robusto, flor",32,rasgos,repetibilidad_final.csv,util,2026-11-24 11:44,fdf7d68
+RP-19,repetibilidad,"Nivel con cautela, flor",5,rasgos,repetibilidad_final.csv,no util y r_media >= 0.6,2026-11-24 11:44,fdf7d68
+RP-20,repetibilidad,"Nivel exploratorio, flor",34,rasgos,repetibilidad_final.csv,r_media < 0.6,2026-11-24 11:44,fdf7d68
+RP-21,repetibilidad,"Nivel robusto, hoja",19,rasgos,repetibilidad_final.csv,util,2026-11-24 11:44,fdf7d68
+RP-22,repetibilidad,"Nivel con cautela, hoja",1,rasgos,repetibilidad_final.csv,no util y r_media >= 0.6,2026-11-24 11:44,fdf7d68
+RP-23,repetibilidad,"Nivel exploratorio, hoja",39,rasgos,repetibilidad_final.csv,r_media < 0.6,2026-11-24 11:44,fdf7d68
+RP-24,repetibilidad,"Nivel robusto, vaina",25,rasgos,repetibilidad_final.csv,util,2026-11-24 11:44,fdf7d68
+RP-25,repetibilidad,"Nivel con cautela, vaina",20,rasgos,repetibilidad_final.csv,no util y r_media >= 0.6,2026-11-24 11:44,fdf7d68
+RP-26,repetibilidad,"Nivel exploratorio, vaina",57,rasgos,repetibilidad_final.csv,r_media < 0.6,2026-11-24 11:44,fdf7d68
+VA-01,validacion,"vaina, largo: accesiones comparadas",135,accesiones,tabla_accesiones_media.csv:vaina_largo_eje_mm frente a vaina_man_pod_length_mm,medias por accesion,2026-11-24 11:44,fdf7d68
+VA-02,validacion,"vaina, largo: media imagen",106.682,mm,tabla_accesiones_media.csv:vaina_largo_eje_mm frente a vaina_man_pod_length_mm,media,2026-11-24 11:44,fdf7d68
+VA-03,validacion,"vaina, largo: media calibrador",103.763,mm,tabla_accesiones_media.csv:vaina_largo_eje_mm frente a vaina_man_pod_length_mm,media,2026-11-24 11:44,fdf7d68
+VA-04,validacion,"vaina, largo: sesgo (imagen - calibrador)",2.919,mm,tabla_accesiones_media.csv:vaina_largo_eje_mm frente a vaina_man_pod_length_mm,Bland-Altman,2026-11-24 11:44,fdf7d68
+VA-05,validacion,"vaina, largo: limite de acuerdo inferior",-5.429,mm,tabla_accesiones_media.csv:vaina_largo_eje_mm frente a vaina_man_pod_length_mm,sesgo - 1.96 DE,2026-11-24 11:44,fdf7d68
+VA-06,validacion,"vaina, largo: limite de acuerdo superior",11.267,mm,tabla_accesiones_media.csv:vaina_largo_eje_mm frente a vaina_man_pod_length_mm,sesgo + 1.96 DE,2026-11-24 11:44,fdf7d68
+VA-07,validacion,"vaina, largo: correlacion de Pearson",0.923,r,tabla_accesiones_media.csv:vaina_largo_eje_mm frente a vaina_man_pod_length_mm,,2026-11-24 11:44,fdf7d68
+VA-08,validacion,"vaina, largo: concordancia de Lin",0.891,CCC,tabla_accesiones_media.csv:vaina_largo_eje_mm frente a vaina_man_pod_length_mm,,2026-11-24 11:44,fdf7d68
+VA-09,validacion,"vaina, ancho medio: accesiones comparadas",135,accesiones,tabla_accesiones_media.csv:vaina_ancho_medio_mm frente a vaina_man_pod_width_mm,medias por accesion,2026-11-24 11:44,fdf7d68
+VA-10,validacion,"vaina, ancho medio: media imagen",8.361,mm,tabla_accesiones_media.csv:vaina_ancho_medio_mm frente a vaina_man_pod_width_mm,media,2026-11-24 11:44,fdf7d68
+VA-11,validacion,"vaina, ancho medio: media calibrador",9.66,mm,tabla_accesiones_media.csv:vaina_ancho_medio_mm frente a vaina_man_pod_width_mm,media,2026-11-24 11:44,fdf7d68
+VA-12,validacion,"vaina, ancho medio: sesgo (imagen - calibrador)",-1.299,mm,tabla_accesiones_media.csv:vaina_ancho_medio_mm frente a vaina_man_pod_width_mm,Bland-Altman,2026-11-24 11:44,fdf7d68
+VA-13,validacion,"vaina, ancho medio: limite de acuerdo inferior",-3.316,mm,tabla_accesiones_media.csv:vaina_ancho_medio_mm frente a vaina_man_pod_width_mm,sesgo - 1.96 DE,2026-11-24 11:44,fdf7d68
+VA-14,validacion,"vaina, ancho medio: limite de acuerdo superior",0.717,mm,tabla_accesiones_media.csv:vaina_ancho_medio_mm frente a vaina_man_pod_width_mm,sesgo + 1.96 DE,2026-11-24 11:44,fdf7d68
+VA-15,validacion,"vaina, ancho medio: correlacion de Pearson",0.424,r,tabla_accesiones_media.csv:vaina_ancho_medio_mm frente a vaina_man_pod_width_mm,,2026-11-24 11:44,fdf7d68
+VA-16,validacion,"vaina, ancho medio: concordancia de Lin",0.174,CCC,tabla_accesiones_media.csv:vaina_ancho_medio_mm frente a vaina_man_pod_width_mm,,2026-11-24 11:44,fdf7d68
+VA-17,validacion,"vaina, ancho maximo: accesiones comparadas",135,accesiones,tabla_accesiones_media.csv:vaina_ancho_max_mm frente a vaina_man_pod_width_mm,medias por accesion,2026-11-24 11:44,fdf7d68
+VA-18,validacion,"vaina, ancho maximo: media imagen",10.885,mm,tabla_accesiones_media.csv:vaina_ancho_max_mm frente a vaina_man_pod_width_mm,media,2026-11-24 11:44,fdf7d68
+VA-19,validacion,"vaina, ancho maximo: media calibrador",9.66,mm,tabla_accesiones_media.csv:vaina_ancho_max_mm frente a vaina_man_pod_width_mm,media,2026-11-24 11:44,fdf7d68
+VA-20,validacion,"vaina, ancho maximo: sesgo (imagen - calibrador)",1.225,mm,tabla_accesiones_media.csv:vaina_ancho_max_mm frente a vaina_man_pod_width_mm,Bland-Altman,2026-11-24 11:44,fdf7d68
+VA-21,validacion,"vaina, ancho maximo: limite de acuerdo inferior",-0.687,mm,tabla_accesiones_media.csv:vaina_ancho_max_mm frente a vaina_man_pod_width_mm,sesgo - 1.96 DE,2026-11-24 11:44,fdf7d68
+VA-22,validacion,"vaina, ancho maximo: limite de acuerdo superior",3.137,mm,tabla_accesiones_media.csv:vaina_ancho_max_mm frente a vaina_man_pod_width_mm,sesgo + 1.96 DE,2026-11-24 11:44,fdf7d68
+VA-23,validacion,"vaina, ancho maximo: correlacion de Pearson",0.523,r,tabla_accesiones_media.csv:vaina_ancho_max_mm frente a vaina_man_pod_width_mm,,2026-11-24 11:44,fdf7d68
+VA-24,validacion,"vaina, ancho maximo: concordancia de Lin",0.267,CCC,tabla_accesiones_media.csv:vaina_ancho_max_mm frente a vaina_man_pod_width_mm,,2026-11-24 11:44,fdf7d68
+VA-25,validacion,"hoja, largo: accesiones comparadas",135,accesiones,tabla_accesiones_media.csv:hoja_largo_bbox_mm frente a hoja_man_leaf_length_mm,medias por accesion,2026-11-24 11:44,fdf7d68
+VA-26,validacion,"hoja, largo: media imagen",94.658,mm,tabla_accesiones_media.csv:hoja_largo_bbox_mm frente a hoja_man_leaf_length_mm,media,2026-11-24 11:44,fdf7d68
+VA-27,validacion,"hoja, largo: media calibrador",105.516,mm,tabla_accesiones_media.csv:hoja_largo_bbox_mm frente a hoja_man_leaf_length_mm,media,2026-11-24 11:44,fdf7d68
+VA-28,validacion,"hoja, largo: sesgo (imagen - calibrador)",-10.857,mm,tabla_accesiones_media.csv:hoja_largo_bbox_mm frente a hoja_man_leaf_length_mm,Bland-Altman,2026-11-24 11:44,fdf7d68
+VA-29,validacion,"hoja, largo: limite de acuerdo inferior",-21.69,mm,tabla_accesiones_media.csv:hoja_largo_bbox_mm frente a hoja_man_leaf_length_mm,sesgo - 1.96 DE,2026-11-24 11:44,fdf7d68
+VA-30,validacion,"hoja, largo: limite de acuerdo superior",-0.025,mm,tabla_accesiones_media.csv:hoja_largo_bbox_mm frente a hoja_man_leaf_length_mm,sesgo + 1.96 DE,2026-11-24 11:44,fdf7d68
+VA-31,validacion,"hoja, largo: correlacion de Pearson",0.911,r,tabla_accesiones_media.csv:hoja_largo_bbox_mm frente a hoja_man_leaf_length_mm,,2026-11-24 11:44,fdf7d68
+VA-32,validacion,"hoja, largo: concordancia de Lin",0.677,CCC,tabla_accesiones_media.csv:hoja_largo_bbox_mm frente a hoja_man_leaf_length_mm,,2026-11-24 11:44,fdf7d68
+VA-33,validacion,"hoja, ancho: accesiones comparadas",135,accesiones,tabla_accesiones_media.csv:hoja_ancho_bbox_mm frente a hoja_man_leaf_width_mm,medias por accesion,2026-11-24 11:44,fdf7d68
+VA-34,validacion,"hoja, ancho: media imagen",81.044,mm,tabla_accesiones_media.csv:hoja_ancho_bbox_mm frente a hoja_man_leaf_width_mm,media,2026-11-24 11:44,fdf7d68
+VA-35,validacion,"hoja, ancho: media calibrador",80.993,mm,tabla_accesiones_media.csv:hoja_ancho_bbox_mm frente a hoja_man_leaf_width_mm,media,2026-11-24 11:44,fdf7d68
+VA-36,validacion,"hoja, ancho: sesgo (imagen - calibrador)",0.051,mm,tabla_accesiones_media.csv:hoja_ancho_bbox_mm frente a hoja_man_leaf_width_mm,Bland-Altman,2026-11-24 11:44,fdf7d68
+VA-37,validacion,"hoja, ancho: limite de acuerdo inferior",-11.158,mm,tabla_accesiones_media.csv:hoja_ancho_bbox_mm frente a hoja_man_leaf_width_mm,sesgo - 1.96 DE,2026-11-24 11:44,fdf7d68
+VA-38,validacion,"hoja, ancho: limite de acuerdo superior",11.26,mm,tabla_accesiones_media.csv:hoja_ancho_bbox_mm frente a hoja_man_leaf_width_mm,sesgo + 1.96 DE,2026-11-24 11:44,fdf7d68
+VA-39,validacion,"hoja, ancho: correlacion de Pearson",0.858,r,tabla_accesiones_media.csv:hoja_ancho_bbox_mm frente a hoja_man_leaf_width_mm,,2026-11-24 11:44,fdf7d68
+VA-40,validacion,"hoja, ancho: concordancia de Lin",0.857,CCC,tabla_accesiones_media.csv:hoja_ancho_bbox_mm frente a hoja_man_leaf_width_mm,,2026-11-24 11:44,fdf7d68
+VA-41,validacion,"flor, largo: accesiones comparadas",124,accesiones,tabla_accesiones_media.csv:flor_largo_mm frente a flor_man_flower_length_mm; sin accesiones elegidas con el instrumento (F-30),medias por accesion,2026-11-24 11:44,fdf7d68
+VA-42,validacion,"flor, largo: media imagen",51.341,mm,tabla_accesiones_media.csv:flor_largo_mm frente a flor_man_flower_length_mm; sin accesiones elegidas con el instrumento (F-30),media,2026-11-24 11:44,fdf7d68
+VA-43,validacion,"flor, largo: media calibrador",59.46,mm,tabla_accesiones_media.csv:flor_largo_mm frente a flor_man_flower_length_mm; sin accesiones elegidas con el instrumento (F-30),media,2026-11-24 11:44,fdf7d68
+VA-44,validacion,"flor, largo: sesgo (imagen - calibrador)",-8.119,mm,tabla_accesiones_media.csv:flor_largo_mm frente a flor_man_flower_length_mm; sin accesiones elegidas con el instrumento (F-30),Bland-Altman,2026-11-24 11:44,fdf7d68
+VA-45,validacion,"flor, largo: limite de acuerdo inferior",-14.221,mm,tabla_accesiones_media.csv:flor_largo_mm frente a flor_man_flower_length_mm; sin accesiones elegidas con el instrumento (F-30),sesgo - 1.96 DE,2026-11-24 11:44,fdf7d68
+VA-46,validacion,"flor, largo: limite de acuerdo superior",-2.017,mm,tabla_accesiones_media.csv:flor_largo_mm frente a flor_man_flower_length_mm; sin accesiones elegidas con el instrumento (F-30),sesgo + 1.96 DE,2026-11-24 11:44,fdf7d68
+VA-47,validacion,"flor, largo: correlacion de Pearson",0.786,r,tabla_accesiones_media.csv:flor_largo_mm frente a flor_man_flower_length_mm; sin accesiones elegidas con el instrumento (F-30),,2026-11-24 11:44,fdf7d68
+VA-48,validacion,"flor, largo: concordancia de Lin",0.285,CCC,tabla_accesiones_media.csv:flor_largo_mm frente a flor_man_flower_length_mm; sin accesiones elegidas con el instrumento (F-30),,2026-11-24 11:44,fdf7d68
+VA-49,validacion,"flor, ancho: accesiones comparadas",124,accesiones,tabla_accesiones_media.csv:flor_ancho_mm frente a flor_man_flower_width_mm; sin accesiones elegidas con el instrumento (F-30),medias por accesion,2026-11-24 11:44,fdf7d68
+VA-50,validacion,"flor, ancho: media imagen",35.088,mm,tabla_accesiones_media.csv:flor_ancho_mm frente a flor_man_flower_width_mm; sin accesiones elegidas con el instrumento (F-30),media,2026-11-24 11:44,fdf7d68
+VA-51,validacion,"flor, ancho: media calibrador",33.419,mm,tabla_accesiones_media.csv:flor_ancho_mm frente a flor_man_flower_width_mm; sin accesiones elegidas con el instrumento (F-30),media,2026-11-24 11:44,fdf7d68
+VA-52,validacion,"flor, ancho: sesgo (imagen - calibrador)",1.668,mm,tabla_accesiones_media.csv:flor_ancho_mm frente a flor_man_flower_width_mm; sin accesiones elegidas con el instrumento (F-30),Bland-Altman,2026-11-24 11:44,fdf7d68
+VA-53,validacion,"flor, ancho: limite de acuerdo inferior",-4.942,mm,tabla_accesiones_media.csv:flor_ancho_mm frente a flor_man_flower_width_mm; sin accesiones elegidas con el instrumento (F-30),sesgo - 1.96 DE,2026-11-24 11:44,fdf7d68
+VA-54,validacion,"flor, ancho: limite de acuerdo superior",8.278,mm,tabla_accesiones_media.csv:flor_ancho_mm frente a flor_man_flower_width_mm; sin accesiones elegidas con el instrumento (F-30),sesgo + 1.96 DE,2026-11-24 11:44,fdf7d68
+VA-55,validacion,"flor, ancho: correlacion de Pearson",0.751,r,tabla_accesiones_media.csv:flor_ancho_mm frente a flor_man_flower_width_mm; sin accesiones elegidas con el instrumento (F-30),,2026-11-24 11:44,fdf7d68
+VA-56,validacion,"flor, ancho: concordancia de Lin",0.706,CCC,tabla_accesiones_media.csv:flor_ancho_mm frente a flor_man_flower_width_mm; sin accesiones elegidas con el instrumento (F-30),,2026-11-24 11:44,fdf7d68
+VA-57,validacion,"vaina, largo: MAE",3.465,mm,tabla_accesiones_media.csv:vaina_largo_eje_mm frente a vaina_man_pod_length_mm,media de |imagen - calibrador|,2026-11-24 11:44,fdf7d68
+VA-58,validacion,"vaina, largo: RMSE",5.15,mm,tabla_accesiones_media.csv:vaina_largo_eje_mm frente a vaina_man_pod_length_mm,raiz de la media de (imagen - calibrador)^2,2026-11-24 11:44,fdf7d68
+VA-59,validacion,"vaina, largo: MAPE",3.435,%,tabla_accesiones_media.csv:vaina_largo_eje_mm frente a vaina_man_pod_length_mm,media de |imagen - calibrador| / calibrador,2026-11-24 11:44,fdf7d68
+VA-60,validacion,"vaina, largo: MAE sin sesgo",2.96,mm,tabla_accesiones_media.csv:vaina_largo_eje_mm frente a vaina_man_pod_length_mm,media de |dif - sesgo|,2026-11-24 11:44,fdf7d68
+VA-61,validacion,"vaina, ancho medio: MAE",1.56,mm,tabla_accesiones_media.csv:vaina_ancho_medio_mm frente a vaina_man_pod_width_mm,media de |imagen - calibrador|,2026-11-24 11:44,fdf7d68
+VA-62,validacion,"vaina, ancho medio: RMSE",1.655,mm,tabla_accesiones_media.csv:vaina_ancho_medio_mm frente a vaina_man_pod_width_mm,raiz de la media de (imagen - calibrador)^2,2026-11-24 11:44,fdf7d68
+VA-63,validacion,"vaina, ancho medio: MAPE",16.565,%,tabla_accesiones_media.csv:vaina_ancho_medio_mm frente a vaina_man_pod_width_mm,media de |imagen - calibrador| / calibrador,2026-11-24 11:44,fdf7d68
+VA-64,validacion,"vaina, ancho medio: MAE sin sesgo",0.571,mm,tabla_accesiones_media.csv:vaina_ancho_medio_mm frente a vaina_man_pod_width_mm,media de |dif - sesgo|,2026-11-24 11:44,fdf7d68
+VA-65,validacion,"vaina, ancho maximo: MAE",1.225,mm,tabla_accesiones_media.csv:vaina_ancho_max_mm frente a vaina_man_pod_width_mm,media de |imagen - calibrador|,2026-11-24 11:44,fdf7d68
+VA-66,validacion,"vaina, ancho maximo: RMSE",1.564,mm,tabla_accesiones_media.csv:vaina_ancho_max_mm frente a vaina_man_pod_width_mm,raiz de la media de (imagen - calibrador)^2,2026-11-24 11:44,fdf7d68
+VA-67,validacion,"vaina, ancho maximo: MAPE",14.245,%,tabla_accesiones_media.csv:vaina_ancho_max_mm frente a vaina_man_pod_width_mm,media de |imagen - calibrador| / calibrador,2026-11-24 11:44,fdf7d68
+VA-68,validacion,"vaina, ancho maximo: MAE sin sesgo",0.516,mm,tabla_accesiones_media.csv:vaina_ancho_max_mm frente a vaina_man_pod_width_mm,media de |dif - sesgo|,2026-11-24 11:44,fdf7d68
+VA-69,validacion,"hoja, largo: MAE",10.954,mm,tabla_accesiones_media.csv:hoja_largo_bbox_mm frente a hoja_man_leaf_length_mm,media de |imagen - calibrador|,2026-11-24 11:44,fdf7d68
+VA-70,validacion,"hoja, largo: RMSE",12.174,mm,tabla_accesiones_media.csv:hoja_largo_bbox_mm frente a hoja_man_leaf_length_mm,raiz de la media de (imagen - calibrador)^2,2026-11-24 11:44,fdf7d68
+VA-71,validacion,"hoja, largo: MAPE",10.399,%,tabla_accesiones_media.csv:hoja_largo_bbox_mm frente a hoja_man_leaf_length_mm,media de |imagen - calibrador| / calibrador,2026-11-24 11:44,fdf7d68
+VA-72,validacion,"hoja, largo: MAE sin sesgo",4.37,mm,tabla_accesiones_media.csv:hoja_largo_bbox_mm frente a hoja_man_leaf_length_mm,media de |dif - sesgo|,2026-11-24 11:44,fdf7d68
+VA-73,validacion,"hoja, ancho: MAE",4.54,mm,tabla_accesiones_media.csv:hoja_ancho_bbox_mm frente a hoja_man_leaf_width_mm,media de |imagen - calibrador|,2026-11-24 11:44,fdf7d68
+VA-74,validacion,"hoja, ancho: RMSE",5.698,mm,tabla_accesiones_media.csv:hoja_ancho_bbox_mm frente a hoja_man_leaf_width_mm,raiz de la media de (imagen - calibrador)^2,2026-11-24 11:44,fdf7d68
+VA-75,validacion,"hoja, ancho: MAPE",5.728,%,tabla_accesiones_media.csv:hoja_ancho_bbox_mm frente a hoja_man_leaf_width_mm,media de |imagen - calibrador| / calibrador,2026-11-24 11:44,fdf7d68
+VA-76,validacion,"hoja, ancho: MAE sin sesgo",4.54,mm,tabla_accesiones_media.csv:hoja_ancho_bbox_mm frente a hoja_man_leaf_width_mm,media de |dif - sesgo|,2026-11-24 11:44,fdf7d68
+VA-77,validacion,"flor, largo: MAE",8.119,mm,tabla_accesiones_media.csv:flor_largo_mm frente a flor_man_flower_length_mm; sin accesiones elegidas con el instrumento (F-30),media de |imagen - calibrador|,2026-11-24 11:44,fdf7d68
+VA-78,validacion,"flor, largo: RMSE",8.691,mm,tabla_accesiones_media.csv:flor_largo_mm frente a flor_man_flower_length_mm; sin accesiones elegidas con el instrumento (F-30),raiz de la media de (imagen - calibrador)^2,2026-11-24 11:44,fdf7d68
+VA-79,validacion,"flor, largo: MAPE",13.482,%,tabla_accesiones_media.csv:flor_largo_mm frente a flor_man_flower_length_mm; sin accesiones elegidas con el instrumento (F-30),media de |imagen - calibrador| / calibrador,2026-11-24 11:44,fdf7d68
+VA-80,validacion,"flor, largo: MAE sin sesgo",2.361,mm,tabla_accesiones_media.csv:flor_largo_mm frente a flor_man_flower_length_mm; sin accesiones elegidas con el instrumento (F-30),media de |dif - sesgo|,2026-11-24 11:44,fdf7d68
+VA-81,validacion,"flor, ancho: MAE",2.463,mm,tabla_accesiones_media.csv:flor_ancho_mm frente a flor_man_flower_width_mm; sin accesiones elegidas con el instrumento (F-30),media de |imagen - calibrador|,2026-11-24 11:44,fdf7d68
+VA-82,validacion,"flor, ancho: RMSE",3.75,mm,tabla_accesiones_media.csv:flor_ancho_mm frente a flor_man_flower_width_mm; sin accesiones elegidas con el instrumento (F-30),raiz de la media de (imagen - calibrador)^2,2026-11-24 11:44,fdf7d68
+VA-83,validacion,"flor, ancho: MAPE",7.758,%,tabla_accesiones_media.csv:flor_ancho_mm frente a flor_man_flower_width_mm; sin accesiones elegidas con el instrumento (F-30),media de |imagen - calibrador| / calibrador,2026-11-24 11:44,fdf7d68
+VA-84,validacion,"flor, ancho: MAE sin sesgo",2.208,mm,tabla_accesiones_media.csv:flor_ancho_mm frente a flor_man_flower_width_mm; sin accesiones elegidas con el instrumento (F-30),media de |dif - sesgo|,2026-11-24 11:44,fdf7d68
+IN-01,integracion,Rasgos seleccionados para la integracion,40,rasgos,integracion/I03_seleccion_final.csv,filas,2026-11-24 11:44,fdf7d68
