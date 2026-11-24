@@ -1,0 +1,8 @@
+organo,medida_calibrador,rasgo_imagen,cal_n_ind,cal_n_acc,cal_r_media,cal_ic_inf,cal_ic_sup,cal_r1,cal_nivel,img_n_acc,img_r_media,img_ic_inf,img_ic_sup,img_r1,img_nivel,metodo
+hoja,Leaf Length (mm),largo_bbox_mm,5,135,0.773,0.687,0.826,0.405,robusto,114,0.785,0.717,0.829,0.422,robusto,"ICC de una vía; r_media = media de n individuos (Spearman-Brown); IC bootstrap de accesiones (B=400, semilla 0)"
+hoja,Leaf Width (mm),ancho_bbox_mm,5,135,0.805,0.747,0.845,0.453,robusto,114,0.825,0.766,0.862,0.486,robusto,"ICC de una vía; r_media = media de n individuos (Spearman-Brown); IC bootstrap de accesiones (B=400, semilla 0)"
+vaina,Pod Length (mm),largo_eje_mm,5,134,0.775,0.682,0.827,0.407,robusto,120,0.775,0.666,0.845,0.408,robusto,"ICC de una vía; r_media = media de n individuos (Spearman-Brown); IC bootstrap de accesiones (B=400, semilla 0)"
+vaina,Pod Width (mm),ancho_medio_mm,5,134,0.803,0.703,0.859,0.45,robusto,120,0.667,0.52,0.769,0.286,con cautela,"ICC de una vía; r_media = media de n individuos (Spearman-Brown); IC bootstrap de accesiones (B=400, semilla 0)"
+flor,Flower Length (mm),largo_mm,3,134,0.697,0.531,0.799,0.434,con cautela,124,0.801,0.63,0.871,0.573,robusto,"ICC de una vía; r_media = media de n individuos (Spearman-Brown); IC bootstrap de accesiones (B=400, semilla 0)"
+flor,Flower Width (mm),ancho_mm,3,134,0.831,0.692,0.888,0.621,robusto,124,0.865,0.79,0.905,0.68,robusto,"ICC de una vía; r_media = media de n individuos (Spearman-Brown); IC bootstrap de accesiones (B=400, semilla 0)"
+vaina,Pod Width (mm),ancho_max_mm,5,134,0.803,0.703,0.859,0.45,robusto,120,0.652,0.476,0.767,0.273,con cautela,"ICC de una vía; r_media = media de n individuos (Spearman-Brown); IC bootstrap de accesiones (B=400, semilla 0)"
