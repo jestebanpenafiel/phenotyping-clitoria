@@ -251,3 +251,9 @@ Cada decisión que cambia cómo se miden, procesan, interpretan o guardan los da
 - **Código**: `scripts/generar_cifras_clave.py`, función `validacion()`.
 - **Evidencia**: notebook `0.3-jep-validacion-repetibilidad`, celdas 0.3-C02 y 0.3-C03.
 - **Estado**: vigente.
+### F-31 · Forma de flor por amplitudes de Fourier en el objetivo 3
+- **Fecha**: 2026-11-24
+- **Decisión**: en el objetivo 3, la forma de flor por Fourier se representa con `efd_d1` y la amplitud de los armónicos 2 a 10, √(a² + b² + c² + d²), calculadas al cargar los datos desde los coeficientes de `balanceado_flor.csv`; los coeficientes crudos no se usan. El nivel de F-12 de cada amplitud se toma de `results/tables/articulo/0.3-jep-validacion-repetibilidad/repetibilidad_amplitudes_flor.csv`, calculado con el mismo método que `repetibilidad_final.csv`. En vaina y hoja se mantienen los coeficientes. Las tablas validadas no se recalculan.
+- **Motivo**: el signo de los coeficientes b y c de flor depende de la colocación de la flor, no de la accesión (precisión de F-07); la amplitud elimina ese artefacto.
+- **Evidencia**: notebook `0.3-jep-validacion-repetibilidad`, celdas 0.3-C06, 0.3-C08, 0.3-C10 y 0.3-C11.
+- **Estado**: vigente.
