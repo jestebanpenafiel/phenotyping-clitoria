@@ -235,3 +235,9 @@ Cada decisión que cambia cómo se miden, procesan, interpretan o guardan los da
 - **Motivo**: contar dos veces la misma medida infla la repetibilidad de esas accesiones y pondera doble una medida en su media; la lista es trazable y reversible.
 - **Evidencia**: notebook `0.2-jep-calidad-imagen`, celdas 0.2-C07 a 0.2-C09.
 - **Estado**: vigente.
+### F-29 · Excluir en el artículo las fotos con escala mal detectada
+- **Fecha**: 2026-11-24
+- **Decisión**: se excluyen de los análisis del artículo las fotos cuya escala (px/mm) está mal detectada, confirmadas visualmente: el mismo encuadre que una foto vecina de la misma accesión, pero una escala distinta. Se buscan comparando cada foto con sus vecinas en orden de captura y señalando las que se apartan más del 15 % de todas las que tienen; las señaladas se revisan una a una. De 2 154 fotos, solo `IMG_8646` (hoja de CIAT19956: 9,47 px/mm frente a 6,78 en la foto siguiente, con el mismo encuadre) está mal detectada; las demás señaladas son cambios reales de distancia. Se añade a `results/tables/articulo/0.2-jep-calidad-imagen/exclusiones.csv`; las tablas validadas no se recalculan.
+- **Limitación**: no detecta errores menores del 15 % ni un error compartido por todas las fotos de una accesión.
+- **Evidencia**: notebook `0.2-jep-calidad-imagen`, celdas 0.2-C16 a 0.2-C18.
+- **Estado**: vigente.
