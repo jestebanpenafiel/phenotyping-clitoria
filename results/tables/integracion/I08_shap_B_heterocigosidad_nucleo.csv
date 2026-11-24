@@ -1,0 +1,41 @@
+,shap_medio,shap_de,frec_top10,organo,dimension,fuente
+flor_ancho_mm,0.0012905641263179822,0.0001608372441299261,1.0,flor,tamano,imagen
+flor_largo_mm,0.0010414744292823693,0.00010548024046393834,1.0,flor,tamano,imagen
+flor_b_sd,0.0009749887771306849,0.00011497192030086134,1.0,flor,heterogeneidad de color,imagen
+flor_L_iqr,0.0007760399253784043,4.701326021367443e-05,1.0,flor,heterogeneidad de color,imagen
+flor_circularidad,0.0007646883527073561,6.610043809681789e-05,1.0,flor,forma,imagen
+hoja_man_central_leaflet_width_mm,0.0007173083538396132,0.00013440595988951977,0.8,hoja,tamano,instrumento
+flor_man_vexillum_length_mm,0.0007086837824572794,6.654291984156953e-05,1.0,flor,estructura interna,instrumento
+flor_man_calyx_length_mm,0.0005962222591612309,8.14786540460741e-05,0.5,flor,estructura interna,instrumento
+hoja_tono_hab,0.0005841060321428825,7.16350127304922e-05,0.5,hoja,color,imagen
+flor_man_calyx_width_mm,0.0005820933946366685,8.36215489838916e-05,0.4,flor,estructura interna,instrumento
+hoja_B_rgb,0.0005782408001945032,7.596008640263994e-05,0.6,hoja,color,imagen
+hoja_L_med,0.0005453145070890345,8.080735421090132e-05,0.3,hoja,color,imagen
+vaina_efd_c3,0.0005220013254722507,6.567676327937356e-05,0.4,vaina,forma,imagen
+flor_croma_iqr,0.0005178544927809236,7.507862045391077e-05,0.3,flor,heterogeneidad de color,imagen
+hoja_a_sd,0.0005015343829862515,5.6521911532715306e-05,0.1,hoja,heterogeneidad de color,imagen
+vaina_tono_hab,0.00047985234503065965,5.181751105010866e-05,0.1,vaina,color,imagen
+hoja_solidez,0.0004607938643342854,5.806547875618295e-05,0.0,hoja,forma,imagen
+flor_a_sd,0.00045144507012363116,6.44013720535964e-05,0.0,flor,heterogeneidad de color,imagen
+flor_petalo_L,0.00043821265509516653,5.788334245678796e-05,0.0,flor,color,imagen
+flor_man_pistil_width_mm,0.0003913013923114164,4.36851064198297e-05,0.0,flor,estructura interna,instrumento
+hoja_man_leaf_width_mm,0.00037978418672365627,7.022067513722864e-05,0.0,hoja,tamano,instrumento
+flor_b_med,0.0003779323735790724,3.4521397193415965e-05,0.0,flor,color,imagen
+hoja_a_med,0.00036245502803191666,6.841138819493687e-05,0.0,hoja,color,imagen
+vaina_circularidad,0.0003529996044326777,7.45953144662437e-05,0.0,vaina,forma,imagen
+vaina_a_sd,0.0003243230397760757,3.333903165898407e-05,0.0,vaina,heterogeneidad de color,imagen
+flor_man_pistil_length_mm,0.00031122191372054826,3.5444834098945764e-05,0.0,flor,estructura interna,instrumento
+vaina_B_rgb,0.0003075456125127832,4.7074824744081863e-05,0.0,vaina,color,imagen
+vaina_L_med,0.0002729585009666457,4.8811983675670274e-05,0.0,vaina,color,imagen
+vaina_largo_eje_mm,0.0002640816714003346,5.580968452637324e-05,0.0,vaina,tamano,imagen
+flor_efd_d1,0.0002639015782689597,5.991406916706316e-05,0.0,flor,forma,imagen
+flor_man_vexillum_width_mm,0.00025692063480727207,5.883393812271321e-05,0.0,flor,estructura interna,instrumento
+flor_man_style_length_mm,0.00025669968348172927,4.751774376311014e-05,0.0,flor,estructura interna,instrumento
+hoja_area_mm2,0.0002534314034714461,4.7015120237980606e-05,0.0,hoja,tamano,imagen
+flor_man_wing_width_mm,0.0002483691345774199,6.0411425093403743e-05,0.0,flor,estructura interna,instrumento
+flor_man_flower_width_mm,0.00024103654894100336,4.8693758416504345e-05,0.0,flor,tamano,instrumento
+flor_frac_verde,0.0002342189577475996,3.2195114813739875e-05,0.0,flor,forma,imagen
+flor_man_stamen_length_mm,0.00022111763007229922,4.3435145241901365e-05,0.0,flor,estructura interna,instrumento
+vaina_man_pod_width_mm,0.00019882787085110415,4.515522983128217e-05,0.0,vaina,tamano,instrumento
+vaina_b_med,0.0001791485176321788,4.113273855255847e-05,0.0,vaina,color,imagen
+flor_man_wing_length_mm,0.00015008145530993091,2.942491968521535e-05,0.0,flor,estructura interna,instrumento

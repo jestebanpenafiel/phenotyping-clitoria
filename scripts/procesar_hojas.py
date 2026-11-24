@@ -62,9 +62,14 @@ METADATA = RAIZ / "metadata"
 IJ_H = (0, 152)
 IJ_S = (44, 247)
 IJ_B = (35, 212)
-CIERRE_MM = 1.0
-APERTURA_MM = 2.0
-AREA_MIN_FOL = 15.0
+# El cuadro de calibracion mide 2 x 2 cm. Los parametros se ajustaron con la
+# escala de 1 cm, asi que en milimetros reales valen el doble (longitudes) o
+# el cuadruple (areas). Con estos valores la segmentacion es identica en
+# pixeles a la validada.
+LADO_CUADRO_MM = 20.0
+CIERRE_MM = 2.0
+APERTURA_MM = 4.0
+AREA_MIN_FOL = 60.0
 D_EJE_MAX = 8.0
 
 
@@ -315,7 +320,7 @@ def procesar(ruta_cr3, ruta_mascara=None):
     if cuadro is None:
         return None, "sin cuadro de escala"
     (_, _), (wq, hq), _ = cv2.minAreaRect(cuadro)
-    px_mm = ((wq + hq) / 2) / 10.0
+    px_mm = ((wq + hq) / 2) / LADO_CUADRO_MM
 
     m, info = mascara_hoja(vis, bb, cuadro, px_mm)
     if m is None:
@@ -386,7 +391,12 @@ def procesar(ruta_cr3, ruta_mascara=None):
         avisos.append("BORDE")
     if d["solidez"] < 0.35 or d["solidez"] > 0.85:
         avisos.append(f"SOLIDEZ_HOJA:{d['solidez']:.2f}")
-        d["aviso"] = "; ".join(avisos)
+    d["aviso"] = "; ".join(avisos)
+
+    
+    if ruta_mascara:
+        Image.fromarray(m).save(ruta_mascara)
+    return d, None
 
     if ruta_mascara:
         Image.fromarray(m).save(ruta_mascara)

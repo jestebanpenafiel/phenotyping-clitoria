@@ -1,0 +1,41 @@
+organo,grupo,variable,fuente,dimension,repetibilidad,n_grupo,peso_organo,motivo
+flor,F04,flor_petalo_L,imagen,color,0.918,12,0.015151515151515152,luminosidad de la corola: dimension distinta de la fraccion verde entre flores pigmentadas (rho 0.50)
+flor,F05,flor_b_med,imagen,color,0.922,4,0.015151515151515152,mayor repetibilidad
+flor,F08,flor_man_vexillum_length_mm,instrumento,estructura interna,0.84,1,0.015151515151515152,mayor repetibilidad
+flor,F09,flor_man_pistil_length_mm,instrumento,estructura interna,0.833,1,0.015151515151515152,mayor repetibilidad
+flor,F10,flor_man_style_length_mm,instrumento,estructura interna,0.761,1,0.015151515151515152,mayor repetibilidad
+flor,F11,flor_man_wing_length_mm,instrumento,estructura interna,0.935,1,0.015151515151515152,mayor repetibilidad
+flor,F15,flor_man_vexillum_width_mm,instrumento,estructura interna,0.834,1,0.015151515151515152,mayor repetibilidad
+flor,F16,flor_man_calyx_width_mm,instrumento,estructura interna,0.767,1,0.015151515151515152,mayor repetibilidad
+flor,F17,flor_man_stamen_length_mm,instrumento,estructura interna,0.888,1,0.015151515151515152,mayor repetibilidad
+flor,F18,flor_man_calyx_length_mm,instrumento,estructura interna,0.738,1,0.015151515151515152,mayor repetibilidad
+flor,F19,flor_man_pistil_width_mm,instrumento,estructura interna,0.802,1,0.015151515151515152,mayor repetibilidad
+flor,F20,flor_man_wing_width_mm,instrumento,estructura interna,0.953,1,0.015151515151515152,mayor repetibilidad
+flor,F04,flor_frac_verde,imagen,forma,0.957,12,0.015151515151515152,mayor repetibilidad
+flor,F12,flor_efd_d1,imagen,forma,0.829,2,0.015151515151515152,mayor repetibilidad
+flor,F21,flor_circularidad,imagen,forma,0.743,1,0.015151515151515152,mayor repetibilidad
+flor,F01,flor_L_iqr,imagen,heterogeneidad de color,0.868,3,0.015151515151515152,mayor repetibilidad
+flor,F02,flor_b_sd,imagen,heterogeneidad de color,0.917,1,0.015151515151515152,mayor repetibilidad
+flor,F03,flor_croma_iqr,imagen,heterogeneidad de color,0.805,1,0.015151515151515152,mayor repetibilidad
+flor,F06,flor_a_sd,imagen,heterogeneidad de color,0.897,1,0.015151515151515152,mayor repetibilidad
+flor,F07,flor_largo_mm,imagen,tamano,0.801,1,0.015151515151515152,mayor repetibilidad
+flor,F13,flor_ancho_mm,imagen,tamano,0.865,4,0.015151515151515152,mayor repetibilidad
+flor,F14,flor_man_flower_width_mm,instrumento,tamano,0.831,1,0.015151515151515152,mayor repetibilidad
+hoja,H06,hoja_a_med,imagen,color,0.865,6,0.037037037037037035,mayor repetibilidad
+hoja,H07,hoja_B_rgb,imagen,color,0.856,1,0.037037037037037035,mayor repetibilidad
+hoja,H08,hoja_L_med,imagen,color,0.806,3,0.037037037037037035,CIELAB en lugar de RGB
+hoja,H09,hoja_tono_hab,imagen,color,0.829,1,0.037037037037037035,mayor repetibilidad
+hoja,H05,hoja_solidez,imagen,forma,0.762,1,0.037037037037037035,mayor repetibilidad
+hoja,H04,hoja_a_sd,imagen,heterogeneidad de color,0.783,2,0.037037037037037035,mayor repetibilidad
+hoja,H01,hoja_area_mm2,imagen,tamano,0.829,6,0.037037037037037035,mayor repetibilidad
+hoja,H02,hoja_man_leaf_width_mm,instrumento,tamano,0.805,1,0.037037037037037035,mayor repetibilidad
+hoja,H03,hoja_man_central_leaflet_width_mm,instrumento,tamano,0.738,1,0.037037037037037035,mayor repetibilidad
+vaina,V04,vaina_b_med,imagen,color,0.798,2,0.037037037037037035,mayor repetibilidad
+vaina,V05,vaina_tono_hab,imagen,color,0.83,1,0.037037037037037035,mayor repetibilidad
+vaina,V07,vaina_L_med,imagen,color,0.779,3,0.037037037037037035,CIELAB en lugar de RGB
+vaina,V08,vaina_B_rgb,imagen,color,0.802,1,0.037037037037037035,mayor repetibilidad
+vaina,V01,vaina_circularidad,imagen,forma,0.812,2,0.037037037037037035,mayor repetibilidad
+vaina,V06,vaina_efd_c3,imagen,forma,0.83,12,0.037037037037037035,mayor repetibilidad
+vaina,V09,vaina_a_sd,imagen,heterogeneidad de color,0.816,1,0.037037037037037035,mayor repetibilidad
+vaina,V02,vaina_largo_eje_mm,imagen,tamano,0.775,4,0.037037037037037035,descriptor estandar del largo
+vaina,V03,vaina_man_pod_width_mm,instrumento,tamano,0.803,1,0.037037037037037035,mayor repetibilidad

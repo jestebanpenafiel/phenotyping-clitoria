@@ -1,0 +1,91 @@
+organo,grupo,variable,fuente,repetibilidad,rho_medio_grupo,n_grupo,representante,motivo,dimension
+vaina,V01,vaina_circularidad,imagen,0.812,0.9625548726953468,2,True,mayor repetibilidad,forma
+vaina,V01,vaina_efd_d1,imagen,0.801,0.9625548726953468,2,False,,forma
+vaina,V02,vaina_perimetro_mm,imagen,0.775,0.9692861872371448,4,False,,tamano
+vaina,V02,vaina_largo_eje_mm,imagen,0.775,0.9702056236696066,4,True,descriptor estandar del largo,tamano
+vaina,V02,vaina_cuerda_mm,imagen,0.776,0.9719488924684536,4,False,,tamano
+vaina,V02,vaina_man_pod_length_mm,instrumento,0.775,0.9235793565147362,4,False,,tamano
+vaina,V03,vaina_man_pod_width_mm,instrumento,0.803,,1,True,mayor repetibilidad,tamano
+vaina,V04,vaina_b_med,imagen,0.798,0.9875280460442885,2,True,mayor repetibilidad,color
+vaina,V04,vaina_croma,imagen,0.793,0.9875280460442885,2,False,,color
+vaina,V05,vaina_tono_hab,imagen,0.83,,1,True,mayor repetibilidad,color
+vaina,V06,vaina_efd_b3,imagen,0.796,0.8968455405681042,12,False,,forma
+vaina,V06,vaina_efd_c3,imagen,0.83,0.9552145688668954,12,True,mayor repetibilidad,forma
+vaina,V06,vaina_efd_b5,imagen,0.815,0.949215154175646,12,False,,forma
+vaina,V06,vaina_efd_c5,imagen,0.82,0.9520170981101622,12,False,,forma
+vaina,V06,vaina_efd_b7,imagen,0.823,0.9650313494914022,12,False,,forma
+vaina,V06,vaina_efd_c7,imagen,0.748,0.8854417750818101,12,False,,forma
+vaina,V06,vaina_efd_b9,imagen,0.827,0.968991495286491,12,False,,forma
+vaina,V06,vaina_efd_b11,imagen,0.823,0.9695271414762195,12,False,,forma
+vaina,V06,vaina_efd_b13,imagen,0.824,0.9683600713012478,12,False,,forma
+vaina,V06,vaina_efd_b15,imagen,0.829,0.9681365897783808,12,False,,forma
+vaina,V06,vaina_efd_b17,imagen,0.827,0.966131463892658,12,False,,forma
+vaina,V06,vaina_efd_b19,imagen,0.829,0.9625752698184656,12,False,,forma
+vaina,V07,vaina_R_rgb,imagen,0.78,0.970702858257731,3,False,,color
+vaina,V07,vaina_G_rgb,imagen,0.779,0.981301824212272,3,False,,color
+vaina,V07,vaina_L_med,imagen,0.779,0.9870988196273536,3,True,CIELAB en lugar de RGB,color
+vaina,V08,vaina_B_rgb,imagen,0.802,,1,True,mayor repetibilidad,color
+vaina,V09,vaina_a_sd,imagen,0.816,,1,True,mayor repetibilidad,heterogeneidad de color
+hoja,H01,hoja_area_mm2,imagen,0.829,0.9102898752275548,6,True,mayor repetibilidad,tamano
+hoja,H01,hoja_perimetro_mm,imagen,0.727,0.8823242240751945,6,False,,tamano
+hoja,H01,hoja_largo_bbox_mm,imagen,0.785,0.9208985874099598,6,False,,tamano
+hoja,H01,hoja_ancho_bbox_mm,imagen,0.825,0.911094184041055,6,False,,tamano
+hoja,H01,hoja_area_hull_mm2,imagen,0.819,0.9466507410918694,6,False,,tamano
+hoja,H01,hoja_man_leaf_length_mm,instrumento,0.773,0.8774092068119785,6,False,,tamano
+hoja,H02,hoja_man_leaf_width_mm,instrumento,0.805,,1,True,mayor repetibilidad,tamano
+hoja,H03,hoja_man_central_leaflet_width_mm,instrumento,0.738,,1,True,mayor repetibilidad,tamano
+hoja,H04,hoja_a_sd,imagen,0.783,0.886523266022827,2,True,mayor repetibilidad,heterogeneidad de color
+hoja,H04,hoja_b_sd,imagen,0.719,0.886523266022827,2,False,,heterogeneidad de color
+hoja,H05,hoja_solidez,imagen,0.762,,1,True,mayor repetibilidad,forma
+hoja,H06,hoja_a_med,imagen,0.865,0.8633528436250122,6,True,mayor repetibilidad,color
+hoja,H06,hoja_b_med,imagen,0.827,0.8329392254414204,6,False,,color
+hoja,H06,hoja_croma,imagen,0.836,0.8893473807433422,6,False,,color
+hoja,H06,hoja_verde_norm,imagen,0.853,0.8737254901960785,6,False,,color
+hoja,H06,hoja_exg,imagen,0.839,0.915753585016096,6,False,,color
+hoja,H06,hoja_gli,imagen,0.854,0.8740649692712905,6,False,,color
+hoja,H07,hoja_B_rgb,imagen,0.856,,1,True,mayor repetibilidad,color
+hoja,H08,hoja_R_rgb,imagen,0.783,0.9449565896010146,3,False,,color
+hoja,H08,hoja_G_rgb,imagen,0.808,0.9642742171495464,3,False,,color
+hoja,H08,hoja_L_med,imagen,0.806,0.9764779045946737,3,True,CIELAB en lugar de RGB,color
+hoja,H09,hoja_tono_hab,imagen,0.829,,1,True,mayor repetibilidad,color
+flor,F01,flor_L_sd,imagen,0.857,0.9175283089613798,3,False,,heterogeneidad de color
+flor,F01,flor_L_iqr,imagen,0.868,0.8754195725534308,3,True,mayor repetibilidad,heterogeneidad de color
+flor,F01,flor_L_p90_p10,imagen,0.853,0.9350401199850018,3,False,,heterogeneidad de color
+flor,F02,flor_b_sd,imagen,0.917,,1,True,mayor repetibilidad,heterogeneidad de color
+flor,F03,flor_croma_iqr,imagen,0.805,,1,True,mayor repetibilidad,heterogeneidad de color
+flor,F04,flor_R_rgb,imagen,0.918,0.8326331210781426,12,False,,color
+flor,F04,flor_G_rgb,imagen,0.913,0.91178627935175,12,False,,color
+flor,F04,flor_B_rgb,imagen,0.904,0.7700802865902912,12,False,,color
+flor,F04,flor_L_med,imagen,0.914,0.8991364053068559,12,False,,color
+flor,F04,flor_a_med,imagen,0.906,0.8839844092092238,12,False,,color
+flor,F04,flor_verde_norm,imagen,0.905,0.917345924213591,12,False,,color
+flor,F04,flor_exg,imagen,0.917,0.8648166563950995,12,False,,color
+flor,F04,flor_gli,imagen,0.902,0.9160527761747188,12,False,,color
+flor,F04,flor_petalo_L,imagen,0.918,0.8745932133049391,12,True,luminosidad de la corola: dimension distinta de la fraccion verde entre flores pigmentadas (rho 0.50),color
+flor,F04,flor_petalo_a,imagen,0.909,0.8890148174663973,12,False,,color
+flor,F04,flor_frac_pigmentada,imagen,0.919,0.8484352268407412,12,False,,patron de color
+flor,F04,flor_frac_verde,imagen,0.957,0.7680819059741585,12,True,mayor repetibilidad,forma
+flor,F05,flor_b_med,imagen,0.922,0.968665916760405,4,True,mayor repetibilidad,color
+flor,F05,flor_croma,imagen,0.896,0.962312710911136,4,False,,color
+flor,F05,flor_petalo_b,imagen,0.921,0.9543137107861518,4,False,,color
+flor,F05,flor_petalo_croma,imagen,0.906,0.9647584051993502,4,False,,color
+flor,F06,flor_a_sd,imagen,0.897,,1,True,mayor repetibilidad,heterogeneidad de color
+flor,F07,flor_largo_mm,imagen,0.801,,1,True,mayor repetibilidad,tamano
+flor,F08,flor_man_vexillum_length_mm,instrumento,0.84,,1,True,mayor repetibilidad,estructura interna
+flor,F09,flor_man_pistil_length_mm,instrumento,0.833,,1,True,mayor repetibilidad,estructura interna
+flor,F10,flor_man_style_length_mm,instrumento,0.761,,1,True,mayor repetibilidad,estructura interna
+flor,F11,flor_man_wing_length_mm,instrumento,0.935,,1,True,mayor repetibilidad,estructura interna
+flor,F12,flor_razon_LA,imagen,0.797,0.9167784026996624,2,False,,forma
+flor,F12,flor_efd_d1,imagen,0.829,0.9167784026996624,2,True,mayor repetibilidad,forma
+flor,F13,flor_area_mm2,imagen,0.837,0.9226876640419946,4,False,,tamano
+flor,F13,flor_perimetro_mm,imagen,0.85,0.8163949506311711,4,False,,tamano
+flor,F13,flor_ancho_mm,imagen,0.865,0.8914195725534309,4,True,mayor repetibilidad,tamano
+flor,F13,flor_area_hull_mm2,imagen,0.846,0.933660292463442,4,False,,tamano
+flor,F14,flor_man_flower_width_mm,instrumento,0.831,,1,True,mayor repetibilidad,tamano
+flor,F15,flor_man_vexillum_width_mm,instrumento,0.834,,1,True,mayor repetibilidad,estructura interna
+flor,F16,flor_man_calyx_width_mm,instrumento,0.767,,1,True,mayor repetibilidad,estructura interna
+flor,F17,flor_man_stamen_length_mm,instrumento,0.888,,1,True,mayor repetibilidad,estructura interna
+flor,F18,flor_man_calyx_length_mm,instrumento,0.738,,1,True,mayor repetibilidad,estructura interna
+flor,F19,flor_man_pistil_width_mm,instrumento,0.802,,1,True,mayor repetibilidad,estructura interna
+flor,F20,flor_man_wing_width_mm,instrumento,0.953,,1,True,mayor repetibilidad,estructura interna
+flor,F21,flor_circularidad,imagen,0.743,,1,True,mayor repetibilidad,forma

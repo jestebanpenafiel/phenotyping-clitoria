@@ -1,9 +1,32 @@
-*.CR3
-*.JPG
-*.jpg
-*.jpeg
-*.png
-data/
-*.pkl
+﻿# --- Entorno y temporales
+.venv/
+venv/
 __pycache__/
 .ipynb_checkpoints/
+.vscode/
+~$*
+*.tmp
+
+# --- Fotos originales (respaldadas fuera de Git)
+baja_confianza/
+flores/
+hojas/
+vainas/
+vainas_horizontal/
+vainas_piloto/
+pendientes_clasificar/
+*.cr3
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+
+# --- Intermedios regenerables y salidas visuales
+data/interim/
+results/figuras/
+reports/salida/
+*.html
+
+# --- Borradores de articulos y avances (no se versionan)
+borradores/
+*.docx

@@ -1,0 +1,288 @@
+variable,organo,fuente,rasgo_original,unidad,tipo,individuos_por_accesion,repetibilidad,ic_inferior,recomendado
+vaina_area_mm2,vaina,imagen,area_mm2,mm2,forma/tamano,5.0,0.719,0.559,False
+vaina_perimetro_mm,vaina,imagen,perimetro_mm,mm,forma/tamano,5.0,0.775,0.663,True
+vaina_circularidad,vaina,imagen,circularidad,adimensional,forma/tamano,5.0,0.812,0.739,True
+vaina_solidez,vaina,imagen,solidez,adimensional,forma/tamano,5.0,0.575,0.448,False
+vaina_largo_eje_mm,vaina,imagen,largo_eje_mm,mm,forma/tamano,5.0,0.775,0.666,True
+vaina_cuerda_mm,vaina,imagen,cuerda_mm,mm,forma/tamano,5.0,0.776,0.667,True
+vaina_ancho_medio_mm,vaina,imagen,ancho_medio_mm,mm,forma/tamano,5.0,0.667,0.52,False
+vaina_ancho_max_mm,vaina,imagen,ancho_max_mm,mm,forma/tamano,5.0,0.652,0.476,False
+vaina_sinuosidad,vaina,imagen,sinuosidad,adimensional,forma/tamano,5.0,0.58,0.459,False
+vaina_flecha_mm,vaina,imagen,flecha_mm,mm,forma/tamano,5.0,0.555,0.419,False
+vaina_curvatura_rel,vaina,imagen,curvatura_rel,adimensional,forma/tamano,5.0,0.492,0.345,False
+vaina_efd_d1,vaina,imagen,efd_d1,adimensional,forma/tamano,5.0,0.801,0.726,True
+vaina_efd_a2,vaina,imagen,efd_a2,adimensional,forma/tamano,5.0,0.568,0.418,False
+vaina_efd_b2,vaina,imagen,efd_b2,adimensional,forma/tamano,5.0,0.38,0.076,False
+vaina_efd_c2,vaina,imagen,efd_c2,adimensional,forma/tamano,5.0,0.546,0.382,False
+vaina_efd_d2,vaina,imagen,efd_d2,adimensional,forma/tamano,5.0,0.611,0.395,False
+vaina_efd_a3,vaina,imagen,efd_a3,adimensional,forma/tamano,5.0,0.387,0.202,False
+vaina_efd_b3,vaina,imagen,efd_b3,adimensional,forma/tamano,5.0,0.796,0.73,True
+vaina_efd_c3,vaina,imagen,efd_c3,adimensional,forma/tamano,5.0,0.83,0.759,True
+vaina_efd_d3,vaina,imagen,efd_d3,adimensional,forma/tamano,5.0,0.673,0.551,False
+vaina_efd_a4,vaina,imagen,efd_a4,adimensional,forma/tamano,5.0,0.6,0.458,False
+vaina_efd_b4,vaina,imagen,efd_b4,adimensional,forma/tamano,5.0,0.468,0.256,False
+vaina_efd_c4,vaina,imagen,efd_c4,adimensional,forma/tamano,5.0,0.579,0.444,False
+vaina_efd_d4,vaina,imagen,efd_d4,adimensional,forma/tamano,5.0,0.532,0.303,False
+vaina_efd_a5,vaina,imagen,efd_a5,adimensional,forma/tamano,5.0,0.347,0.056,False
+vaina_efd_b5,vaina,imagen,efd_b5,adimensional,forma/tamano,5.0,0.815,0.745,True
+vaina_efd_c5,vaina,imagen,efd_c5,adimensional,forma/tamano,5.0,0.82,0.753,True
+vaina_efd_d5,vaina,imagen,efd_d5,adimensional,forma/tamano,5.0,0.667,0.557,False
+vaina_efd_a6,vaina,imagen,efd_a6,adimensional,forma/tamano,5.0,0.523,0.343,False
+vaina_efd_b6,vaina,imagen,efd_b6,adimensional,forma/tamano,5.0,0.499,0.306,False
+vaina_efd_c6,vaina,imagen,efd_c6,adimensional,forma/tamano,5.0,0.351,0.085,False
+vaina_efd_d6,vaina,imagen,efd_d6,adimensional,forma/tamano,5.0,0.548,0.374,False
+vaina_efd_a7,vaina,imagen,efd_a7,adimensional,forma/tamano,5.0,0.458,0.227,False
+vaina_efd_b7,vaina,imagen,efd_b7,adimensional,forma/tamano,5.0,0.823,0.754,True
+vaina_efd_c7,vaina,imagen,efd_c7,adimensional,forma/tamano,5.0,0.748,0.655,True
+vaina_efd_d7,vaina,imagen,efd_d7,adimensional,forma/tamano,5.0,0.661,0.513,False
+vaina_efd_a8,vaina,imagen,efd_a8,adimensional,forma/tamano,5.0,0.443,0.199,False
+vaina_efd_b8,vaina,imagen,efd_b8,adimensional,forma/tamano,5.0,0.525,0.328,False
+vaina_efd_c8,vaina,imagen,efd_c8,adimensional,forma/tamano,5.0,0.294,0.0,False
+vaina_efd_d8,vaina,imagen,efd_d8,adimensional,forma/tamano,5.0,0.564,0.436,False
+vaina_efd_a9,vaina,imagen,efd_a9,adimensional,forma/tamano,5.0,0.476,0.285,False
+vaina_efd_b9,vaina,imagen,efd_b9,adimensional,forma/tamano,5.0,0.827,0.761,True
+vaina_efd_c9,vaina,imagen,efd_c9,adimensional,forma/tamano,5.0,0.658,0.535,False
+vaina_efd_d9,vaina,imagen,efd_d9,adimensional,forma/tamano,5.0,0.575,0.416,False
+vaina_efd_a10,vaina,imagen,efd_a10,adimensional,forma/tamano,5.0,0.497,0.282,False
+vaina_efd_b10,vaina,imagen,efd_b10,adimensional,forma/tamano,5.0,0.537,0.345,False
+vaina_efd_c10,vaina,imagen,efd_c10,adimensional,forma/tamano,5.0,0.137,0.0,False
+vaina_efd_d10,vaina,imagen,efd_d10,adimensional,forma/tamano,5.0,0.593,0.454,False
+vaina_efd_a11,vaina,imagen,efd_a11,adimensional,forma/tamano,5.0,0.473,0.288,False
+vaina_efd_b11,vaina,imagen,efd_b11,adimensional,forma/tamano,5.0,0.823,0.759,True
+vaina_efd_c11,vaina,imagen,efd_c11,adimensional,forma/tamano,5.0,0.562,0.36,False
+vaina_efd_d11,vaina,imagen,efd_d11,adimensional,forma/tamano,5.0,0.571,0.418,False
+vaina_efd_a12,vaina,imagen,efd_a12,adimensional,forma/tamano,5.0,0.483,0.271,False
+vaina_efd_b12,vaina,imagen,efd_b12,adimensional,forma/tamano,5.0,0.533,0.357,False
+vaina_efd_c12,vaina,imagen,efd_c12,adimensional,forma/tamano,5.0,0.177,0.0,False
+vaina_efd_d12,vaina,imagen,efd_d12,adimensional,forma/tamano,5.0,0.64,0.495,False
+vaina_efd_a13,vaina,imagen,efd_a13,adimensional,forma/tamano,5.0,0.557,0.41,False
+vaina_efd_b13,vaina,imagen,efd_b13,adimensional,forma/tamano,5.0,0.824,0.755,True
+vaina_efd_c13,vaina,imagen,efd_c13,adimensional,forma/tamano,5.0,0.532,0.322,False
+vaina_efd_d13,vaina,imagen,efd_d13,adimensional,forma/tamano,5.0,0.523,0.366,False
+vaina_efd_a14,vaina,imagen,efd_a14,adimensional,forma/tamano,5.0,0.543,0.373,False
+vaina_efd_b14,vaina,imagen,efd_b14,adimensional,forma/tamano,5.0,0.527,0.34,False
+vaina_efd_c14,vaina,imagen,efd_c14,adimensional,forma/tamano,5.0,0.348,0.0,False
+vaina_efd_d14,vaina,imagen,efd_d14,adimensional,forma/tamano,5.0,0.627,0.476,False
+vaina_efd_a15,vaina,imagen,efd_a15,adimensional,forma/tamano,5.0,0.602,0.473,False
+vaina_efd_b15,vaina,imagen,efd_b15,adimensional,forma/tamano,5.0,0.829,0.759,True
+vaina_efd_c15,vaina,imagen,efd_c15,adimensional,forma/tamano,5.0,0.542,0.311,False
+vaina_efd_d15,vaina,imagen,efd_d15,adimensional,forma/tamano,5.0,0.483,0.304,False
+vaina_efd_a16,vaina,imagen,efd_a16,adimensional,forma/tamano,5.0,0.547,0.383,False
+vaina_efd_b16,vaina,imagen,efd_b16,adimensional,forma/tamano,5.0,0.507,0.304,False
+vaina_efd_c16,vaina,imagen,efd_c16,adimensional,forma/tamano,5.0,0.426,0.091,False
+vaina_efd_d16,vaina,imagen,efd_d16,adimensional,forma/tamano,5.0,0.568,0.411,False
+vaina_efd_a17,vaina,imagen,efd_a17,adimensional,forma/tamano,5.0,0.612,0.501,False
+vaina_efd_b17,vaina,imagen,efd_b17,adimensional,forma/tamano,5.0,0.827,0.759,True
+vaina_efd_c17,vaina,imagen,efd_c17,adimensional,forma/tamano,5.0,0.502,0.267,False
+vaina_efd_d17,vaina,imagen,efd_d17,adimensional,forma/tamano,5.0,0.496,0.327,False
+vaina_efd_a18,vaina,imagen,efd_a18,adimensional,forma/tamano,5.0,0.549,0.393,False
+vaina_efd_b18,vaina,imagen,efd_b18,adimensional,forma/tamano,5.0,0.483,0.287,False
+vaina_efd_c18,vaina,imagen,efd_c18,adimensional,forma/tamano,5.0,0.502,0.232,False
+vaina_efd_d18,vaina,imagen,efd_d18,adimensional,forma/tamano,5.0,0.541,0.35,False
+vaina_efd_a19,vaina,imagen,efd_a19,adimensional,forma/tamano,5.0,0.609,0.478,False
+vaina_efd_b19,vaina,imagen,efd_b19,adimensional,forma/tamano,5.0,0.829,0.765,True
+vaina_efd_c19,vaina,imagen,efd_c19,adimensional,forma/tamano,5.0,0.557,0.332,False
+vaina_efd_d19,vaina,imagen,efd_d19,adimensional,forma/tamano,5.0,0.386,0.185,False
+vaina_efd_a20,vaina,imagen,efd_a20,adimensional,forma/tamano,5.0,0.556,0.378,False
+vaina_efd_b20,vaina,imagen,efd_b20,adimensional,forma/tamano,5.0,0.466,0.262,False
+vaina_efd_c20,vaina,imagen,efd_c20,adimensional,forma/tamano,5.0,0.523,0.266,False
+vaina_efd_d20,vaina,imagen,efd_d20,adimensional,forma/tamano,5.0,0.505,0.319,False
+vaina_R_rgb,vaina,imagen,R_rgb,sRGB 0-255,color,5.0,0.78,0.702,True
+vaina_G_rgb,vaina,imagen,G_rgb,sRGB 0-255,color,5.0,0.779,0.684,True
+vaina_B_rgb,vaina,imagen,B_rgb,sRGB 0-255,color,5.0,0.802,0.74,True
+vaina_L_med,vaina,imagen,L_med,CIELAB,color,5.0,0.779,0.689,True
+vaina_a_med,vaina,imagen,a_med,CIELAB,color,5.0,0.795,0.524,False
+vaina_b_med,vaina,imagen,b_med,CIELAB,color,5.0,0.798,0.704,True
+vaina_L_sd,vaina,imagen,L_sd,CIELAB,color,5.0,0.674,0.447,False
+vaina_a_sd,vaina,imagen,a_sd,CIELAB,color,5.0,0.816,0.609,True
+vaina_b_sd,vaina,imagen,b_sd,CIELAB,color,5.0,0.75,0.533,False
+vaina_croma,vaina,imagen,croma,CIELAB,color,5.0,0.793,0.661,True
+vaina_tono_hab,vaina,imagen,tono_hab,grados,color,5.0,0.83,0.763,True
+vaina_verde_norm,vaina,imagen,verde_norm,CIELAB,color,5.0,0.803,0.586,False
+vaina_exg,vaina,imagen,exg,CIELAB,color,5.0,0.785,0.562,False
+vaina_gli,vaina,imagen,gli,CIELAB,color,5.0,0.805,0.584,False
+hoja_area_mm2,hoja,imagen,area_mm2,mm2,forma/tamano,5.0,0.829,0.772,True
+hoja_perimetro_mm,hoja,imagen,perimetro_mm,mm,forma/tamano,5.0,0.727,0.624,True
+hoja_largo_bbox_mm,hoja,imagen,largo_bbox_mm,mm,forma/tamano,5.0,0.785,0.717,True
+hoja_ancho_bbox_mm,hoja,imagen,ancho_bbox_mm,mm,forma/tamano,5.0,0.825,0.766,True
+hoja_razon_bbox,hoja,imagen,razon_bbox,adimensional,forma/tamano,5.0,0.463,0.28,False
+hoja_area_hull_mm2,hoja,imagen,area_hull_mm2,mm2,forma/tamano,5.0,0.819,0.76,True
+hoja_solidez,hoja,imagen,solidez,adimensional,forma/tamano,5.0,0.762,0.603,True
+hoja_circularidad,hoja,imagen,circularidad,adimensional,forma/tamano,5.0,0.482,0.322,False
+hoja_efd_d1,hoja,imagen,efd_d1,adimensional,forma/tamano,5.0,0.534,0.391,False
+hoja_efd_a2,hoja,imagen,efd_a2,adimensional,forma/tamano,5.0,0.0,0.0,False
+hoja_efd_b2,hoja,imagen,efd_b2,adimensional,forma/tamano,5.0,0.163,0.0,False
+hoja_efd_c2,hoja,imagen,efd_c2,adimensional,forma/tamano,5.0,0.191,0.0,False
+hoja_efd_d2,hoja,imagen,efd_d2,adimensional,forma/tamano,5.0,0.191,0.0,False
+hoja_efd_a3,hoja,imagen,efd_a3,adimensional,forma/tamano,5.0,0.381,0.053,False
+hoja_efd_b3,hoja,imagen,efd_b3,adimensional,forma/tamano,5.0,0.202,0.0,False
+hoja_efd_c3,hoja,imagen,efd_c3,adimensional,forma/tamano,5.0,0.044,0.0,False
+hoja_efd_d3,hoja,imagen,efd_d3,adimensional,forma/tamano,5.0,0.119,0.0,False
+hoja_efd_a4,hoja,imagen,efd_a4,adimensional,forma/tamano,5.0,0.402,0.143,False
+hoja_efd_b4,hoja,imagen,efd_b4,adimensional,forma/tamano,5.0,0.18,0.0,False
+hoja_efd_c4,hoja,imagen,efd_c4,adimensional,forma/tamano,5.0,0.115,0.0,False
+hoja_efd_d4,hoja,imagen,efd_d4,adimensional,forma/tamano,5.0,0.301,0.007,False
+hoja_efd_a5,hoja,imagen,efd_a5,adimensional,forma/tamano,5.0,0.434,0.206,False
+hoja_efd_b5,hoja,imagen,efd_b5,adimensional,forma/tamano,5.0,0.007,0.0,False
+hoja_efd_c5,hoja,imagen,efd_c5,adimensional,forma/tamano,5.0,0.023,0.0,False
+hoja_efd_d5,hoja,imagen,efd_d5,adimensional,forma/tamano,5.0,0.22,0.0,False
+hoja_efd_a6,hoja,imagen,efd_a6,adimensional,forma/tamano,5.0,0.405,0.187,False
+hoja_efd_b6,hoja,imagen,efd_b6,adimensional,forma/tamano,5.0,0.437,0.149,False
+hoja_efd_c6,hoja,imagen,efd_c6,adimensional,forma/tamano,5.0,0.238,0.0,False
+hoja_efd_d6,hoja,imagen,efd_d6,adimensional,forma/tamano,5.0,0.42,0.21,False
+hoja_efd_a7,hoja,imagen,efd_a7,adimensional,forma/tamano,5.0,0.0,0.0,False
+hoja_efd_b7,hoja,imagen,efd_b7,adimensional,forma/tamano,5.0,0.091,0.0,False
+hoja_efd_c7,hoja,imagen,efd_c7,adimensional,forma/tamano,5.0,0.037,0.0,False
+hoja_efd_d7,hoja,imagen,efd_d7,adimensional,forma/tamano,5.0,0.246,0.008,False
+hoja_efd_a8,hoja,imagen,efd_a8,adimensional,forma/tamano,5.0,0.0,0.0,False
+hoja_efd_b8,hoja,imagen,efd_b8,adimensional,forma/tamano,5.0,0.0,0.0,False
+hoja_efd_c8,hoja,imagen,efd_c8,adimensional,forma/tamano,5.0,0.0,0.0,False
+hoja_efd_d8,hoja,imagen,efd_d8,adimensional,forma/tamano,5.0,0.117,0.0,False
+hoja_efd_a9,hoja,imagen,efd_a9,adimensional,forma/tamano,5.0,0.076,0.0,False
+hoja_efd_b9,hoja,imagen,efd_b9,adimensional,forma/tamano,5.0,0.165,0.0,False
+hoja_efd_c9,hoja,imagen,efd_c9,adimensional,forma/tamano,5.0,0.007,0.0,False
+hoja_efd_d9,hoja,imagen,efd_d9,adimensional,forma/tamano,5.0,0.0,0.0,False
+hoja_efd_a10,hoja,imagen,efd_a10,adimensional,forma/tamano,5.0,0.047,0.0,False
+hoja_efd_b10,hoja,imagen,efd_b10,adimensional,forma/tamano,5.0,0.154,0.0,False
+hoja_efd_c10,hoja,imagen,efd_c10,adimensional,forma/tamano,5.0,0.0,0.0,False
+hoja_efd_d10,hoja,imagen,efd_d10,adimensional,forma/tamano,5.0,0.0,0.0,False
+hoja_R_rgb,hoja,imagen,R_rgb,sRGB 0-255,color,5.0,0.783,0.662,True
+hoja_G_rgb,hoja,imagen,G_rgb,sRGB 0-255,color,5.0,0.808,0.671,True
+hoja_B_rgb,hoja,imagen,B_rgb,sRGB 0-255,color,5.0,0.856,0.776,True
+hoja_L_med,hoja,imagen,L_med,CIELAB,color,5.0,0.806,0.664,True
+hoja_a_med,hoja,imagen,a_med,CIELAB,color,5.0,0.865,0.824,True
+hoja_b_med,hoja,imagen,b_med,CIELAB,color,5.0,0.827,0.772,True
+hoja_L_sd,hoja,imagen,L_sd,CIELAB,color,5.0,0.655,0.486,False
+hoja_a_sd,hoja,imagen,a_sd,CIELAB,color,5.0,0.783,0.644,True
+hoja_b_sd,hoja,imagen,b_sd,CIELAB,color,5.0,0.719,0.602,True
+hoja_croma,hoja,imagen,croma,CIELAB,color,5.0,0.836,0.789,True
+hoja_tono_hab,hoja,imagen,tono_hab,grados,color,5.0,0.829,0.733,True
+hoja_verde_norm,hoja,imagen,verde_norm,CIELAB,color,5.0,0.853,0.799,True
+hoja_exg,hoja,imagen,exg,CIELAB,color,5.0,0.839,0.801,True
+hoja_gli,hoja,imagen,gli,CIELAB,color,5.0,0.854,0.799,True
+flor_area_mm2,flor,imagen,area_mm2,mm2,forma/tamano,3.0,0.837,0.73,True
+flor_perimetro_mm,flor,imagen,perimetro_mm,mm,forma/tamano,3.0,0.85,0.76,True
+flor_largo_mm,flor,imagen,largo_mm,mm,forma/tamano,3.0,0.801,0.63,True
+flor_ancho_mm,flor,imagen,ancho_mm,mm,forma/tamano,3.0,0.865,0.79,True
+flor_razon_LA,flor,imagen,razon_LA,adimensional,forma/tamano,3.0,0.797,0.695,True
+flor_area_hull_mm2,flor,imagen,area_hull_mm2,mm2,forma/tamano,3.0,0.846,0.75,True
+flor_solidez,flor,imagen,solidez,adimensional,forma/tamano,3.0,0.65,0.498,False
+flor_circularidad,flor,imagen,circularidad,adimensional,forma/tamano,3.0,0.743,0.617,True
+flor_efd_d1,flor,imagen,efd_d1,adimensional,forma/tamano,3.0,0.829,0.754,True
+flor_efd_a2,flor,imagen,efd_a2,adimensional,forma/tamano,3.0,0.414,0.0,False
+flor_efd_b2,flor,imagen,efd_b2,adimensional,forma/tamano,3.0,0.0,0.0,False
+flor_efd_c2,flor,imagen,efd_c2,adimensional,forma/tamano,3.0,0.0,0.0,False
+flor_efd_d2,flor,imagen,efd_d2,adimensional,forma/tamano,3.0,0.748,0.563,False
+flor_efd_a3,flor,imagen,efd_a3,adimensional,forma/tamano,3.0,0.532,0.293,False
+flor_efd_b3,flor,imagen,efd_b3,adimensional,forma/tamano,3.0,0.089,0.0,False
+flor_efd_c3,flor,imagen,efd_c3,adimensional,forma/tamano,3.0,0.0,0.0,False
+flor_efd_d3,flor,imagen,efd_d3,adimensional,forma/tamano,3.0,0.643,0.481,False
+flor_efd_a4,flor,imagen,efd_a4,adimensional,forma/tamano,3.0,0.264,0.0,False
+flor_efd_b4,flor,imagen,efd_b4,adimensional,forma/tamano,3.0,0.104,0.0,False
+flor_efd_c4,flor,imagen,efd_c4,adimensional,forma/tamano,3.0,0.032,0.0,False
+flor_efd_d4,flor,imagen,efd_d4,adimensional,forma/tamano,3.0,0.696,0.586,False
+flor_efd_a5,flor,imagen,efd_a5,adimensional,forma/tamano,3.0,0.525,0.345,False
+flor_efd_b5,flor,imagen,efd_b5,adimensional,forma/tamano,3.0,0.0,0.0,False
+flor_efd_c5,flor,imagen,efd_c5,adimensional,forma/tamano,3.0,0.001,0.0,False
+flor_efd_d5,flor,imagen,efd_d5,adimensional,forma/tamano,3.0,0.525,0.367,False
+flor_efd_a6,flor,imagen,efd_a6,adimensional,forma/tamano,3.0,0.503,0.318,False
+flor_efd_b6,flor,imagen,efd_b6,adimensional,forma/tamano,3.0,0.0,0.0,False
+flor_efd_c6,flor,imagen,efd_c6,adimensional,forma/tamano,3.0,0.229,0.0,False
+flor_efd_d6,flor,imagen,efd_d6,adimensional,forma/tamano,3.0,0.366,0.123,False
+flor_efd_a7,flor,imagen,efd_a7,adimensional,forma/tamano,3.0,0.374,0.104,False
+flor_efd_b7,flor,imagen,efd_b7,adimensional,forma/tamano,3.0,0.024,0.0,False
+flor_efd_c7,flor,imagen,efd_c7,adimensional,forma/tamano,3.0,0.0,0.0,False
+flor_efd_d7,flor,imagen,efd_d7,adimensional,forma/tamano,3.0,0.207,0.0,False
+flor_efd_a8,flor,imagen,efd_a8,adimensional,forma/tamano,3.0,0.125,0.0,False
+flor_efd_b8,flor,imagen,efd_b8,adimensional,forma/tamano,3.0,0.065,0.0,False
+flor_efd_c8,flor,imagen,efd_c8,adimensional,forma/tamano,3.0,0.0,0.0,False
+flor_efd_d8,flor,imagen,efd_d8,adimensional,forma/tamano,3.0,0.09,0.0,False
+flor_efd_a9,flor,imagen,efd_a9,adimensional,forma/tamano,3.0,0.0,0.0,False
+flor_efd_b9,flor,imagen,efd_b9,adimensional,forma/tamano,3.0,0.351,0.097,False
+flor_efd_c9,flor,imagen,efd_c9,adimensional,forma/tamano,3.0,0.031,0.0,False
+flor_efd_d9,flor,imagen,efd_d9,adimensional,forma/tamano,3.0,0.098,0.0,False
+flor_efd_a10,flor,imagen,efd_a10,adimensional,forma/tamano,3.0,0.538,0.328,False
+flor_efd_b10,flor,imagen,efd_b10,adimensional,forma/tamano,3.0,0.089,0.0,False
+flor_efd_c10,flor,imagen,efd_c10,adimensional,forma/tamano,3.0,0.0,0.0,False
+flor_efd_d10,flor,imagen,efd_d10,adimensional,forma/tamano,3.0,0.336,0.081,False
+flor_R_rgb,flor,imagen,R_rgb,sRGB 0-255,color,3.0,0.918,0.836,True
+flor_G_rgb,flor,imagen,G_rgb,sRGB 0-255,color,3.0,0.913,0.842,True
+flor_B_rgb,flor,imagen,B_rgb,sRGB 0-255,color,3.0,0.904,0.848,True
+flor_L_med,flor,imagen,L_med,CIELAB,color,3.0,0.914,0.842,True
+flor_a_med,flor,imagen,a_med,CIELAB,color,3.0,0.906,0.836,True
+flor_b_med,flor,imagen,b_med,CIELAB,color,3.0,0.922,0.842,True
+flor_L_sd,flor,imagen,L_sd,CIELAB,color,3.0,0.857,0.79,True
+flor_a_sd,flor,imagen,a_sd,CIELAB,color,3.0,0.897,0.824,True
+flor_b_sd,flor,imagen,b_sd,CIELAB,color,3.0,0.917,0.864,True
+flor_croma,flor,imagen,croma,CIELAB,color,3.0,0.896,0.793,True
+flor_tono_hab,flor,imagen,tono_hab,grados,color,3.0,0.937,0.87,True
+flor_verde_norm,flor,imagen,verde_norm,CIELAB,color,3.0,0.905,0.838,True
+flor_exg,flor,imagen,exg,CIELAB,color,3.0,0.917,0.848,True
+flor_gli,flor,imagen,gli,CIELAB,color,3.0,0.902,0.837,True
+flor_L_iqr,flor,imagen,L_iqr,CIELAB,color,3.0,0.868,0.814,True
+flor_croma_sd,flor,imagen,croma_sd,CIELAB,color,3.0,0.666,0.518,False
+flor_croma_iqr,flor,imagen,croma_iqr,CIELAB,color,3.0,0.805,0.721,True
+flor_L_p90_p10,flor,imagen,L_p90_p10,CIELAB,color,3.0,0.853,0.793,True
+flor_croma_p90_p10,flor,imagen,croma_p90_p10,CIELAB,color,3.0,0.579,0.4,False
+flor_petalo_L,flor,imagen,petalo_L,CIELAB,color,3.0,0.918,0.841,True
+flor_petalo_a,flor,imagen,petalo_a,CIELAB,color,3.0,0.909,0.839,True
+flor_petalo_b,flor,imagen,petalo_b,CIELAB,color,3.0,0.921,0.833,True
+flor_petalo_croma,flor,imagen,petalo_croma,CIELAB,color,3.0,0.906,0.811,True
+flor_petalo_tono,flor,imagen,petalo_tono,grados,color,3.0,0.94,0.875,True
+flor_frac_pigmentada,flor,imagen,frac_pigmentada,proporcion,color,3.0,0.919,0.832,True
+flor_frac_verde,flor,imagen,frac_verde,proporcion,forma/tamano,3.0,0.957,0.864,True
+hoja_man_leaf_length_mm,hoja,instrumento,Leaf Length (mm),mm,instrumento,5.0,0.773,0.688,True
+hoja_man_leaf_width_mm,hoja,instrumento,Leaf Width (mm),mm,instrumento,5.0,0.805,0.744,True
+hoja_man_number_of_leaflets_or_pinnae,hoja,instrumento,Number of Leaflets or Pinnae,,instrumento,5.0,0.638,0.509,False
+hoja_man_leaflet_bilateral_symmetry,hoja,instrumento,Leaflet Bilateral Symmetry,,instrumento,5.0,0.0,0.0,False
+hoja_man_central_leaflet_length_mm,hoja,instrumento,Central Leaflet Length (mm),mm,instrumento,5.0,0.69,0.576,False
+hoja_man_central_leaflet_width_mm,hoja,instrumento,Central Leaflet Width (mm),mm,instrumento,5.0,0.738,0.621,True
+hoja_man_petiole_length_mm,hoja,instrumento,Petiole Length (mm),mm,instrumento,5.0,0.616,0.478,False
+vaina_man_pod_length_mm,vaina,instrumento,Pod Length (mm),mm,instrumento,5.0,0.775,0.674,True
+vaina_man_pod_width_mm,vaina,instrumento,Pod Width (mm),mm,instrumento,5.0,0.803,0.709,True
+flor_man_flower_length_mm,flor,instrumento,Flower Length (mm),mm,instrumento,3.0,0.697,0.527,False
+flor_man_flower_width_mm,flor,instrumento,Flower Width (mm),mm,instrumento,3.0,0.831,0.69,True
+flor_man_calyx_length_mm,flor,instrumento,Calyx Length (mm),mm,instrumento,3.0,0.738,0.639,True
+flor_man_calyx_width_mm,flor,instrumento,Calyx Width (mm),mm,instrumento,3.0,0.767,0.67,True
+flor_man_bract_length_mm,flor,instrumento,Bract Length (mm),mm,instrumento,3.0,0.586,0.445,False
+flor_man_bract_width_mm,flor,instrumento,Bract Width (mm),mm,instrumento,3.0,0.475,0.253,False
+flor_man_bract_shape,flor,instrumento,Bract Shape,,instrumento,3.0,0.0,0.0,False
+flor_man_number_of_anthers,flor,instrumento,Number of Anthers,,instrumento,3.0,0.332,0.052,False
+flor_man_number_of_petals,flor,instrumento,Number of Petals,,instrumento,3.0,,,False
+flor_man_number_of_wing_petals,flor,instrumento,Number of Wing Petals,,instrumento,3.0,0.0,0.0,False
+flor_man_wing_length_mm,flor,instrumento,Wing Length (mm),mm,instrumento,3.0,0.935,0.849,True
+flor_man_wing_width_mm,flor,instrumento,Wing Width (mm),mm,instrumento,3.0,0.953,0.903,True
+flor_man_vexillum_length_mm,flor,instrumento,Vexillum Length (mm),mm,instrumento,3.0,0.84,0.719,True
+flor_man_vexillum_width_mm,flor,instrumento,Vexillum Width (mm),mm,instrumento,3.0,0.834,0.735,True
+flor_man_pistil_length_mm,flor,instrumento,Pistil Length (mm),mm,instrumento,3.0,0.833,0.738,True
+flor_man_pistil_width_mm,flor,instrumento,Pistil Width (mm),mm,instrumento,3.0,0.802,0.698,True
+flor_man_style_length_mm,flor,instrumento,Style Length (mm),mm,instrumento,3.0,0.761,0.636,True
+flor_man_stamen_length_mm,flor,instrumento,Stamen Length (mm),mm,instrumento,3.0,0.888,0.841,True
+hoja_man_taxon_moda,hoja,instrumento,Taxon (valor mas frecuente),categorica,instrumento,,,,True
+hoja_man_taxon_n_distintos,hoja,instrumento,Taxon (numero de valores distintos (polimorfismo)),conteo,instrumento,,,,True
+hoja_man_lot_moda,hoja,instrumento,Lot (valor mas frecuente),categorica,instrumento,,,,True
+hoja_man_lot_n_distintos,hoja,instrumento,Lot (numero de valores distintos (polimorfismo)),conteo,instrumento,,,,True
+vaina_man_young_pod_color_moda,vaina,instrumento,Young Pod Color (valor mas frecuente),categorica,instrumento,,,,True
+vaina_man_young_pod_color_n_distintos,vaina,instrumento,Young Pod Color (numero de valores distintos (polimorfismo)),conteo,instrumento,,,,True
+flor_man_taxon_moda,flor,instrumento,Taxon (valor mas frecuente),categorica,instrumento,,,,True
+flor_man_taxon_n_distintos,flor,instrumento,Taxon (numero de valores distintos (polimorfismo)),conteo,instrumento,,,,True
+flor_man_lot_moda,flor,instrumento,Lot (valor mas frecuente),categorica,instrumento,,,,True
+flor_man_lot_n_distintos,flor,instrumento,Lot (numero de valores distintos (polimorfismo)),conteo,instrumento,,,,True
+flor_man_vexillum_color_moda,flor,instrumento,Vexillum Color (valor mas frecuente),categorica,instrumento,,,,True
+flor_man_vexillum_color_n_distintos,flor,instrumento,Vexillum Color (numero de valores distintos (polimorfismo)),conteo,instrumento,,,,True
+flor_man_wing_color_moda,flor,instrumento,Wing Color (valor mas frecuente),categorica,instrumento,,,,True
+flor_man_wing_color_n_distintos,flor,instrumento,Wing Color (numero de valores distintos (polimorfismo)),conteo,instrumento,,,,True
+flor_man_wing_color_2_moda,flor,instrumento,Wing Color 2 (valor mas frecuente),categorica,instrumento,,,,True
+flor_man_wing_color_2_n_distintos,flor,instrumento,Wing Color 2 (numero de valores distintos (polimorfismo)),conteo,instrumento,,,,True
+flor_grupos_color,flor,imagen,numero de grupos de color,conteo,color,,,,True
+flor_polimorfica,flor,imagen,flores de mas de un grupo,si/no,color,,,,True
+flor_segrega_blanco,flor,imagen,segrega blanco: plantas con y sin antocianinas,si/no,color,,,,True
+flor_grupo_dominante,flor,imagen,grupo mas frecuente,categorica,color,,,,True
+flor_frac_azul,flor,imagen,proporcion de flores del grupo de color,proporcion,color,,,,True
+flor_frac_blanca_crema,flor,imagen,proporcion de flores del grupo de color,proporcion,color,,,,True
+flor_frac_purpura_oscura,flor,imagen,proporcion de flores del grupo de color,proporcion,color,,,,True
+origin_country,,pasaporte,origin_country,,pasaporte,,,,True
+latitude,,pasaporte,latitude,,pasaporte,,,,True
+longitude,,pasaporte,longitude,,pasaporte,,,,True
+elevation,,pasaporte,elevation,,pasaporte,,,,True
+biological_status,,pasaporte,biological_status,,pasaporte,,,,True

@@ -86,7 +86,11 @@ METADATA = RAIZ / "metadata"
 
 IDX_GRIS = 20
 RAZON_FONDO = np.array([1.2138, 1.1773, 1.1571])
-PX_MM_GLOBAL = 15.249
+# El cuadro de calibracion mide 2 x 2 cm (confirmado fisicamente).
+# PX_MM_GLOBAL era 15.249 con la escala de 1 cm; en milimetros reales es la
+# mitad. Se usa solo en las 12 fotos sin cuadro.
+LADO_CUADRO_MM = 20.0
+PX_MM_GLOBAL = 7.6245
 CIERRES_CARTA = [25, 19, 15, 11, 9, 7]
 RANGOS_K = {
     "purpura oscura": np.arange(4.0, 30.1, 1.0),
@@ -481,6 +485,50 @@ def segmentar_flor(rgb, bbox_cc, cuadro, grupo=None, cierre=15,
     return mejor["m"], mejor["k"], aviso
 
 
+
+def refinar_grabcut_union(rgb, m_ini, x0, x1, iters=5):
+    """Refinamiento para flores BLANCAS: GrabCut desde la mascara actual,
+    UNIDO a ella.
+
+    Los petalos blancos tienen margenes finos y translucidos que dejan ver el
+    gris del fondo, con contraste casi nulo: el umbral los pierde. GrabCut
+    modela el color de flor y fondo y corta por grafo con coherencia espacial,
+    asi que los recupera. Por si solo cortaba el pedunculo (3 de 10 fotos);
+    con la UNION nunca se pierde lo que ya estaba, solo se anade.
+    Medido en 26 flores blancas: CIAT32195 IMG_0660 92 -> 134 mm2 e IMG_0661
+    91 -> 122; las otras 24 cambiaron entre +0.5% y +5.8%."""
+    ys, xs = np.nonzero(m_ini)
+    if len(xs) < 500:
+        return None
+    lado = np.sqrt(len(xs))
+    H, W = m_ini.shape
+    mg = int(0.7*lado)
+    y0, y1 = max(0, ys.min()-mg), min(H, ys.max()+mg)
+    xa, xb = max(x0, xs.min()-mg), min(x1, xs.max()+mg)
+    crop = cv2.cvtColor(np.ascontiguousarray(rgb[y0:y1, xa:xb]),
+                        cv2.COLOR_RGB2BGR)
+    mc = m_ini[y0:y1, xa:xb]
+    r_in = max(5, int(0.10*lado)) | 1
+    r_out = max(21, int(0.9*lado)) | 1
+    gc = np.full(mc.shape, cv2.GC_BGD, np.uint8)
+    gc[cv2.dilate(mc, np.ones((r_out, r_out), np.uint8)) > 0] = cv2.GC_PR_BGD
+    gc[mc > 0] = cv2.GC_PR_FGD
+    gc[cv2.erode(mc, np.ones((r_in, r_in), np.uint8)) > 0] = cv2.GC_FGD
+    bgd = np.zeros((1, 65), np.float64)
+    fgd = np.zeros((1, 65), np.float64)
+    try:
+        cv2.grabCut(crop, gc, None, bgd, fgd, iters, cv2.GC_INIT_WITH_MASK)
+    except cv2.error:
+        return None
+    res = np.where((gc == cv2.GC_FGD) | (gc == cv2.GC_PR_FGD),
+                   255, 0).astype(np.uint8)
+    full = np.zeros_like(m_ini)
+    full[y0:y1, xa:xb] = res
+    return limpiar_mascara(cv2.bitwise_or(full, m_ini), rgb, x0, x1)
+
+
+
+
 def dispersion_color(lin, m, fac):
     """Heterogeneidad cromatica: sustituye al detector de mancha, que era
     inestable. L_sd y a_sd correlacionan 0.81 y 0.83 con la fraccion clara."""
@@ -498,14 +546,13 @@ def dispersion_color(lin, m, fac):
         "croma_p90_p10": float(np.percentile(cro, 90)-np.percentile(cro, 10)),
     }
 
-
 def procesar(ruta_cr3, ruta_mascara=None):
     lin, vis = rv.leer_raw_par(ruta_cr3)
     bb = bbox_colorchecker(vis)
     cuadro = mascara_cuadro(vis, bb)
     if cuadro is not None:
         (_, _), (wq, hq), _ = cv2.minAreaRect(cuadro)
-        px_mm = ((wq + hq) / 2) / 10.0
+        px_mm = ((wq + hq) / 2) / LADO_CUADRO_MM
         inferida = 0
     else:
         px_mm = PX_MM_GLOBAL
@@ -516,6 +563,14 @@ def procesar(ruta_cr3, ruta_mascara=None):
     m, k, aviso = segmentar_flor(vis, bb, cuadro, grupo)
     if m is None:
         return None, aviso or "sin mascara"
+    # Flores blancas: se recupera el margen translucido con GrabCut en union
+    refinado = 0
+    if grupo == "blanca/crema":
+        x0, x1 = banda_flor(vis, bb, cuadro)
+        mu = refinar_grabcut_union(vis, m, x0, x1)
+        if mu is not None:
+            m = mu
+            refinado = 1
     cts = cv2.findContours(m, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_NONE)[0]
     if not cts:
         return None, "sin contorno"
@@ -525,7 +580,9 @@ def procesar(ruta_cr3, ruta_mascara=None):
     (_, _), (w_, h_), _ = cv2.minAreaRect(c)
 
     d = {"px_por_mm": px_mm, "escala_inferida": inferida,
-         "grupo_color": grupo, "k_umbral": k, "tiene_carta": int(bb is not None),
+         "grupo_color": grupo, "k_umbral": k,
+         "tiene_carta": int(bb is not None),
+         "refinado_grabcut": refinado,
          "n_componentes": len(cts),
          "area_mm2": A/px_mm**2, "perimetro_mm": P/px_mm,
          "largo_mm": max(w_, h_)/px_mm, "ancho_mm": min(w_, h_)/px_mm,
@@ -550,7 +607,9 @@ def procesar(ruta_cr3, ruta_mascara=None):
     avisos = [aviso] if aviso else []
     if inferida:
         avisos.append("ESCALA_INFERIDA")
-    if d["area_mm2"] < 100 or d["area_mm2"] > 500:
+    # Limites del aviso en mm2 reales (antes 100 y 600 con la escala de 1 cm).
+    # CIAT32172, de 2200 mm2 reales, es una flor grande real.
+    if d["area_mm2"] < 400 or d["area_mm2"] > 2400:
         avisos.append(f"AREA:{d['area_mm2']:.0f}")
     d["aviso"] = "; ".join(avisos)
 
