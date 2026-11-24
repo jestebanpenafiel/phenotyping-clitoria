@@ -129,7 +129,7 @@ def guardar(fig, ruta_base):
     """Guarda PNG (presentación), TIFF con compresión LZW y PDF vectorial, a 300 dpi."""
     ruta_base = Path(ruta_base)
     ruta_base.parent.mkdir(parents=True, exist_ok=True)
-    salidas = [ruta_base.with_suffix(s) for s in (".png", ".tif", ".pdf")]
+    salidas = [ruta_base.parent / f"{ruta_base.name}{s}" for s in (".png", ".tif", ".pdf")]  # with_suffix rompe nombres con punto, como 0.1_...
     fig.savefig(salidas[0])
     fig.savefig(salidas[1], pil_kwargs={"compression": "tiff_lzw"})
     fig.savefig(salidas[2])
