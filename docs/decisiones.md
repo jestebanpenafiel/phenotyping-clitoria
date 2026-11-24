@@ -61,7 +61,7 @@ Cada decisión que cambia cómo se miden, procesan, interpretan o guardan los da
 - **Fecha**: 2026-09-27
 - **Decisión**: normalizar los coeficientes de Fourier de la flor y anclar el punto de inicio al pedúnculo.
 - **Motivo**: los armónicos pares codificaban la orientación de la flor en la foto, no su forma.
-- **Evidencia**: `results/tables/efd_flores_anclado.csv`; tras anclar, la forma por Fourier sigue siendo poco repetible (`RP-07`).
+- **Evidencia**: `results/tables/efd_flores_anclado.csv`; tras anclar, la forma de flor por Fourier sigue siendo poco repetible (`RP-12`).
 - **Estado**: vigente.
 
 ### F-08 · Eliminar el halo de sombra de las flores
@@ -114,7 +114,8 @@ Cada decisión que cambia cómo se miden, procesan, interpretan o guardan los da
 
 ### F-13 · Validación por medias de accesión
 - **Decisión**: comparar la imagen con el calibrador usando medias por accesión, con sesgo, límites de acuerdo de Bland-Altman, correlación y concordancia de Lin.
-- **Motivo**: no hay identificador de planta, y en vainas y hojas el número de foto no corresponde a la repetición manual, así que no se pueden emparejar órgano por órgano.
+- **Motivo**: no hay identificador de planta. En vainas y hojas el número de foto no corresponde a la repetición manual; en flores la flor fotografiada *k* tiende a ser la repetición manual *k*, pero la correspondencia es parcial y no permite emparejar individuo por individuo con certeza.
+- **Fuente de la precisión sobre flores**: registro de sesión; *por confirmar* con una cifra en `cifras_clave.csv`.
 - **Evidencia**: `VA-01` a `VA-56`. Las cifras de validación de registros anteriores quedan sustituidas por estas.
 - **Estado**: vigente.
 

@@ -82,7 +82,7 @@ Lo que todavía no sabemos, no hemos verificado o no hemos decidido. Cada pregun
 
 ### P-12 · ¿Cuál es el producto robusto?
 - **Pregunta**: el artículo de fenómica quedó como exploración inicial. Falta definir el producto más robusto.
-- **Candidata**: comparar la repetibilidad de representaciones aprendidas por redes neuronales con la de los descriptores clásicos, para recuperar información que hoy se descarta (por ejemplo, la forma de flor, `RP-07`).
+- **Respuesta parcial (2026-11-24)**: el producto inmediato es el artículo de la asignatura (ver `ESTADO.md`): descriptores clásicos frente a características de una red preentrenada, para la forma de flor (`RP-12`). La forma del artículo para CIAT se decide después.
 - **Plazo**: la semana del 30 de noviembre de 2026.
 - **Cómo se resuelve**: decisión del autor.
 

@@ -1,4 +1,4 @@
-﻿"""Genera docs/cifras_clave.csv: cada cifra del proyecto con su valor, su fuente y como se calculo.
+"""Genera docs/cifras_clave.csv: cada cifra del proyecto con su valor, su fuente y como se calculo.
 
 Regla del proyecto: ninguna cifra de los documentos se escribe a mano; se toma de este archivo.
 Volver a correrlo cada vez que cambien las tablas. Para no cambiar los identificadores,
@@ -132,6 +132,16 @@ def repetibilidad():
         "no util y r_media >= 0.6")
     add("repetibilidad", "Nivel exploratorio: estimacion < 0.6", int((rep["r_media"] < 0.6).sum()), "rasgos", f,
         "r_media < 0.6")
+    # Agregado 2026-11-24: desglose por organo (RP-12 en adelante)
+    for (org, fam), d in rep.groupby(["organo", "familia"]):
+        etiqueta = "coeficientes de Fourier" if fam == "Fourier" else "color y forma clasica"
+        add("repetibilidad", f"Rasgos utiles de {org}: {etiqueta}", f"{int(d['util_b'].sum())} de {len(d)}", "rasgos", f,
+            "util por organo y familia; Fourier = nombre con efd")
+    for org, d in rep.groupby("organo"):
+        cau = ~d["util_b"] & (d["r_media"] >= 0.6)
+        add("repetibilidad", f"Nivel robusto, {org}", int(d["util_b"].sum()), "rasgos", f, "util")
+        add("repetibilidad", f"Nivel con cautela, {org}", int(cau.sum()), "rasgos", f, "no util y r_media >= 0.6")
+        add("repetibilidad", f"Nivel exploratorio, {org}", int((d["r_media"] < 0.6).sum()), "rasgos", f, "r_media < 0.6")
 
 
 def validacion():

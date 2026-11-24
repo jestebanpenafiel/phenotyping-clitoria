@@ -23,7 +23,7 @@ Caracterización por imagen de la colección de *Clitoria ternatea* del banco de
 | Curación de datos manuales y repetibilidad | terminado | F-11, F-12; `RP-*` |
 | Validación imagen frente a calibrador (Bland-Altman, concordancia de Lin) | calculada; interpretación parcial | F-13; `VA-*`; P-01 |
 | Integración con la genómica | exploratoria, en pausa | F-15; P-09 a P-11 |
-| Representaciones aprendidas (PCA y autoencoder sobre flores) | exploratoria | `notebooks/13_reporte.ipynb`; recortes en `data/interim/cnn_flores_224` |
+| Representaciones aprendidas (PCA y autoencoder sobre flores) | exploración previa; no forma parte de los productos actuales | `notebooks/13_reporte.ipynb`; recortes en `data/interim/cnn_flores_224` |
 
 ## Productos
 
@@ -34,7 +34,7 @@ Caracterización por imagen de la colección de *Clitoria ternatea* del banco de
 | Integración de la estructura fenotípica con la genómica | posterior | por definir |
 | Borrador anterior en plantilla MDPI | trabajo de curso, no enviado; base reutilizable de introducción y metodología | — |
 
-**Pregunta del artículo de la asignatura**: ¿las representaciones aprendidas por redes neuronales recuperan información de forma de la flor que los descriptores clásicos pierden? Punto de partida: con Fourier, la forma de flor es casi toda poco repetible (`RP-07`). Se comparan descriptores de Fourier, un autoencoder y una red preentrenada usada para extraer características, por su repetibilidad y por su capacidad de predecir las medidas del calibrador, con validación agrupada por accesión. Sin GPU (P-13): todo debe correr en CPU.
+**Pregunta del artículo de la asignatura**: ¿las representaciones aprendidas por redes neuronales recuperan información de forma de la flor que los descriptores clásicos pierden? Punto de partida: con Fourier, la forma de flor es casi toda poco repetible (`RP-12`). Se comparan los descriptores clásicos de forma —coeficientes de Fourier y rasgos geométricos— con las características extraídas por una red preentrenada, por su repetibilidad y por su capacidad de predecir las medidas del calibrador, con validación agrupada por accesión. El autoencoder del notebook 13 fue una exploración y no forma parte del artículo. Sin GPU (P-13): todo debe correr en CPU.
 
 **Título de trabajo del artículo de CIAT**: *From calipers to neural networks: digital characterization of a* Clitoria ternatea *germplasm collection* (provisional).
 
@@ -45,7 +45,7 @@ Caracterización por imagen de la colección de *Clitoria ternatea* del banco de
 
 ## Próximos pasos
 
-1. Revisar `notebooks/13_reporte.ipynb` para partir de lo ya hecho.
-2. Calcular la repetibilidad y la validez predictiva de las tres representaciones.
+1. Revisar `notebooks/13_reporte.ipynb` para reutilizar lo que sirva (recortes de flor, extracción de características).
+2. Calcular la repetibilidad y la validez predictiva de los descriptores clásicos y de las características de la red preentrenada.
 3. Redactar el artículo de la asignatura en la plantilla IEEE.
 4. Actualizar `PROGRESS.md` y `README.md` cuando esté definida la exploración robusta.
