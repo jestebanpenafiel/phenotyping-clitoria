@@ -1,0 +1,118 @@
+# Preguntas abiertas — Fenotipado de *Clitoria ternatea*
+
+Lo que todavía no sabemos, no hemos verificado o no hemos decidido. Cada pregunta dice por qué importa y cómo se resolvería.
+
+**Reglas**
+
+- Los códigos `P-xx` no se reutilizan.
+- Cuando una pregunta se resuelve, pasa a la sección **Resueltas** con la fecha, la respuesta y, si genera una decisión, su código `F-xx` en `docs/decisiones.md`.
+- Las cifras se citan por su identificador en `docs/cifras_clave.csv`.
+
+---
+
+## 1. Datos y medición
+
+### P-01 · ¿Cómo se midió cada órgano con el calibrador?
+- **Pregunta**: ¿el largo de hoja incluye el peciolo? ¿El largo de vaina incluye el pico y el pedúnculo? ¿En qué posición se midió el largo de la flor?
+- **Por qué importa**: la imagen ordena las accesiones casi igual que el calibrador, pero mide sistemáticamente menos en el largo de hoja (`VA-28`) y de flor (`VA-44`), con una concordancia baja en flor (`VA-48`). Ese patrón apunta a una diferencia de definición, no a un error de medida. Sin saber la definición, la validación no se puede interpretar del todo.
+- **Respuesta parcial (2026-11-24)**: el calibrador midió la hoja **con peciolo**, la vaina **con pico** y la flor **con pedúnculo**.
+- **Lo que falta**: comprobar qué incluye la medida de imagen. Si en las fotos el peciolo o el pedúnculo quedaron cortados, o la máscara no los recoge, eso explicaría que la imagen mida menos en hoja y flor. Se comprueba revisando máscaras.
+
+### P-03 · ¿Dónde se fusionan las tomas repetidas de flor?
+- **Pregunta**: ¿en qué notebook y celda se aplica la regla de F-03?
+- **Por qué importa**: la regla debe ser reproducible y estar citada con su ubicación.
+- **Cómo se resuelve**: buscar en los notebooks 08 y 09.
+- **Relacionada con**: F-03.
+
+### P-04 · ¿Cuántas sesiones o días de fotografía hubo?
+- **Pregunta**: solo consta que hubo al menos una sesión por órgano.
+- **Por qué importa**: cualquier modelo que aprenda de las imágenes debe separar entrenamiento y prueba también por sesión, para no aprender la iluminación de un día en lugar de la planta.
+- **Respuesta parcial (2026-11-24)**: el número de días varía según el órgano.
+- **Cómo se resuelve**: leer las fechas de captura de los metadatos de las fotos.
+
+### P-05 · ¿Dónde está la tabla de equivalencias RHS a CIELAB?
+- **Pregunta**: un registro dice que los valores CIELAB publicados de la carta RHS no bastaron y que se construyó una tabla propia con fotos del proyecto. No se ha localizado el archivo.
+- **Por qué importa**: es la referencia para traducir el color medido a códigos RHS.
+- **Cómo se resuelve**: buscar el archivo; si no existe, decidir qué referencia usar.
+
+### P-06 · ¿Las celdas en error de los notebooks son inofensivas?
+- **Pregunta**: los notebooks 01, 03, 04, 05, 07, 09 y 10 quedaron guardados con alguna celda en error.
+- **Por qué importa**: una celda en error puede significar que una tabla vigente se generó sin un paso.
+- **Cómo se resuelve**: revisar cada celda y anotar si es una prueba descartada o un paso del flujo.
+
+---
+
+## 2. Respaldo y organización
+
+### P-07 · ¿Dónde se respaldan las fotos, las máscaras y las figuras?
+- **Pregunta**: unos 64 GB que Git no guarda viven solo en el disco D:.
+- **Por qué importa**: es el único riesgo de pérdida irrecuperable del proyecto.
+- **Cómo se resuelve**: disco externo u OneDrive, cuando haya un medio disponible.
+- **Relacionada con**: F-18.
+
+### P-08 · ¿`results/tablas` o `results/tables`?
+- **Pregunta**: el proyecto tiene las dos carpetas; `results/tablas` solo contiene `metano_anio/replicas_tecnicas_laboratorio.xlsx`.
+- **Por qué importa**: dos carpetas con el mismo propósito invitan a perder archivos.
+- **Cómo se resuelve**: mover ese archivo a la ubicación correcta y archivar la carpeta.
+
+---
+
+## 3. Relación con el proyecto genético
+
+### P-09 · ¿Qué versión del paquete genético está vigente?
+- **Pregunta**: `grupos_redundancia.csv` existe en tres versiones: la de octubre en `results/integracion_morfologia` del proyecto genético, y la de noviembre en `data/external/dartseq` de este proyecto y en las copias para Claude. Además, el proyecto genético añadió en noviembre un módulo de redundancia con réplicas (081) y un documento de contexto nuevo.
+- **Por qué importa**: el producto de integración con la genómica debe usar una sola versión, declarada.
+- **Cómo se resuelve**: confirmarlo en el proyecto genético y actualizar `data/external/dartseq`.
+- **Estado (2026-11-24)**: en pausa. El proyecto genético sigue explorando en R; la prioridad es el producto de fenotipado.
+
+### P-10 · ¿Debe este proyecto leer archivos del proyecto genético por ruta?
+- **Pregunta**: el notebook 10 lee `accesiones_genetica.csv` y las matrices de distancia directamente desde `D:\Dartseq clitoria`.
+- **Por qué importa**: si el otro proyecto cambia o se mueve, este deja de funcionar, y no queda registro de qué versión se usó.
+- **Cómo se resuelve**: copiar esos archivos a `data/external/dartseq` con su fecha de origen.
+
+### P-11 · ¿La selección de 40 rasgos sigue siendo válida?
+- **Pregunta**: se hizo con el criterio binario de repetibilidad, que F-12 reemplazó.
+- **Por qué importa**: rasgos con cautela, como el área de vaina, quedaron fuera.
+- **Cómo se resuelve**: repetir la selección con los tres niveles de F-12 y comparar.
+- **Relacionada con**: F-12, F-14.
+
+---
+
+## 4. Producto y recursos
+
+### P-12 · ¿Cuál es el producto robusto?
+- **Pregunta**: el artículo de fenómica quedó como exploración inicial. Falta definir el producto más robusto.
+- **Candidata**: comparar la repetibilidad de representaciones aprendidas por redes neuronales con la de los descriptores clásicos, para recuperar información que hoy se descarta (por ejemplo, la forma de flor, `RP-07`).
+- **Plazo**: la semana del 30 de noviembre de 2026.
+- **Cómo se resuelve**: decisión del autor.
+
+---
+
+## 5. Insumos externos pendientes
+
+### P-15 · Análisis de semillas
+- **Pregunta**: qué contiene el análisis de semillas de Miguel: medidas, resultados de imagen o ambos, y cuántas accesiones cubre.
+- **Estado**: a la espera de que llegue.
+
+### P-16 · Imágenes de Genesys
+- **Pregunta**: cobertura, resolución y condiciones de uso de las fotos de semillas y de las 25 fotos de flor en campo.
+
+### P-17 · Unidades y categorías de los datos de metano
+- **Pregunta**: el diccionario de `fenotipos_metano_composicion` marca varias unidades como "por confirmar", y falta el significado de las categorías funcionales (1a, 1b, 2 y 4).
+- **Cómo se resuelve**: el proyecto que generó esos datos.
+
+---
+
+## Resueltas
+
+### P-02 · ¿Qué son los 816 JPG de la carpeta `flores/`? — resuelta 2026-11-24
+- **Respuesta**: la cámara guardaba cada foto en RAW y en JPG a la vez; son esos JPG. El registro de 229 flores con JPG se refería, probablemente, a una copia parcial en OneDrive.
+- **Consecuencia**: los JPG están procesados por la cámara. Sirven para segmentar o entrenar modelos; el color se sigue midiendo en los RAW (F-02, F-09).
+
+### P-13 · ¿Con qué recursos se cuenta? — resuelta 2026-11-24
+- **Respuesta**: hay una segunda persona que podría anotar máscaras de referencia. No hay GPU disponible.
+- **Consecuencia**: es viable extraer representaciones con redes ya entrenadas en CPU; entrenar o ajustar redes requeriría un servicio externo, con permiso para subir las imágenes.
+
+### P-14 · ¿En qué estado está el borrador de artículo anterior? — resuelta 2026-11-24
+- **Respuesta**: el borrador en plantilla MDPI ("Image-based phenomics and classical morphology...") fue un trabajo de curso y no se envió.
+- **Consecuencia**: no hay riesgo de solapamiento con un artículo enviado; su introducción y metodología se pueden reutilizar.
