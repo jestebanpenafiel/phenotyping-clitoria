@@ -229,3 +229,9 @@ Cada decisión que cambia cómo se miden, procesan, interpretan o guardan los da
 - **Fuente**: P-04; `results/tables/articulo/0.2-jep-calidad-imagen/sesiones_fotos.csv`.
 - **Sustituye a**: la regla "por sesión de fotografía si se conoce" de `estructura_proyecto.md` y `propuesta_articulo.md`.
 - **Estado**: vigente.
+### F-28 · Excluir en el artículo las filas con foto compartida
+- **Fecha**: 2026-11-24
+- **Decisión**: en los análisis del artículo se excluye la fila REP5 de cada par de repeticiones que comparten foto (P-21): la foto pertenece a la REP1 por el orden de captura y la REP5 no se fotografió. La exclusión se aplica al cargar los datos, con la lista `results/tables/articulo/0.2-jep-calidad-imagen/exclusiones.csv` (1 fila de vaina y 3 de hoja). Las tablas validadas no se recalculan; las cifras `CB-*` se mantienen y el artículo declara la exclusión.
+- **Motivo**: contar dos veces la misma medida infla la repetibilidad de esas accesiones y pondera doble una medida en su media; la lista es trazable y reversible.
+- **Evidencia**: notebook `0.2-jep-calidad-imagen`, celdas 0.2-C07 a 0.2-C09.
+- **Estado**: vigente.

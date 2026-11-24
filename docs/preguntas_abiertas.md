@@ -106,6 +106,11 @@ Lo que todavía no sabemos, no hemos verificado o no hemos decidido. Cada pregun
 
 ## Resueltas
 
+### P-21 · ¿Qué hacer con las fotos asignadas a dos repeticiones? — resuelta 2026-11-24
+- **Hallazgo**: en una accesión de vaina (CIAT22450) y tres de hoja (CIAT7883, CIAT9343, CIAT22624), la misma foto figura como REP1 y como REP5, con la misma escala y la misma área.
+- **Respuesta**: en los cuatro casos la foto compartida es la primera de la secuencia; las REP2 a REP4 son las tres fotos siguientes y no queda ninguna foto sin usar después de la REP4. La REP5 no se fotografió y recibió la foto de la REP1. En CIAT22624 hay dos fotos sin usar (`IMG_9001`, `IMG_9002`), tomadas siete minutos antes de la REP1, que no pueden ser la REP5.
+- **Decisión**: F-28.
+- **Evidencia**: notebook `0.2-jep-calidad-imagen`, celdas 0.2-C07 y 0.2-C08.
 ### P-04 · ¿Cuántas sesiones o días de fotografía hubo? — resuelta 2026-11-24
 - **Respuesta**: vainas y hojas se fotografiaron en 5 días (16, 17, 18, 19 y 23 de febrero de 2026) y flores en 6 (23 a 26 de febrero, 17 y 18 de marzo). Cada accesión se fotografió en un solo día por órgano, salvo una accesión de hoja. En flor, todas las fotos de febrero se normalizaron con el fondo y todas las de marzo con la carta.
 - **Método**: fecha de modificación de cada CR3, validada contra la fecha EXIF de su JPG (diferencia de 1 a 3 s en los 2 338 pares). Notebook `0.2-jep-calidad-imagen`, celdas 0.2-C04 a 0.2-C06; tabla `results/tables/articulo/0.2-jep-calidad-imagen/sesiones_fotos.csv`.
