@@ -1,4 +1,4 @@
-﻿# --- Entorno y temporales
+# --- Entorno y temporales
 .venv/
 venv/
 __pycache__/
@@ -23,7 +23,10 @@ pendientes_clasificar/
 
 # --- Intermedios regenerables y salidas visuales
 data/interim/
-results/figuras/
+results/figuras/*
+!results/figuras/presentacion/
+results/figuras/presentacion/*
+!results/figuras/presentacion/catalogo.csv
 reports/salida/
 *.html
 

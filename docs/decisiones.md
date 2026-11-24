@@ -207,3 +207,16 @@ Cada decisión que cambia cómo se miden, procesan, interpretan o guardan los da
 - **Motivo**: un notebook por paso hace visible qué se está haciendo y permite revisar cada paso por separado.
 - **Fuente**: Cookiecutter Data Science y Noble (2009); detalle en `docs/estructura_proyecto.md`.
 - **Estado**: vigente.
+
+### F-26 · Estilo único de figuras
+- **Fecha**: 2026-11-24
+- **Decisión**: las figuras nuevas usan `scripts/estilo_figuras.py`: un color por órgano (vaina `#F28A55`, hoja `#3DA57A`, flor `#4A7EBB`) con un borde fino del mismo tono, más oscuro; grises pizarra para texto, ejes y rejilla; una paleta categórica para otros grupos y un gris claro para "sin dato"; sin títulos ni notas dentro de la figura. La norma se elige según el producto:
+  - `presentacion`: Segoe UI 10 pt; letra de panel en negrita y un descriptor corto que escribe el autor.
+  - `ieee`: Arial 9 pt; 88,9 o 181 mm de ancho; (a), (b) centradas bajo cada panel.
+  - `apa`: Arial 9 pt; A, B arriba a la izquierda; número, título y nota fuera de la imagen.
+  - `frontiers`: Arial 9 pt; 85 o 180 mm de ancho; A, B arriba a la izquierda.
+  En `ieee`, `apa` y `frontiers` no hay descriptores de panel: la explicación va en el pie. Cada figura se guarda en PNG, TIFF (LZW) y PDF a 300 dpi, y las de presentación se registran en `results/figuras/presentacion/catalogo.csv` con su pie y las cifras que muestran.
+- **Excepción a F-18**: `catalogo.csv` se versiona en Git, aunque las figuras no.
+- **Motivo**: un estilo coherente con las figuras de referencia del proyecto y válido para las normas de cada producto.
+- **Sustituye a**: la paleta `theme_clitoria` para las figuras nuevas; las anteriores no se rehacen. Las versiones previas del módulo quedan en los commits `ec1141b` (Palmer penguins) y `d7c63e2` (tres paletas).
+- **Estado**: vigente.
