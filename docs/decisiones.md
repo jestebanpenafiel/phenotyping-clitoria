@@ -219,4 +219,5 @@ Cada decisión que cambia cómo se miden, procesan, interpretan o guardan los da
 - **Excepción a F-18**: `catalogo.csv` se versiona en Git, aunque las figuras no.
 - **Motivo**: un estilo coherente con las figuras de referencia del proyecto y válido para las normas de cada producto.
 - **Sustituye a**: la paleta `theme_clitoria` para las figuras nuevas; las anteriores no se rehacen. Las versiones previas del módulo quedan en los commits `ec1141b` (Palmer penguins) y `d7c63e2` (tres paletas).
+- **Precisión (2026-11-24)**: los rótulos de las figuras van en inglés; los nombres de órgano se traducen con `NOMBRE_ORGANO` (pod, leaf, flower).
 - **Estado**: vigente.

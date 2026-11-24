@@ -15,6 +15,7 @@ import matplotlib.pyplot as plt
 from matplotlib.colors import to_rgb
 
 ORGANOS = ("vaina", "hoja", "flor")
+NOMBRE_ORGANO = {"vaina": "pod", "hoja": "leaf", "flor": "flower"}  # figure labels are in English
 COLOR_ORGANO = {"vaina": "#F28A55", "hoja": "#3DA57A", "flor": "#4A7EBB"}
 # Colores para otras categorías (países, grupos...), en este orden.
 CATEGORICA = ["#3DA57A", "#4A7EBB", "#F28A55", "#C9D23A", "#DE7EAE",
