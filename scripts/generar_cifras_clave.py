@@ -152,14 +152,22 @@ def validacion():
              ("hoja", "ancho", "hoja_ancho_bbox_mm", "hoja_man_leaf_width_mm"),
              ("flor", "largo", "flor_largo_mm", "flor_man_flower_length_mm"),
              ("flor", "ancho", "flor_ancho_mm", "flor_man_flower_width_mm")]
+    ind_f = pd.read_csv(T / "individuos_flor.csv")
+    uv = es_verdadero(ind_f["usar_en_validacion"])
+    fuera_flor = set(ind_f.loc[~uv, "accesion"]) - set(ind_f.loc[uv, "accesion"])   # F-03 paso 3; F-30
+    col_acc = next(c for c in acc.columns if "acces" in c.lower())
+    usados = {}
     for org, rasgo, ci, cm in pares:
-        d = acc[[ci, cm]].dropna()
+        base = acc[~acc[col_acc].isin(fuera_flor)] if org == "flor" else acc
+        d = base[[ci, cm]].dropna()
         x, y = d[ci], d[cm]
         dif = x - y
         r = np.corrcoef(x, y)[0, 1]
         ccc = 2 * np.cov(x, y, ddof=0)[0, 1] / (x.var(ddof=0) + y.var(ddof=0) + (x.mean() - y.mean()) ** 2)
         sesgo, sd = dif.mean(), dif.std(ddof=1)
-        fuente = f"tabla_accesiones_media.csv:{ci} frente a {cm}"
+        fuente = f"tabla_accesiones_media.csv:{ci} frente a {cm}" + (
+            "; sin accesiones elegidas con el instrumento (F-30)" if org == "flor" else "")
+        usados[(org, rasgo)] = (d, fuente)
         nombre = f"{org}, {rasgo}"
         add("validacion", f"{nombre}: accesiones comparadas", len(d), "accesiones", fuente, "medias por accesion")
         add("validacion", f"{nombre}: media imagen", x.mean(), "mm", fuente, "media")
@@ -169,6 +177,13 @@ def validacion():
         add("validacion", f"{nombre}: limite de acuerdo superior", sesgo + 1.96 * sd, "mm", fuente, "sesgo + 1.96 DE")
         add("validacion", f"{nombre}: correlacion de Pearson", r, "r", fuente, "")
         add("validacion", f"{nombre}: concordancia de Lin", ccc, "CCC", fuente, "")
+    for (org, rasgo), (d, fuente) in usados.items():   # F-30: al final del bloque, para no mover VA-01 a VA-56
+        ci, cm = d.columns
+        dif, nombre = d[ci] - d[cm], f"{org}, {rasgo}"
+        add("validacion", f"{nombre}: MAE", dif.abs().mean(), "mm", fuente, "media de |imagen - calibrador|")
+        add("validacion", f"{nombre}: RMSE", np.sqrt((dif ** 2).mean()), "mm", fuente, "raiz de la media de (imagen - calibrador)^2")
+        add("validacion", f"{nombre}: MAPE", 100 * (dif.abs() / d[cm]).mean(), "%", fuente, "media de |imagen - calibrador| / calibrador")
+        add("validacion", f"{nombre}: MAE sin sesgo", (dif - dif.mean()).abs().mean(), "mm", fuente, "media de |dif - sesgo|")
 
 
 def integracion():

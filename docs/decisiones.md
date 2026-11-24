@@ -241,3 +241,11 @@ Cada decisión que cambia cómo se miden, procesan, interpretan o guardan los da
 - **Limitación**: no detecta errores menores del 15 % ni un error compartido por todas las fotos de una accesión.
 - **Evidencia**: notebook `0.2-jep-calidad-imagen`, celdas 0.2-C16 a 0.2-C18.
 - **Estado**: vigente.
+### F-30 · Validación imagen-calibrador: accesiones incluidas y métricas
+- **Fecha**: 2026-11-24
+- **Decisión**: (1) la validación de flor excluye las accesiones cuyas flores se eligieron con el instrumento (`usar_en_validacion = False`: CIAT32197 y CIAT32208), como establece el paso 3 de F-03; `VA-41` a `VA-56` se regeneran sin ellas. (2) Además del sesgo, los límites de acuerdo, la correlación de Pearson y la concordancia de Lin, la validación reporta MAE, RMSE, MAPE y MAE sin sesgo (el error que queda al quitar el desfase constante) para los 7 pares, como cifras `VA-57` a `VA-84`. (3) La concordancia de Lin se calcula con momentos poblacionales (Lin, 1989) y los límites de acuerdo con la desviación típica muestral.
+- **Motivo**: incluir esas accesiones inflaba la correlación y la concordancia de flor; la literatura reporta errores absolutos (`docs/revision_bibliografica.md`, sección 1); separar sesgo y error aleatorio distingue las diferencias de definición (P-01) del error de medida.
+- **Precisa**: F-13.
+- **Código**: `scripts/generar_cifras_clave.py`, función `validacion()`.
+- **Evidencia**: notebook `0.3-jep-validacion-repetibilidad`, celdas 0.3-C02 y 0.3-C03.
+- **Estado**: vigente.
