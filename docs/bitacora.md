@@ -4,6 +4,15 @@ Registro cronológico del trabajo, una entrada por sesión, la más reciente arr
 
 ---
 
+## 2026-11-24 · Notebook 0.2: calidad de imagen y características
+
+- **Cifras**: las 20 cifras de color y halo (`CL-*`, `HA-*`) coinciden con sus fuentes.
+- **Sesiones**: fechas de captura tomadas de los CR3; vainas y hojas en 5 días, flores en 6; cada accesión en un solo día; en flor, febrero normalizado con el fondo y marzo con la carta (P-04 resuelta). Partición por accesión estratificada por día y color (F-27).
+- **Limpieza**: REP5 con la foto de la REP1 en 4 accesiones (P-21, F-28); una escala mal detectada, `IMG_8646` (F-29); regla de fusión de tomas en el notebook 09, celda 15, con cinco pasos (P-03, precisión de F-03).
+- **Características**: inventario por órgano y familia, verificado contra `RP-01` a `RP-05`.
+- **Figuras**: P02 (escala por sesión); rótulos y pies en inglés (F-26).
+- **Siguiente**: notebook 0.3, validación y repetibilidad.
+
 ## 2026-11-24 · Notebook 0.1: colección y datos
 
 - **Cifras**: las 21 cifras de colección y cobertura (`CO-01` a `CO-03`, `CB-01` a `CB-18`) coinciden con sus tablas de origen (0.1-C01).
