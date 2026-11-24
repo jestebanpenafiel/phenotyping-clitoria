@@ -80,12 +80,6 @@ Lo que todavía no sabemos, no hemos verificado o no hemos decidido. Cada pregun
 
 ## 4. Producto y recursos
 
-### P-12 · ¿Cuál es el producto robusto?
-- **Pregunta**: el artículo de fenómica quedó como exploración inicial. Falta definir el producto más robusto.
-- **Respuesta parcial (2026-11-24)**: el producto inmediato es el artículo de la asignatura (ver `ESTADO.md`): descriptores clásicos frente a características de una red preentrenada, para la forma de flor (`RP-12`). La forma del artículo para CIAT se decide después.
-- **Plazo**: la semana del 30 de noviembre de 2026.
-- **Cómo se resuelve**: decisión del autor.
-
 ---
 
 ## 5. Insumos externos pendientes
@@ -104,6 +98,10 @@ Lo que todavía no sabemos, no hemos verificado o no hemos decidido. Cada pregun
 ---
 
 ## Resueltas
+
+### P-12 · ¿Cuál es el producto robusto? — resuelta 2026-11-24
+- **Respuesta**: la propuesta "From calipers to neural networks" (`docs/propuesta_articulo.md`), desarrollada primero con alcance acotado para la asignatura y después completa para CIAT.
+- **Decisión**: F-22.
 
 ### P-02 · ¿Qué son los 816 JPG de la carpeta `flores/`? — resuelta 2026-11-24
 - **Respuesta**: la cámara guardaba cada foto en RAW y en JPG a la vez; son esos JPG. El registro de 229 flores con JPG se refería, probablemente, a una copia parcial en OneDrive.

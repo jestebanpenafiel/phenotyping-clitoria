@@ -143,6 +143,13 @@ Cada decisión que cambia cómo se miden, procesan, interpretan o guardan los da
 - **Sustituye a**: las figuras G01, G04, G05 y G05b hechas con UPGMA, que no deben usarse.
 - **Estado**: vigente.
 
+### F-22 · Alcance del artículo de la asignatura
+- **Fecha**: 2026-11-24
+- **Decisión**: el artículo de la asignatura Sistemas Inteligentes desarrolla la propuesta completa (`docs/propuesta_articulo.md`) con sus cuatro objetivos, acotada así: la comparación de segmentación se hace solo en flores; el conjunto de datos se prepara y se declara, sin publicarlo; las semillas quedan fuera. El artículo para CIAT desarrolla la misma propuesta con alcance completo.
+- **Motivo**: el plazo (2 o 3 de diciembre de 2026) y la falta de GPU (P-13).
+- **Sustituye a**: la pregunta acotada sobre características de una red preentrenada frente al Fourier, que queda como posible análisis complementario.
+- **Estado**: vigente.
+
 ---
 
 ## 6. Organización del proyecto
@@ -171,4 +178,11 @@ Cada decisión que cambia cómo se miden, procesan, interpretan o guardan los da
 - **Decisión**: toda cifra que aparezca en un documento sale de `docs/cifras_clave.csv`, generado por `scripts/generar_cifras_clave.py` a partir de las tablas versionadas. Ninguna cifra se toma de la memoria ni de registros de sesiones.
 - **Motivo**: varias cifras circulaban en versiones distintas: la repetibilidad, los grupos de color y la validación.
 - **Evidencia**: commit `866f0b6`.
+- **Estado**: vigente.
+
+### F-23 · Estructura de notebooks por etapas
+- **Fecha**: 2026-11-24
+- **Decisión**: el trabajo nuevo se organiza en una serie de notebooks numerados por etapa y paso (`<etapa>.<paso>-jep-<descripcion>.ipynb`), en `notebooks/articulo/`, con una carpeta de resultados por notebook y una bitácora cronológica (`docs/bitacora.md`). Los notebooks 01 a 13 no se renombran.
+- **Motivo**: un notebook por paso hace visible qué se está haciendo y permite revisar cada paso por separado.
+- **Fuente**: Cookiecutter Data Science y Noble (2009); detalle en `docs/estructura_proyecto.md`.
 - **Estado**: vigente.
