@@ -1,0 +1,294 @@
+organo,variable,familia,unidad,evaluada_repetibilidad,constante,decision
+vaina,accesion,identificación y control,,False,False,"F-03, F-04"
+vaina,individuo,identificación y control,,False,False,"F-03, F-04"
+vaina,n_tomas,identificación y control,,False,False,"F-03, F-04"
+vaina,n_tomas_usadas,identificación y control,,False,False,"F-03, F-04"
+vaina,fotos,identificación y control,,False,False,"F-03, F-04"
+vaina,primera_foto,identificación y control,,False,False,"F-03, F-04"
+vaina,metodo,identificación y control,,False,False,"F-03, F-04"
+vaina,usar_en_validacion,identificación y control,,False,True,"F-03, F-04"
+vaina,px_por_mm,escala y segmentación,px/mm,False,False,"F-05, F-06, F-08"
+vaina,k_umbral,escala y segmentación,,False,False,"F-05, F-06, F-08"
+vaina,n_parches,calidad de la máscara,,False,False,"F-06, F-08"
+vaina,saturacion_mascara,calidad de la máscara,,False,False,"F-06, F-08"
+vaina,aviso,calidad de la máscara,,False,False,"F-06, F-08"
+vaina,area_mm2,tamaño,mm2,True,False,"F-05, F-08"
+vaina,perimetro_mm,tamaño,mm,True,False,"F-05, F-08"
+vaina,circularidad,forma clásica,adimensional,True,False,F-05
+vaina,solidez,forma clásica,adimensional,True,False,F-05
+vaina,largo_eje_mm,tamaño,mm,True,False,"F-05, F-08"
+vaina,cuerda_mm,tamaño,mm,True,False,"F-05, F-08"
+vaina,ancho_medio_mm,tamaño,mm,True,False,"F-05, F-08"
+vaina,ancho_max_mm,tamaño,mm,True,False,"F-05, F-08"
+vaina,sinuosidad,forma clásica,adimensional,True,False,F-05
+vaina,flecha_mm,tamaño,mm,True,False,"F-05, F-08"
+vaina,curvatura_rel,forma clásica,adimensional,True,False,F-05
+vaina,n_px_esqueleto,escala y segmentación,,False,False,"F-05, F-06, F-08"
+vaina,efd_a1,Fourier (EFD),adimensional (normalizado),False,True,F-07
+vaina,efd_b1,Fourier (EFD),adimensional (normalizado),False,True,F-07
+vaina,efd_c1,Fourier (EFD),adimensional (normalizado),False,True,F-07
+vaina,efd_d1,Fourier (EFD),adimensional (normalizado),True,False,F-07
+vaina,efd_a2,Fourier (EFD),adimensional (normalizado),True,False,F-07
+vaina,efd_b2,Fourier (EFD),adimensional (normalizado),True,False,F-07
+vaina,efd_c2,Fourier (EFD),adimensional (normalizado),True,False,F-07
+vaina,efd_d2,Fourier (EFD),adimensional (normalizado),True,False,F-07
+vaina,efd_a3,Fourier (EFD),adimensional (normalizado),True,False,F-07
+vaina,efd_b3,Fourier (EFD),adimensional (normalizado),True,False,F-07
+vaina,efd_c3,Fourier (EFD),adimensional (normalizado),True,False,F-07
+vaina,efd_d3,Fourier (EFD),adimensional (normalizado),True,False,F-07
+vaina,efd_a4,Fourier (EFD),adimensional (normalizado),True,False,F-07
+vaina,efd_b4,Fourier (EFD),adimensional (normalizado),True,False,F-07
+vaina,efd_c4,Fourier (EFD),adimensional (normalizado),True,False,F-07
+vaina,efd_d4,Fourier (EFD),adimensional (normalizado),True,False,F-07
+vaina,efd_a5,Fourier (EFD),adimensional (normalizado),True,False,F-07
+vaina,efd_b5,Fourier (EFD),adimensional (normalizado),True,False,F-07
+vaina,efd_c5,Fourier (EFD),adimensional (normalizado),True,False,F-07
+vaina,efd_d5,Fourier (EFD),adimensional (normalizado),True,False,F-07
+vaina,efd_a6,Fourier (EFD),adimensional (normalizado),True,False,F-07
+vaina,efd_b6,Fourier (EFD),adimensional (normalizado),True,False,F-07
+vaina,efd_c6,Fourier (EFD),adimensional (normalizado),True,False,F-07
+vaina,efd_d6,Fourier (EFD),adimensional (normalizado),True,False,F-07
+vaina,efd_a7,Fourier (EFD),adimensional (normalizado),True,False,F-07
+vaina,efd_b7,Fourier (EFD),adimensional (normalizado),True,False,F-07
+vaina,efd_c7,Fourier (EFD),adimensional (normalizado),True,False,F-07
+vaina,efd_d7,Fourier (EFD),adimensional (normalizado),True,False,F-07
+vaina,efd_a8,Fourier (EFD),adimensional (normalizado),True,False,F-07
+vaina,efd_b8,Fourier (EFD),adimensional (normalizado),True,False,F-07
+vaina,efd_c8,Fourier (EFD),adimensional (normalizado),True,False,F-07
+vaina,efd_d8,Fourier (EFD),adimensional (normalizado),True,False,F-07
+vaina,efd_a9,Fourier (EFD),adimensional (normalizado),True,False,F-07
+vaina,efd_b9,Fourier (EFD),adimensional (normalizado),True,False,F-07
+vaina,efd_c9,Fourier (EFD),adimensional (normalizado),True,False,F-07
+vaina,efd_d9,Fourier (EFD),adimensional (normalizado),True,False,F-07
+vaina,efd_a10,Fourier (EFD),adimensional (normalizado),True,False,F-07
+vaina,efd_b10,Fourier (EFD),adimensional (normalizado),True,False,F-07
+vaina,efd_c10,Fourier (EFD),adimensional (normalizado),True,False,F-07
+vaina,efd_d10,Fourier (EFD),adimensional (normalizado),True,False,F-07
+vaina,efd_a11,Fourier (EFD),adimensional (normalizado),True,False,F-07
+vaina,efd_b11,Fourier (EFD),adimensional (normalizado),True,False,F-07
+vaina,efd_c11,Fourier (EFD),adimensional (normalizado),True,False,F-07
+vaina,efd_d11,Fourier (EFD),adimensional (normalizado),True,False,F-07
+vaina,efd_a12,Fourier (EFD),adimensional (normalizado),True,False,F-07
+vaina,efd_b12,Fourier (EFD),adimensional (normalizado),True,False,F-07
+vaina,efd_c12,Fourier (EFD),adimensional (normalizado),True,False,F-07
+vaina,efd_d12,Fourier (EFD),adimensional (normalizado),True,False,F-07
+vaina,efd_a13,Fourier (EFD),adimensional (normalizado),True,False,F-07
+vaina,efd_b13,Fourier (EFD),adimensional (normalizado),True,False,F-07
+vaina,efd_c13,Fourier (EFD),adimensional (normalizado),True,False,F-07
+vaina,efd_d13,Fourier (EFD),adimensional (normalizado),True,False,F-07
+vaina,efd_a14,Fourier (EFD),adimensional (normalizado),True,False,F-07
+vaina,efd_b14,Fourier (EFD),adimensional (normalizado),True,False,F-07
+vaina,efd_c14,Fourier (EFD),adimensional (normalizado),True,False,F-07
+vaina,efd_d14,Fourier (EFD),adimensional (normalizado),True,False,F-07
+vaina,efd_a15,Fourier (EFD),adimensional (normalizado),True,False,F-07
+vaina,efd_b15,Fourier (EFD),adimensional (normalizado),True,False,F-07
+vaina,efd_c15,Fourier (EFD),adimensional (normalizado),True,False,F-07
+vaina,efd_d15,Fourier (EFD),adimensional (normalizado),True,False,F-07
+vaina,efd_a16,Fourier (EFD),adimensional (normalizado),True,False,F-07
+vaina,efd_b16,Fourier (EFD),adimensional (normalizado),True,False,F-07
+vaina,efd_c16,Fourier (EFD),adimensional (normalizado),True,False,F-07
+vaina,efd_d16,Fourier (EFD),adimensional (normalizado),True,False,F-07
+vaina,efd_a17,Fourier (EFD),adimensional (normalizado),True,False,F-07
+vaina,efd_b17,Fourier (EFD),adimensional (normalizado),True,False,F-07
+vaina,efd_c17,Fourier (EFD),adimensional (normalizado),True,False,F-07
+vaina,efd_d17,Fourier (EFD),adimensional (normalizado),True,False,F-07
+vaina,efd_a18,Fourier (EFD),adimensional (normalizado),True,False,F-07
+vaina,efd_b18,Fourier (EFD),adimensional (normalizado),True,False,F-07
+vaina,efd_c18,Fourier (EFD),adimensional (normalizado),True,False,F-07
+vaina,efd_d18,Fourier (EFD),adimensional (normalizado),True,False,F-07
+vaina,efd_a19,Fourier (EFD),adimensional (normalizado),True,False,F-07
+vaina,efd_b19,Fourier (EFD),adimensional (normalizado),True,False,F-07
+vaina,efd_c19,Fourier (EFD),adimensional (normalizado),True,False,F-07
+vaina,efd_d19,Fourier (EFD),adimensional (normalizado),True,False,F-07
+vaina,efd_a20,Fourier (EFD),adimensional (normalizado),True,False,F-07
+vaina,efd_b20,Fourier (EFD),adimensional (normalizado),True,False,F-07
+vaina,efd_c20,Fourier (EFD),adimensional (normalizado),True,False,F-07
+vaina,efd_d20,Fourier (EFD),adimensional (normalizado),True,False,F-07
+vaina,R_rgb,color del órgano,sRGB,True,False,F-09
+vaina,G_rgb,color del órgano,sRGB,True,False,F-09
+vaina,B_rgb,color del órgano,sRGB,True,False,F-09
+vaina,L_med,color del órgano,CIELAB,True,False,F-09
+vaina,a_med,color del órgano,CIELAB,True,False,F-09
+vaina,b_med,color del órgano,CIELAB,True,False,F-09
+vaina,L_sd,color del órgano,CIELAB,True,False,F-09
+vaina,a_sd,color del órgano,CIELAB,True,False,F-09
+vaina,b_sd,color del órgano,CIELAB,True,False,F-09
+vaina,croma,color del órgano,CIELAB,True,False,F-09
+vaina,tono_hab,color del órgano,grados (ángulo de tono),True,False,F-09
+vaina,verde_norm,índices de verdor,adimensional,True,False,F-09
+vaina,exg,índices de verdor,adimensional,True,False,F-09
+vaina,gli,índices de verdor,adimensional,True,False,F-09
+vaina,n_px,escala y segmentación,,False,False,"F-05, F-06, F-08"
+vaina,estado,identificación y control,,False,False,"F-03, F-04"
+vaina,seleccionado,identificación y control,,False,True,"F-03, F-04"
+vaina,completa,identificación y control,,False,False,"F-03, F-04"
+hoja,accesion,identificación y control,,False,False,"F-03, F-04"
+hoja,individuo,identificación y control,,False,False,"F-03, F-04"
+hoja,n_tomas,identificación y control,,False,False,"F-03, F-04"
+hoja,n_tomas_usadas,identificación y control,,False,False,"F-03, F-04"
+hoja,fotos,identificación y control,,False,False,"F-03, F-04"
+hoja,primera_foto,identificación y control,,False,False,"F-03, F-04"
+hoja,metodo,identificación y control,,False,False,"F-03, F-04"
+hoja,usar_en_validacion,identificación y control,,False,True,"F-03, F-04"
+hoja,px_por_mm,escala y segmentación,px/mm,False,False,"F-05, F-06, F-08"
+hoja,n_componentes,escala y segmentación,,False,False,"F-05, F-06, F-08"
+hoja,toca_borde,calidad de la máscara,,False,False,"F-06, F-08"
+hoja,area_mm2,tamaño,mm2,True,False,"F-05, F-08"
+hoja,perimetro_mm,tamaño,mm,True,False,"F-05, F-08"
+hoja,largo_bbox_mm,tamaño,mm,True,False,"F-05, F-08"
+hoja,ancho_bbox_mm,tamaño,mm,True,False,"F-05, F-08"
+hoja,razon_bbox,forma clásica,adimensional,True,False,F-05
+hoja,area_hull_mm2,tamaño,mm2,True,False,"F-05, F-08"
+hoja,solidez,forma clásica,adimensional,True,False,F-05
+hoja,circularidad,forma clásica,adimensional,True,False,F-05
+hoja,n_foliolos,estructura de la hoja,,False,False,
+hoja,sol_min_foliolo,estructura de la hoja,,False,False,
+hoja,efd_a1,Fourier (EFD),adimensional (normalizado),False,True,F-07
+hoja,efd_b1,Fourier (EFD),adimensional (normalizado),False,True,F-07
+hoja,efd_c1,Fourier (EFD),adimensional (normalizado),False,True,F-07
+hoja,efd_d1,Fourier (EFD),adimensional (normalizado),True,False,F-07
+hoja,efd_a2,Fourier (EFD),adimensional (normalizado),True,False,F-07
+hoja,efd_b2,Fourier (EFD),adimensional (normalizado),True,False,F-07
+hoja,efd_c2,Fourier (EFD),adimensional (normalizado),True,False,F-07
+hoja,efd_d2,Fourier (EFD),adimensional (normalizado),True,False,F-07
+hoja,efd_a3,Fourier (EFD),adimensional (normalizado),True,False,F-07
+hoja,efd_b3,Fourier (EFD),adimensional (normalizado),True,False,F-07
+hoja,efd_c3,Fourier (EFD),adimensional (normalizado),True,False,F-07
+hoja,efd_d3,Fourier (EFD),adimensional (normalizado),True,False,F-07
+hoja,efd_a4,Fourier (EFD),adimensional (normalizado),True,False,F-07
+hoja,efd_b4,Fourier (EFD),adimensional (normalizado),True,False,F-07
+hoja,efd_c4,Fourier (EFD),adimensional (normalizado),True,False,F-07
+hoja,efd_d4,Fourier (EFD),adimensional (normalizado),True,False,F-07
+hoja,efd_a5,Fourier (EFD),adimensional (normalizado),True,False,F-07
+hoja,efd_b5,Fourier (EFD),adimensional (normalizado),True,False,F-07
+hoja,efd_c5,Fourier (EFD),adimensional (normalizado),True,False,F-07
+hoja,efd_d5,Fourier (EFD),adimensional (normalizado),True,False,F-07
+hoja,efd_a6,Fourier (EFD),adimensional (normalizado),True,False,F-07
+hoja,efd_b6,Fourier (EFD),adimensional (normalizado),True,False,F-07
+hoja,efd_c6,Fourier (EFD),adimensional (normalizado),True,False,F-07
+hoja,efd_d6,Fourier (EFD),adimensional (normalizado),True,False,F-07
+hoja,efd_a7,Fourier (EFD),adimensional (normalizado),True,False,F-07
+hoja,efd_b7,Fourier (EFD),adimensional (normalizado),True,False,F-07
+hoja,efd_c7,Fourier (EFD),adimensional (normalizado),True,False,F-07
+hoja,efd_d7,Fourier (EFD),adimensional (normalizado),True,False,F-07
+hoja,efd_a8,Fourier (EFD),adimensional (normalizado),True,False,F-07
+hoja,efd_b8,Fourier (EFD),adimensional (normalizado),True,False,F-07
+hoja,efd_c8,Fourier (EFD),adimensional (normalizado),True,False,F-07
+hoja,efd_d8,Fourier (EFD),adimensional (normalizado),True,False,F-07
+hoja,efd_a9,Fourier (EFD),adimensional (normalizado),True,False,F-07
+hoja,efd_b9,Fourier (EFD),adimensional (normalizado),True,False,F-07
+hoja,efd_c9,Fourier (EFD),adimensional (normalizado),True,False,F-07
+hoja,efd_d9,Fourier (EFD),adimensional (normalizado),True,False,F-07
+hoja,efd_a10,Fourier (EFD),adimensional (normalizado),True,False,F-07
+hoja,efd_b10,Fourier (EFD),adimensional (normalizado),True,False,F-07
+hoja,efd_c10,Fourier (EFD),adimensional (normalizado),True,False,F-07
+hoja,efd_d10,Fourier (EFD),adimensional (normalizado),True,False,F-07
+hoja,R_rgb,color del órgano,sRGB,True,False,F-09
+hoja,G_rgb,color del órgano,sRGB,True,False,F-09
+hoja,B_rgb,color del órgano,sRGB,True,False,F-09
+hoja,L_med,color del órgano,CIELAB,True,False,F-09
+hoja,a_med,color del órgano,CIELAB,True,False,F-09
+hoja,b_med,color del órgano,CIELAB,True,False,F-09
+hoja,L_sd,color del órgano,CIELAB,True,False,F-09
+hoja,a_sd,color del órgano,CIELAB,True,False,F-09
+hoja,b_sd,color del órgano,CIELAB,True,False,F-09
+hoja,croma,color del órgano,CIELAB,True,False,F-09
+hoja,tono_hab,color del órgano,grados (ángulo de tono),True,False,F-09
+hoja,verde_norm,índices de verdor,adimensional,True,False,F-09
+hoja,exg,índices de verdor,adimensional,True,False,F-09
+hoja,gli,índices de verdor,adimensional,True,False,F-09
+hoja,n_px,escala y segmentación,,False,False,"F-05, F-06, F-08"
+hoja,estado,identificación y control,,False,False,"F-03, F-04"
+hoja,seleccionado,identificación y control,,False,True,"F-03, F-04"
+hoja,completa,identificación y control,,False,False,"F-03, F-04"
+flor,accesion,identificación y control,,False,False,"F-03, F-04"
+flor,individuo,identificación y control,,False,False,"F-03, F-04"
+flor,n_tomas,identificación y control,,False,False,"F-03, F-04"
+flor,n_tomas_usadas,identificación y control,,False,False,"F-03, F-04"
+flor,fotos,identificación y control,,False,False,"F-03, F-04"
+flor,primera_foto,identificación y control,,False,False,"F-03, F-04"
+flor,metodo,identificación y control,,False,False,"F-03, F-04"
+flor,usar_en_validacion,identificación y control,,False,False,"F-03, F-04"
+flor,px_por_mm,escala y segmentación,px/mm,False,False,"F-05, F-06, F-08"
+flor,k_umbral,escala y segmentación,,False,False,"F-05, F-06, F-08"
+flor,n_componentes,escala y segmentación,,False,True,"F-05, F-06, F-08"
+flor,area_mm2,tamaño,mm2,True,False,"F-05, F-08"
+flor,perimetro_mm,tamaño,mm,True,False,"F-05, F-08"
+flor,largo_mm,tamaño,mm,True,False,"F-05, F-08"
+flor,ancho_mm,tamaño,mm,True,False,"F-05, F-08"
+flor,razon_LA,forma clásica,adimensional,True,False,F-05
+flor,area_hull_mm2,tamaño,mm2,True,False,"F-05, F-08"
+flor,solidez,forma clásica,adimensional,True,False,F-05
+flor,circularidad,forma clásica,adimensional,True,False,F-05
+flor,efd_a1,Fourier (EFD),adimensional (normalizado),False,True,F-07
+flor,efd_b1,Fourier (EFD),adimensional (normalizado),False,True,F-07
+flor,efd_c1,Fourier (EFD),adimensional (normalizado),False,True,F-07
+flor,efd_d1,Fourier (EFD),adimensional (normalizado),True,False,F-07
+flor,efd_a2,Fourier (EFD),adimensional (normalizado),True,False,F-07
+flor,efd_b2,Fourier (EFD),adimensional (normalizado),True,False,F-07
+flor,efd_c2,Fourier (EFD),adimensional (normalizado),True,False,F-07
+flor,efd_d2,Fourier (EFD),adimensional (normalizado),True,False,F-07
+flor,efd_a3,Fourier (EFD),adimensional (normalizado),True,False,F-07
+flor,efd_b3,Fourier (EFD),adimensional (normalizado),True,False,F-07
+flor,efd_c3,Fourier (EFD),adimensional (normalizado),True,False,F-07
+flor,efd_d3,Fourier (EFD),adimensional (normalizado),True,False,F-07
+flor,efd_a4,Fourier (EFD),adimensional (normalizado),True,False,F-07
+flor,efd_b4,Fourier (EFD),adimensional (normalizado),True,False,F-07
+flor,efd_c4,Fourier (EFD),adimensional (normalizado),True,False,F-07
+flor,efd_d4,Fourier (EFD),adimensional (normalizado),True,False,F-07
+flor,efd_a5,Fourier (EFD),adimensional (normalizado),True,False,F-07
+flor,efd_b5,Fourier (EFD),adimensional (normalizado),True,False,F-07
+flor,efd_c5,Fourier (EFD),adimensional (normalizado),True,False,F-07
+flor,efd_d5,Fourier (EFD),adimensional (normalizado),True,False,F-07
+flor,efd_a6,Fourier (EFD),adimensional (normalizado),True,False,F-07
+flor,efd_b6,Fourier (EFD),adimensional (normalizado),True,False,F-07
+flor,efd_c6,Fourier (EFD),adimensional (normalizado),True,False,F-07
+flor,efd_d6,Fourier (EFD),adimensional (normalizado),True,False,F-07
+flor,efd_a7,Fourier (EFD),adimensional (normalizado),True,False,F-07
+flor,efd_b7,Fourier (EFD),adimensional (normalizado),True,False,F-07
+flor,efd_c7,Fourier (EFD),adimensional (normalizado),True,False,F-07
+flor,efd_d7,Fourier (EFD),adimensional (normalizado),True,False,F-07
+flor,efd_a8,Fourier (EFD),adimensional (normalizado),True,False,F-07
+flor,efd_b8,Fourier (EFD),adimensional (normalizado),True,False,F-07
+flor,efd_c8,Fourier (EFD),adimensional (normalizado),True,False,F-07
+flor,efd_d8,Fourier (EFD),adimensional (normalizado),True,False,F-07
+flor,efd_a9,Fourier (EFD),adimensional (normalizado),True,False,F-07
+flor,efd_b9,Fourier (EFD),adimensional (normalizado),True,False,F-07
+flor,efd_c9,Fourier (EFD),adimensional (normalizado),True,False,F-07
+flor,efd_d9,Fourier (EFD),adimensional (normalizado),True,False,F-07
+flor,efd_a10,Fourier (EFD),adimensional (normalizado),True,False,F-07
+flor,efd_b10,Fourier (EFD),adimensional (normalizado),True,False,F-07
+flor,efd_c10,Fourier (EFD),adimensional (normalizado),True,False,F-07
+flor,efd_d10,Fourier (EFD),adimensional (normalizado),True,False,F-07
+flor,R_rgb,color del órgano,sRGB,True,False,F-09
+flor,G_rgb,color del órgano,sRGB,True,False,F-09
+flor,B_rgb,color del órgano,sRGB,True,False,F-09
+flor,L_med,color del órgano,CIELAB,True,False,F-09
+flor,a_med,color del órgano,CIELAB,True,False,F-09
+flor,b_med,color del órgano,CIELAB,True,False,F-09
+flor,L_sd,color del órgano,CIELAB,True,False,F-09
+flor,a_sd,color del órgano,CIELAB,True,False,F-09
+flor,b_sd,color del órgano,CIELAB,True,False,F-09
+flor,croma,color del órgano,CIELAB,True,False,F-09
+flor,tono_hab,color del órgano,grados (ángulo de tono),True,False,F-09
+flor,verde_norm,índices de verdor,adimensional,True,False,F-09
+flor,exg,índices de verdor,adimensional,True,False,F-09
+flor,gli,índices de verdor,adimensional,True,False,F-09
+flor,n_px,escala y segmentación,,False,False,"F-05, F-06, F-08"
+flor,L_iqr,color del órgano,CIELAB,True,False,F-09
+flor,croma_sd,color del órgano,CIELAB,True,False,F-09
+flor,croma_iqr,color del órgano,CIELAB,True,False,F-09
+flor,L_p90_p10,color del órgano,CIELAB,True,False,F-09
+flor,croma_p90_p10,color del órgano,CIELAB,True,False,F-09
+flor,grupo_color,grupo de color (F-10),,False,False,F-10
+flor,estado,identificación y control,,False,False,"F-03, F-04"
+flor,seleccionado,identificación y control,,False,False,"F-03, F-04"
+flor,completa,identificación y control,,False,False,"F-03, F-04"
+flor,cambio_halo_pct,escala y segmentación,,False,False,"F-05, F-06, F-08"
+flor,petalo_L,color del pétalo,CIELAB,True,False,F-09
+flor,petalo_a,color del pétalo,CIELAB,True,False,F-09
+flor,petalo_b,color del pétalo,CIELAB,True,False,F-09
+flor,petalo_croma,color del pétalo,CIELAB,True,False,F-09
+flor,petalo_tono,color del pétalo,grados (ángulo de tono),True,False,F-09
+flor,frac_pigmentada,fracciones de color,proporción,True,False,F-09
+flor,frac_verde,fracciones de color,proporción,True,False,F-09
