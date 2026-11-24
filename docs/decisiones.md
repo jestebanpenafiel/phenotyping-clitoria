@@ -31,8 +31,8 @@ Cada decisión que cambia cómo se miden, procesan, interpretan o guardan los da
 - **Decisión**: fusionar como un solo individuo las fotos de la misma flor, con tres criterios: solapamiento de contorno ≥ 0.85, diferencia de área ≤ 6 % y diferencia de color ΔE ≤ 1.5.
 - **Motivo**: cerca de la mitad de las fotos de flor eran tomas repetidas; contarlas como flores distintas inflaba la muestra y la repetibilidad.
 - **Evidencia**: `CB-15` (fotos) frente a `CB-16` (individuos).
-- **Fuente**: registro de sesión; *por confirmar* el notebook exacto (probablemente 09).
-- **Estado**: vigente.
+- **Precisión (2026-11-24)**: el procedimiento aplicado (notebook 09, celda 15) tiene cinco pasos: (1) tomas repetidas: IoU ≥ 0,95; o 0,90 a 0,95 con diferencia de área < 5 % y ΔE < 1; o IoU centrado ≥ 0,97 con diferencia de área < 3 %; (2) unión de flores guiada por el diseño de 3 flores por accesión, en dos niveles: A (forma ≥ 0,95 y área ≤ 3 %; el color solo veta si ΔE > 5 o cambia el grupo) y B (forma ≥ 0,85, área ≤ 6 %, ΔE ≤ 1,5 y mismo grupo de color), uniendo primero el par de nivel más alto y parando al llegar a 3; (3) decisiones manuales por accesión con fichas e imágenes (`metodo = revision`); si decide el instrumento, la accesión se excluye de la validación (`usar_en_validacion = False`); (4) dentro de cada individuo se descarta la toma cuya área se aparte más del 3 % de sus gemelas; (5) si aún sobran individuos, selección al azar estratificada por grupo de color (semilla 2026; `metodo = revision+azar`). Los umbrales de la decisión (0,85; 6 %; 1,5) corresponden solo al nivel B del paso 2.
+- **Fuente**: notebook 09, celda 15 (antes *por confirmar*); revisión en `0.2-jep-calidad-imagen`, celdas 0.2-C10 a 0.2-C12.- **Estado**: vigente.
 
 ### F-04 · Conjunto balanceado
 - **Decisión**: para los análisis entre accesiones, usar 5 vainas, 5 hojas y 3 flores por accesión (`results/tables/balanceado_*.csv`).

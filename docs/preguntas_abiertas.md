@@ -18,12 +18,6 @@ Lo que todavía no sabemos, no hemos verificado o no hemos decidido. Cada pregun
 - **Respuesta parcial (2026-11-24)**: el calibrador midió la hoja **con peciolo**, la vaina **con pico** y la flor **con pedúnculo**.
 - **Lo que falta**: comprobar qué incluye la medida de imagen. Si en las fotos el peciolo o el pedúnculo quedaron cortados, o la máscara no los recoge, eso explicaría que la imagen mida menos en hoja y flor. Se comprueba revisando máscaras.
 
-### P-03 · ¿Dónde se fusionan las tomas repetidas de flor?
-- **Pregunta**: ¿en qué notebook y celda se aplica la regla de F-03?
-- **Por qué importa**: la regla debe ser reproducible y estar citada con su ubicación.
-- **Cómo se resuelve**: buscar en los notebooks 08 y 09.
-- **Relacionada con**: F-03.
-
 ### P-05 · ¿Dónde está la tabla de equivalencias RHS a CIELAB?
 - **Pregunta**: un registro dice que los valores CIELAB publicados de la carta RHS no bastaron y que se construyó una tabla propia con fotos del proyecto. No se ha localizado el archivo.
 - **Por qué importa**: es la referencia para traducir el color medido a códigos RHS.
@@ -106,6 +100,10 @@ Lo que todavía no sabemos, no hemos verificado o no hemos decidido. Cada pregun
 
 ## Resueltas
 
+### P-03 · ¿Dónde se fusionan las tomas repetidas de flor? — resuelta 2026-11-24
+- **Respuesta**: en `notebooks/09_correcciones_y_balance.ipynb`, celda 15 ("CELDA L — Balance definitivo"), que define las reglas y las decisiones por accesión (`DECISIONES`). La celda 14 genera las fichas de decisión. Según su mensaje final, la celda 30 guarda `individuos_flor.csv` y `balanceado_flor.csv`, y la celda 31 les añade los coeficientes de Fourier anclados (F-07).
+- **Hallazgos**: la regla aplicada tiene cinco pasos, no uno (precisión de F-03). Los individuos son coherentes: todas sus tomas son de una accesión y un día, casi siempre consecutivas. Los dos individuos con 15 tomas son una sola flor cada uno. Las 10 fotos que no están en ningún individuo son flores descartadas por decisión documentada: por el instrumento en CIAT32197 y CIAT32208, que salen de la validación; al azar entre tres candidatas en CIAT772; y por los pasos 4 o 5 en CIAT32191.
+- **Evidencia**: notebook `0.2-jep-calidad-imagen`, celdas 0.2-C10 a 0.2-C12.
 ### P-21 · ¿Qué hacer con las fotos asignadas a dos repeticiones? — resuelta 2026-11-24
 - **Hallazgo**: en una accesión de vaina (CIAT22450) y tres de hoja (CIAT7883, CIAT9343, CIAT22624), la misma foto figura como REP1 y como REP5, con la misma escala y la misma área.
 - **Respuesta**: en los cuatro casos la foto compartida es la primera de la secuencia; las REP2 a REP4 son las tres fotos siguientes y no queda ninguna foto sin usar después de la REP4. La REP5 no se fotografió y recibió la foto de la REP1. En CIAT22624 hay dos fotos sin usar (`IMG_9001`, `IMG_9002`), tomadas siete minutos antes de la REP1, que no pueden ser la REP5.
