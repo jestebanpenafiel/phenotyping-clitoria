@@ -64,6 +64,7 @@ Cada decisión que cambia cómo se miden, procesan, interpretan o guardan los da
 - **Decisión**: normalizar los coeficientes de Fourier de la flor y anclar el punto de inicio al pedúnculo.
 - **Motivo**: los armónicos pares codificaban la orientación de la flor en la foto, no su forma.
 - **Evidencia**: `results/tables/efd_flores_anclado.csv`; tras anclar, la forma de flor por Fourier sigue siendo poco repetible (`RP-12`).
+- **Precisión (2026-11-24)**: el anclaje al pedúnculo fija el punto de inicio y la orientación, pero no la dirección de la asimetría. En flor, el signo de los coeficientes b y c es opuesto en cerca de la mitad de los pares de flores de una misma accesión, como al azar, por la colocación de cada flor; los a y d conservan el signo con mucha más frecuencia. La amplitud de cada armónico, que no depende del punto de inicio, la rotación ni el reflejo, es bastante más repetible que los coeficientes, pero no alcanza el nivel robusto: el resto de la baja repetibilidad de flor (`RP-12`) es variación real de forma o de postura. En vaina, los signos de b y c son más consistentes (la vaina es curva y asimétrica) y la amplitud no mejora; en hoja, todos los signos varían casi al azar y ninguna representación del contorno es repetible, probablemente por la apertura de los folíolos. Evidencia: notebook `0.3-jep-validacion-repetibilidad`, celdas 0.3-C05, 0.3-C06, 0.3-C08 y 0.3-C10.
 - **Estado**: vigente.
 
 ### F-08 · Eliminar el halo de sombra de las flores
@@ -113,6 +114,7 @@ Cada decisión que cambia cómo se miden, procesan, interpretan o guardan los da
 - **Motivo**: el criterio binario anterior ocultaba rasgos casi útiles, como el área de vaina, y rasgos cuyo problema es el método de medida, no el órgano.
 - **Evidencia**: `RP-01` a `RP-11` (totales); `RP-12` a `RP-17` (Fourier frente a color y forma clásica, por órgano) y `RP-18` a `RP-26` (los tres niveles, por órgano). La mayoría de los rasgos no útiles son coeficientes de Fourier (`RP-07`); en flor, casi ningún coeficiente de Fourier es robusto (`RP-12`), mientras los rasgos de color y forma clásica casi todos lo son (`RP-13`).
 - **Sustituye a**: el uso de la columna `util` como único filtro.
+- **Precisión (2026-11-24)**: `r_media` es la repetibilidad de la media de la accesión (ICC de una vía con corrección de Spearman-Brown para n individuos: 5 en vaina y hoja, 3 en flor), no la de un individuo (`r1`). El intervalo es un bootstrap de 400 remuestreos de accesiones (semilla 0; percentiles 2,5 y 97,5). Solo entran accesiones completas con n individuos y al menos 30 accesiones; en vaina, CIAT22614 se excluye de los rasgos de color por su REP5 imputada. Los coeficientes de Fourier con `r1` > 0,9 se marcan como sospechosos. Código: notebook 09, celda 16; la celda 49 es otra versión, que no produjo el archivo vigente. Verificado en `0.3-jep-validacion-repetibilidad`, celdas 0.3-C01 y 0.3-C10.
 - **Estado**: vigente.
 
 ### F-13 · Validación por medias de accesión
