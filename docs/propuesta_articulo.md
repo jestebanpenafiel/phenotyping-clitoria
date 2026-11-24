@@ -1,6 +1,6 @@
 # Propuesta de artículo — *From calipers to neural networks*
 
-*Acordada el 2026-11-24. Decisión de alcance: F-22. Las cifras se citan por su identificador en `docs/cifras_clave.csv`.*
+*Acordada el 2026-11-24. Decisión de alcance: F-22; datos genéticos: F-24; factores de contraste: F-25. Las cifras se citan por su identificador en `docs/cifras_clave.csv`.*
 
 ## Título de trabajo
 
@@ -18,7 +18,7 @@ Evaluar si la caracterización por imagen reproduce la caracterización manual d
 
 1. **Segmentación**: comparar cuatro familias de segmentación —el pipeline clásico, un clasificador de píxeles con aprendizaje automático, una red de segmentación entrenada y un modelo general sin entrenar (SAM)— por la calidad de la máscara (IoU, Dice y HD95) frente a máscaras de referencia anotadas a mano.
 2. **Validación**: validar los descriptores de tamaño, forma y color de cada método frente al calibrador y la carta RHS, y medir si la calidad de la máscara predice la exactitud del descriptor.
-3. **Estructura**: describir la estructura fenotípica de la colección con descriptores manuales y de imagen, y contrastarla con factores no genómicos: país y región de origen, clases de color y morfotipos.
+3. **Estructura**: describir la estructura fenotípica de la colección con descriptores manuales y de imagen, y contrastarla con factores no genómicos: país y región de origen (P-19), grupos de color de flor (F-10), y estado biológico y elevación del pasaporte (F-25). Los morfotipos se añadirán cuando se definan con criterios fenotípicos (P-20).
 4. **Datos**: preparar el conjunto de imágenes, máscaras y medidas de referencia para su publicación.
 
 ## Alcance por producto
@@ -42,7 +42,7 @@ Evaluar si la caracterización por imagen reproduce la caracterización manual d
 
 ## Fuera del artículo
 
-- La estructura genómica (F-15).
+- La estructura genómica (F-15) y cualquier dato genético, incluidos el linaje y los grupos de redundancia R1 a R6 (F-24).
 - El autoencoder del notebook 13, que fue una exploración previa.
 - Las semillas, hasta que llegue su análisis (P-15).
 - Hojas y vainas en el objetivo 1, para la asignatura.

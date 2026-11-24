@@ -24,7 +24,7 @@ Cada decisión que cambia cómo se miden, procesan, interpretan o guardan los da
 - **Decisión**: procesar los archivos RAW (`.CR3`) y no los JPG. Cada foto se decodifica en dos versiones: lineal, para medir color, y sRGB, para segmentar.
 - **Motivo**: el color debe medirse sobre datos lineales, sin el procesamiento de la cámara.
 - **Fuente**: commit `67b89cb` ("Prototipo cerrado: RAW + cociente a parche").
-- **Pendiente**: hay 816 JPG en `flores/`, mientras otro registro dice que solo 229 flores tenían JPG; ver `preguntas_abiertas.md`.
+- **Precisión (2026-11-24)**: los 816 JPG de `flores/` son los que la cámara guardaba junto a cada RAW (P-02, resuelta). Están procesados por la cámara: sirven para segmentar o entrenar modelos; el color se sigue midiendo en los RAW (F-09).
 - **Estado**: vigente.
 
 ### F-03 · Tomas repetidas de flor como un solo individuo
@@ -37,6 +37,8 @@ Cada decisión que cambia cómo se miden, procesan, interpretan o guardan los da
 ### F-04 · Conjunto balanceado
 - **Decisión**: para los análisis entre accesiones, usar 5 vainas, 5 hojas y 3 flores por accesión (`results/tables/balanceado_*.csv`).
 - **Evidencia**: `CB-05`, `CB-06`, `CB-11`, `CB-12`, `CB-17`, `CB-18`.
+- **Precisión (2026-11-24)**: el conjunto balanceado toma *hasta* 5 vainas, 5 hojas y 3 flores por accesión; no excluye las accesiones con menos. En vaina y hoja coincide con todos los individuos (`CB-05` = `CB-04`, `CB-11` = `CB-10`), con accesiones de 4 y 5 individuos; en flor, dos accesiones tienen menos de 3 individuos. En el artículo se describe como "hasta".
+- **Fuente de la precisión**: `notebooks/articulo/0.1-jep-coleccion-datos.ipynb`, celda 0.1-C03.
 - **Estado**: vigente.
 
 ---
@@ -88,6 +90,7 @@ Cada decisión que cambia cómo se miden, procesan, interpretan o guardan los da
 - **Decisión**: clasificar cada flor como **blanca o crema** si su croma es menor que 17, o si b\* > −10 y su tono es menor que 115; como **púrpura oscura** si L\* < 40; y como **azul** en el resto.
 - **Motivo**: la regla anterior clasificaba como azules las flores crema de CIAT32195, CIAT32196 y CIAT32197.
 - **Alcance**: es una etiqueta técnica que decide qué flores reciben el tratamiento de segmentación para flores blancas; no sustituye al código RHS.
+- **Ampliación (2026-11-24)**: es también la clase de color de flor que se usa como factor de contraste en el objetivo 3 del artículo (F-25).
 - **Evidencia**: `CL-07` a `CL-14`.
 - **Sustituye a**: la clasificación anterior (`grupo_color_antiguo`).
 - **Estado**: vigente.
@@ -108,7 +111,7 @@ Cada decisión que cambia cómo se miden, procesan, interpretan o guardan los da
   - **con cautela**: estimación ≥ 0.6 y límite inferior por debajo;
   - **exploratorio**: estimación < 0.6.
 - **Motivo**: el criterio binario anterior ocultaba rasgos casi útiles, como el área de vaina, y rasgos cuyo problema es el método de medida, no el órgano.
-- **Evidencia**: `RP-01` a `RP-11`. La mayoría de los rasgos no útiles son coeficientes de Fourier (`RP-07`).
+- **Evidencia**: `RP-01` a `RP-11` (totales); `RP-12` a `RP-17` (Fourier frente a color y forma clásica, por órgano) y `RP-18` a `RP-26` (los tres niveles, por órgano). La mayoría de los rasgos no útiles son coeficientes de Fourier (`RP-07`); en flor, casi ningún coeficiente de Fourier es robusto (`RP-12`), mientras los rasgos de color y forma clásica casi todos lo son (`RP-13`).
 - **Sustituye a**: el uso de la columna `util` como único filtro.
 - **Estado**: vigente.
 
@@ -122,6 +125,7 @@ Cada decisión que cambia cómo se miden, procesan, interpretan o guardan los da
 ### F-14 · Selección de rasgos para la integración
 - **Decisión**: seleccionar 40 rasgos agrupando los muy correlacionados (|ρ| > 0.8) y eligiendo en cada grupo el más repetible.
 - **Evidencia**: `IN-01`; `results/tables/integracion/I03_seleccion_final.csv`.
+- **Alcance**: pertenece al producto de integración con la genómica; la serie del artículo no lee `results/tables/integracion/` (F-24).
 - **Estado**: vigente para la integración ya hecha; *por revisar* con el criterio de F-12.
 
 ---
@@ -135,6 +139,7 @@ Cada decisión que cambia cómo se miden, procesan, interpretan o guardan los da
 
 ### F-16 · Terminología
 - **Decisión**: no llamar "flor doble" a las accesiones del grupo R2; tienen las alas mucho más grandes, y se usa un término técnico ("variedad de alas agrandadas").
+- **Precisión (2026-11-24)**: los grupos R1 a R6 son grupos de redundancia genética (`grupo_redundancia`). El término describe el rasgo fenotípico; agrupar accesiones por su pertenencia a R2 es un dato genético y no se usa en la serie del artículo (F-24).
 - **Estado**: vigente.
 
 ### F-17 · Árbol genético de referencia para las figuras
@@ -148,6 +153,22 @@ Cada decisión que cambia cómo se miden, procesan, interpretan o guardan los da
 - **Decisión**: el artículo de la asignatura Sistemas Inteligentes desarrolla la propuesta completa (`docs/propuesta_articulo.md`) con sus cuatro objetivos, acotada así: la comparación de segmentación se hace solo en flores; el conjunto de datos se prepara y se declara, sin publicarlo; las semillas quedan fuera. El artículo para CIAT desarrolla la misma propuesta con alcance completo.
 - **Motivo**: el plazo (2 o 3 de diciembre de 2026) y la falta de GPU (P-13).
 - **Sustituye a**: la pregunta acotada sobre características de una red preentrenada frente al Fourier, que queda como posible análisis complementario.
+- **Estado**: vigente.
+
+### F-24 · La serie del artículo no usa datos genéticos
+- **Fecha**: 2026-11-24
+- **Decisión**: ningún notebook de `notebooks/articulo/` lee `data/external/dartseq`, `results/tables/integracion/` ni `results/tables/ml/`, ni columnas de origen genético: `linaje` (en `data/interim/cnn_flores_224/etiquetas.csv` y `results/tables/ml/M01_datos.csv`) y `grupo_redundancia` (grupos R1 a R6). Todo notebook que consolide datos comprueba, por nombre de columna y por valor, que no entra ninguna de ellas, y se detiene si la encuentra.
+- **Motivo**: el artículo trata de fenotipado; un dato genético sesgaría la estructura fenotípica y la mezclaría con el producto de integración.
+- **Evidencia**: `notebooks/articulo/0.1-jep-coleccion-datos.ipynb`, celdas 0.1-C03 y 0.1-C04. Las 41 tablas de `results/tables` y `metadata/` están limpias; el linaje y los grupos R1 a R6 solo aparecen en `results/tables/ml/`.
+- **Desarrolla**: F-15.
+- **Estado**: vigente.
+
+### F-25 · Factores de contraste del objetivo 3
+- **Fecha**: 2026-11-24
+- **Decisión**: en el artículo de la asignatura, la estructura fenotípica se contrasta con: país y región de origen (P-19); los grupos de color de flor de F-10 (criterio por croma), por accesión según su grupo dominante (`CL-10` a `CL-12`), con las accesiones polimórficas señaladas (`CL-13`); y el estado biológico y la elevación del pasaporte (`metadata/ternatea_con_pasaporte.csv`, `CO-02` accesiones). Los morfotipos quedan fuera hasta que se definan con criterios fenotípicos (P-20).
+- **Condición**: como los grupos de F-10 salen del color medido en la imagen, el contraste con ellos se reporta también con la estructura calculada sin descriptores de color, para separar el acuerdo que viene del propio color del que viene de forma y tamaño.
+- **Motivo**: los únicos morfotipos disponibles (R1 a R6) son grupos de redundancia genética (F-24). El criterio por croma de F-10 es el que corrige la clasificación de las flores crema. El pasaporte es información no genómica.
+- **Sustituye a**: los "morfotipos" y las "clases de color" sin especificar del objetivo 3 en `propuesta_articulo.md`.
 - **Estado**: vigente.
 
 ---

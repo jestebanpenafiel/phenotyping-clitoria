@@ -50,10 +50,10 @@ Lo que todavía no sabemos, no hemos verificado o no hemos decidido. Cada pregun
 - **Cómo se resuelve**: disco externo u OneDrive, cuando haya un medio disponible.
 - **Relacionada con**: F-18.
 
-### P-08 · ¿`results/tablas` o `results/tables`?
-- **Pregunta**: el proyecto tiene las dos carpetas; `results/tablas` solo contiene `metano_anio/replicas_tecnicas_laboratorio.xlsx`.
+### P-08 · ¿`results/tablas` o `results/tables`? ¿`results/figuras` o `results/figures`?
+- **Pregunta**: hay dos pares de carpetas con el mismo propósito. `results/tablas` solo contiene `metano_anio/replicas_tecnicas_laboratorio.xlsx`; `results/figures` está vacía y `results/figuras` está en uso (comprobado el 2026-11-24).
 - **Por qué importa**: dos carpetas con el mismo propósito invitan a perder archivos.
-- **Cómo se resuelve**: mover ese archivo a la ubicación correcta y archivar la carpeta.
+- **Cómo se resuelve**: comprobar que ningún script ni notebook escribe en `results/tablas` ni en `results/figures`; mover el archivo de metano a su ubicación correcta y archivar ambas carpetas según F-20.
 
 ---
 
@@ -69,6 +69,7 @@ Lo que todavía no sabemos, no hemos verificado o no hemos decidido. Cada pregun
 - **Pregunta**: el notebook 10 lee `accesiones_genetica.csv` y las matrices de distancia directamente desde `D:\Dartseq clitoria`.
 - **Por qué importa**: si el otro proyecto cambia o se mueve, este deja de funcionar, y no queda registro de qué versión se usó.
 - **Cómo se resuelve**: copiar esos archivos a `data/external/dartseq` con su fecha de origen.
+- **Otros casos (2026-11-24)**: `data/interim/cnn_flores_224/etiquetas.csv` tiene una columna `linaje`, y `results/tables/ml/` contiene SNP filtrados (`GP01_snp_filtrado.csv`), predicción genómica (`GP02_prediccion_genomica.csv`) y un conjunto de modelo con linaje y grupos de redundancia (`M01_datos.csv`), probablemente del notebook 11. Son datos genéticos dentro del repositorio de fenotipado y versionados en Git. No afectan al artículo mientras rija F-24.
 
 ### P-11 · ¿La selección de 40 rasgos sigue siendo válida?
 - **Pregunta**: se hizo con el criterio binario de repetibilidad, que F-12 reemplazó.
@@ -79,6 +80,18 @@ Lo que todavía no sabemos, no hemos verificado o no hemos decidido. Cada pregun
 ---
 
 ## 4. Producto y recursos
+
+### P-19 · ¿Cómo se agrupan los países de origen en regiones para el objetivo 3?
+- **Pregunta**: qué regiones usar y cómo tratar las accesiones sin país de origen.
+- **Por qué importa**: solo `CO-02` de `CO-01` accesiones tienen país, repartidas en `CO-03` países, y muchos países tienen una sola accesión; el contraste por país casi no tiene potencia.
+- **Cómo se resuelve**: definir la agrupación antes de ver los resultados de la etapa 4 y registrarla como decisión.
+- **Relacionada con**: F-25.
+
+### P-20 · ¿Cómo se definen morfotipos fenotípicos?
+- **Pregunta**: qué criterio solo fenotípico define morfotipos (por ejemplo, la variedad de alas agrandadas, F-16), sin usar los grupos de redundancia genética.
+- **Por qué importa**: el objetivo 3 los necesita como factor de contraste; los grupos R1 a R6 son genéticos (F-24).
+- **Cuándo**: al agrupar accesiones (etapa 4) o en el artículo para CIAT.
+- **Relacionada con**: F-24, F-25.
 
 ---
 
