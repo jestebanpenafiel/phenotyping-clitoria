@@ -1,0 +1,7 @@
+escenario,imagen,n,sesgo,MAE,MAE_sin_sesgo,pearson,lin,pendiente_img_sobre_ref,n_acc_comunes,img_r_media,cal_r_media,diferencia,dif_ic_inf,dif_ic_sup
+todas,ancho máximo (principal),135,1.225,1.225,0.516,0.523,0.267,0.354,118,0.643,0.8,-0.156,-0.337,-0.007
+todas,ancho medio (secundario),135,-1.299,1.56,0.571,0.424,0.174,0.23,118,0.665,0.8,-0.135,-0.277,0.01
+a) sin 8 accesiones,ancho máximo (principal),127,1.012,1.012,0.265,0.883,0.472,0.876,110,0.648,0.579,0.07,-0.066,0.249
+a) sin 8 accesiones,ancho medio (secundario),127,-1.52,1.52,0.343,0.82,0.233,0.642,110,0.662,0.579,0.084,-0.06,0.269
+b) sin 37 repeticiones,ancho máximo (principal),133,1.019,1.019,0.314,0.776,0.428,0.703,103,0.682,0.643,0.039,-0.073,0.185
+b) sin 37 repeticiones,ancho medio (secundario),133,-1.509,1.553,0.374,0.717,0.218,0.516,103,0.69,0.643,0.047,-0.063,0.189

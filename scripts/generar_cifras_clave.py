@@ -183,6 +183,41 @@ def validacion():
         add("validacion", f"{nombre}: MAE", dif.abs().mean(), "mm", fuente, "media de |imagen - calibrador|")
         add("validacion", f"{nombre}: RMSE", np.sqrt((dif ** 2).mean()), "mm", fuente, "raiz de la media de (imagen - calibrador)^2")
         add("validacion", f"{nombre}: MAPE", 100 * (dif.abs() / d[cm]).mean(), "%", fuente, "media de |imagen - calibrador| / calibrador")
+        add("validacion", f"{nombre}: MAE sin sesgo", (dif - dif.mean()).abs().mean(), "mm", fuente, "media de |dif - sesgo|")    # F-32: criterios y validaciones principales, al final del bloque para no mover VA-01 a VA-84
+    fl = pd.read_excel(M / "DATOS_CLITORIA_REVISADO.xlsx", sheet_name="Flowers")
+    ala = pd.to_numeric(fl["Wing Width (mm)"], errors="coerce").groupby(fl["Accession Number"]).mean()
+    alas = set(ala.index[ala > 2 * ala.median()])
+    excl_cal = set(pd.read_csv(T / "articulo" / "0.3-jep-validacion-repetibilidad" / "exclusiones_calibrador.csv")["accesion"])
+    add("validacion", "accesiones con ala agrandada (ancho de ala manual > 2 x la mediana)", len(alas), "accesiones",
+        "DATOS_CLITORIA_REVISADO.xlsx:Flowers", "F-32")
+    add("validacion", "accesiones excluidas del ancho de vaina del calibrador", len(excl_cal), "accesiones",
+        "exclusiones_calibrador.csv", "F-32")
+    sens = [("flor", "ancho", "flor_ancho_mm", "flor_man_flower_width_mm", fuera_flor | alas,
+             "sin alas agrandadas", "sin accesiones del instrumento ni de ala agrandada (F-32)"),
+            ("vaina", "ancho maximo", "vaina_ancho_max_mm", "vaina_man_pod_width_mm", excl_cal,
+             "sin lote erroneo", "sin las accesiones de exclusiones_calibrador.csv (F-32)"),
+            ("vaina", "ancho medio", "vaina_ancho_medio_mm", "vaina_man_pod_width_mm", excl_cal,
+             "sin lote erroneo", "sin las accesiones de exclusiones_calibrador.csv (F-32)")]
+    for org, rasgo, ci, cm, quitar, corto, nota in sens:
+        d = acc[~acc[col_acc].isin(quitar)][[ci, cm]].dropna()
+        x, y = d[ci], d[cm]
+        dif = x - y
+        r = np.corrcoef(x, y)[0, 1]
+        ccc = 2 * np.cov(x, y, ddof=0)[0, 1] / (x.var(ddof=0) + y.var(ddof=0) + (x.mean() - y.mean()) ** 2)
+        sesgo, sd = dif.mean(), dif.std(ddof=1)
+        fuente = f"tabla_accesiones_media.csv:{ci} frente a {cm}; {nota}"
+        nombre = f"{org}, {rasgo}, {corto}"
+        add("validacion", f"{nombre}: accesiones comparadas", len(d), "accesiones", fuente, "medias por accesion")
+        add("validacion", f"{nombre}: media imagen", x.mean(), "mm", fuente, "media")
+        add("validacion", f"{nombre}: media calibrador", y.mean(), "mm", fuente, "media")
+        add("validacion", f"{nombre}: sesgo (imagen - calibrador)", sesgo, "mm", fuente, "Bland-Altman")
+        add("validacion", f"{nombre}: limite de acuerdo inferior", sesgo - 1.96 * sd, "mm", fuente, "sesgo - 1.96 DE")
+        add("validacion", f"{nombre}: limite de acuerdo superior", sesgo + 1.96 * sd, "mm", fuente, "sesgo + 1.96 DE")
+        add("validacion", f"{nombre}: correlacion de Pearson", r, "r", fuente, "")
+        add("validacion", f"{nombre}: concordancia de Lin", ccc, "CCC", fuente, "")
+        add("validacion", f"{nombre}: MAE", dif.abs().mean(), "mm", fuente, "media de |imagen - calibrador|")
+        add("validacion", f"{nombre}: RMSE", np.sqrt((dif ** 2).mean()), "mm", fuente, "raiz de la media de (imagen - calibrador)^2")
+        add("validacion", f"{nombre}: MAPE", 100 * (dif.abs() / y).mean(), "%", fuente, "media de |imagen - calibrador| / calibrador")
         add("validacion", f"{nombre}: MAE sin sesgo", (dif - dif.mean()).abs().mean(), "mm", fuente, "media de |dif - sesgo|")
 
 
