@@ -4,6 +4,17 @@ Registro cronológico del trabajo, una entrada por sesión, la más reciente arr
 
 ---
 
+## 2026-11-24 · Notebook 0.3: validación y repetibilidad
+
+- **Cifras**: `RP-01` a `RP-26` y `VA-01` a `VA-56` verificadas contra sus fuentes; método de repetibilidad localizado (notebook 09, celda 16) y precisado en F-12.
+- **Validación**: sin las accesiones elegidas con el instrumento y con errores absolutos (F-30, `VA-57` a `VA-84`); validaciones principales sin la variedad de alas agrandadas y sin el lote erróneo del calibrador (F-32, `VA-85` a `VA-122`).
+- **Calibrador**: en el ancho de vaina de varias accesiones registró aproximadamente la mitad del ancho real, demostrado con una medida independiente (P-23); hoja y vaina se midieron en milímetros enteros.
+- **Repetibilidad**: imagen comparable o mejor que el calibrador en todos los rasgos sin el lote erróneo; ruido técnico de la imagen despreciable.
+- **Fourier**: el signo de b y c es azar de colocación (precisión de F-07); amplitudes en el objetivo 3 (F-31).
+- **Preguntas**: P-01 (hoja), P-20 (alas agrandadas por fenotipo), P-22 (folíolos).
+- **Figura**: P03, calidad de la medida.
+- **Siguiente**: cierre de la etapa 0.
+
 ## 2026-11-24 · Notebook 0.2: calidad de imagen y características
 
 - **Cifras**: las 20 cifras de color y halo (`CL-*`, `HA-*`) coinciden con sus fuentes.
