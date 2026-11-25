@@ -24,11 +24,13 @@ Lo que todavía no sabemos, no hemos verificado o no hemos decidido. Cada pregun
 - **Por qué importa**: es la referencia para traducir el color medido a códigos RHS.
 - **Cómo se resuelve**: buscar el archivo; si no existe, decidir qué referencia usar.
 
+- **Nota (2026-11-25)**: la clasificación por grupos RHS (F-40) compara clases y no convierte a CIELAB, así que no depende de esta tabla.
 ### P-06 · ¿Las celdas en error de los notebooks son inofensivas?
 - **Pregunta**: los notebooks 01, 03, 04, 05, 07, 09 y 10 quedaron guardados con alguna celda en error.
 - **Por qué importa**: una celda en error puede significar que una tabla vigente se generó sin un paso.
 - **Cómo se resuelve**: revisar cada celda y anotar si es una prueba descartada o un paso del flujo.
 
+- **Nota (2026-11-25)**: pospuesta hasta después de la entrega del 2 de diciembre; la serie `articulo/` es el flujo reproducible del repositorio (F-43).
 ---
 
 ## 2. Respaldo y organización

@@ -1,61 +1,42 @@
 # Estructura y convenciones del proyecto
 
-*Adoptada el 2026-11-24 (F-23). Combina las convenciones de Cookiecutter Data Science con las de Noble (2009), "A Quick Guide to Organizing Computational Biology Projects".*
+*Adoptada el 2026-11-24 (F-23); actualizada el 2026-11-25 (F-42, F-43). Combina Cookiecutter Data Science con Noble (2009).*
 
 ## Principios
+1. **Un notebook por paso.** Cada notebook responde una sola pregunta y produce salidas propias.
+2. **Los datos de origen no se modifican.** Cada notebook lee de etapas anteriores y escribe solo en su carpeta.
+3. **Cada cifra se verifica** contra `docs/cifras_clave.csv`; las nuevas se añaden a `scripts/generar_cifras_clave.py` (F-21).
+4. **Todo queda registrado:** bitácora por sesión y commit por etapa.
+5. **Sin fuga de datos:** particiones por accesión (F-27, F-37); toda transformación aprendida se ajusta solo con entrenamiento.
 
-1. **Un notebook por paso.** Cada notebook responde una sola pregunta y produce salidas propias. Si un paso crece, se divide en subnotebooks (2.0, 2.1, 2.2…).
-2. **Los datos de origen no se modifican.** Cada notebook lee de etapas anteriores y escribe solo en su propia carpeta.
-3. **Cada cifra se verifica.** Las cifras que ya existen se comprueban contra `docs/cifras_clave.csv`; las nuevas se añaden a `scripts/generar_cifras_clave.py`.
-4. **Todo queda registrado.** Cada sesión deja una entrada en `docs/bitacora.md`, y cada etapa cerrada, un commit.
-
-## Carpetas
-
+## Carpetas (rúbrica del curso, F-43)
 | carpeta | contenido |
 |---|---|
-| `notebooks/01_…` a `13_…` | Serie original del pipeline. **No se renombra ni se mueve**: otros archivos la referencian. |
-| `notebooks/articulo/` | Serie nueva del artículo, numerada por etapas. |
-| `results/tables/articulo/<notebook>/` | Tablas que produce cada notebook de la serie nueva. Se versionan. |
-| `results/figuras/articulo/<notebook>/` | Figuras de cada notebook. No se versionan. |
-| `results/figuras/presentacion/` | Figuras seleccionadas para la presentación de lo hecho, con su catálogo. |
-| `data/external/`, `data/interim/`, `metadata/` | Como hasta ahora: datos de terceros, intermedios y de origen. |
-| `docs/` | Documentos base, propuesta, estructura y bitácora. |
-| `_archivo/` | Versiones superadas, con su manifiesto. |
+| `README.md` | descripción, instalación, ejecución, estructura, resultados, video, declaración de uso de IA y aviso sobre las dos series de notebooks |
+| `data/` | muestra pequeña versionada e instrucciones para obtener los RAW; `data/interim/` y `data/external/` como hasta ahora |
+| `notebooks/01_…` a `13_…` | serie original; no se mueve (F-23); P-06 después de la entrega |
+| `notebooks/articulo/` | serie del proyecto, reproducible de principio a fin |
+| `src/`, `scripts/` | código de módulos y scripts |
+| `results/tables/articulo/<notebook>/` | tablas de cada notebook (versionadas) |
+| `results/figuras/articulo/<notebook>/`, `results/figuras/presentacion/` | figuras (no versionadas, salvo `catalogo.csv`) |
+| `docs/` | documentos base, guías, diccionario de datos y presentación |
+| `paper/` | artículo opcional del curso |
+| `_archivo/` | versiones superadas, con su manifiesto |
 
-## Nombres de los notebooks
-
-`<etapa>.<paso>-jep-<descripcion-corta>.ipynb`, por ejemplo `2.1-jep-clasificador-pixeles.ipynb`.
-
+## Notebooks de la serie `articulo/`
 | etapa | notebooks |
 |---|---|
-| **0 · Recapitulación** | 0.1 colección y datos · 0.2 calidad de imagen (escala, color, halo, tomas repetidas) · 0.3 validación y repetibilidad |
-| **1 · Conjunto de prueba** | 1.0 partición por accesión · 1.1 exportar las flores para anotar · 1.2 control de las anotaciones |
-| **2 · Segmentación** (objetivo 1) | 2.0 método clásico · 2.1 clasificador de píxeles · 2.2 red pequeña en CPU · 2.3 SAM · 2.4 evaluación de máscaras |
-| **3 · Descriptores** (objetivo 2) | 3.0 extracción por método · 3.1 validación frente al calibrador y la carta RHS · 3.2 relación entre el error de la máscara y el del descriptor |
-| **4 · Estructura** (objetivo 3) | 4.0 consolidación de datos · 4.1 agrupamiento · 4.2 contraste con país, clases de color y morfotipos |
-| **5 · Datos y artículo** (objetivo 4) | 5.0 preparar el conjunto de datos · 5.1 figuras finales y cifras nuevas |
+| **0 · Recapitulación** | 0.1 colección y datos · 0.2 calidad de imagen · 0.3 validación y repetibilidad · 0.4 correspondencia foto-medida · 0.5 inventario de color |
+| **1 · Referencia** | 1.0 partición · 1.1 exportación para anotar · 1.2 control del contorno · 1.3 control de las partes |
+| **2 · Segmentación** (objetivo 1) | 2.0 clásico · 2.1 Random Forest por píxel · 2.2 U-Net MobileNetV2 · 2.3 SAM · 2.4 evaluación de máscaras y costos · 2.5 partes |
+| **3 · Descriptores** (objetivo 2) | 3.0 descriptores por método · 3.1 tamaño frente al calibrador · 3.2 color y grupos RHS · 3.3 máscara frente a descriptor |
+| **4 · Estructura** (objetivo 3) | 4.0 estructura de la colección |
+| **5 · Datos y comunicación** | 5.0 conjunto de datos y muestra · 5.1 figuras y cifras · 5.2 demostración de inferencia |
 
-La lista puede crecer con subnotebooks; los números ya usados no se reutilizan.
+Nombre: `<etapa>.<paso>-jep-<descripcion>.ipynb`. Los números usados no se reutilizan.
 
 ## Dentro de cada notebook
-
-**Primera celda, en Markdown**: propósito, entradas, salidas, decisiones (F-xx) y preguntas (P-xx) relacionadas, y fecha.
-
-**Celdas de código** con un identificador formado por el número del notebook y un consecutivo: `2.1-C01`, `2.1-C02`… Cada celda empieza con un comentario que dice qué hace y qué produce. Se trabaja una celda a la vez: se ejecuta, se revisa la salida y se decide la siguiente.
-
-**Última celda**: resumen de lo obtenido, las cifras nuevas propuestas y la entrada para la bitácora.
+Primera celda en Markdown (propósito, entradas, salidas, F-xx, P-xx, fecha); celdas `<n>-C01`, `<n>-C02`…, una a la vez, con un comentario inicial; celdas de solo lectura antes de escribir; última celda con el resumen y la entrada de bitácora.
 
 ## Comprobaciones de rigor
-
-Tomadas de la revisión bibliográfica y de las decisiones del proyecto:
-
-- **Cifras**: cada cifra que aparezca en una figura o tabla se compara con su identificador en `cifras_clave.csv`; si no coincide, el notebook se detiene.
-- **Particiones**: siempre por accesión, estratificadas por día de fotografía y grupo de color (F-27). Las fotos de una accesión nunca se reparten entre entrenamiento y prueba; las métricas se reportan también por día y por bloque de normalización del color.
-- **Referencia independiente**: las máscaras de referencia se anotan desde cero, sin partir de ningún método, y una parte se anota dos veces.
-- **Métricas**: máscara con IoU, Dice y HD95; descriptor con Bland-Altman, concordancia de Lin y error absoluto; repetibilidad en tres niveles (F-12); color con ΔE2000.
-- **Incertidumbre**: toda comparación entre métodos se reporta con intervalos de confianza.
-- **Trazabilidad de figuras**: cada figura de presentación se registra en `results/figuras/presentacion/catalogo.csv` con su archivo, el notebook que la produjo, la tabla de origen y las cifras que muestra.
-
-## Nombres de las figuras de presentación
-
-`P<NN>_<tema>.png`, por ejemplo `P03_calibracion_color.png`, numeradas en el orden en que se presentarían.
+Cifras contra `cifras_clave.csv`; particiones por accesión; referencia asistida declarada (F-36); métricas de máscara (IoU, Dice, HD95), de descriptor (Bland-Altman, Lin, MAE, RMSE, R²), de clasificación (exactitud balanceada, F1 macro, matrices de confusión) y de repetibilidad (F-12); intervalos que remuestrean accesiones; tiempos de cómputo (F-39); diferencias grandes descritas, no excluidas (F-35); trazabilidad de figuras en `catalogo.csv`.

@@ -122,7 +122,7 @@ Cada decisión que cambia cómo se miden, procesan, interpretan o guardan los da
 - **Motivo**: no hay identificador de planta. En vainas y hojas el número de foto no corresponde a la repetición manual; en flores la flor fotografiada *k* tiende a ser la repetición manual *k*, pero la correspondencia es parcial y no permite emparejar individuo por individuo con certeza.
 - **Fuente de la precisión sobre flores**: registro de sesión; *por confirmar* con una cifra en `cifras_clave.csv`.
 - **Evidencia**: `VA-01` a `VA-56`. Las cifras de validación de registros anteriores quedan sustituidas por estas.
-- **Estado**: vigente.
+- **Estado**: sustituida por F-34.
 
 ### F-14 · Selección de rasgos para la integración
 - **Decisión**: seleccionar 40 rasgos agrupando los muy correlacionados (|ρ| > 0.8) y eligiendo en cada grupo el más repetible.
@@ -155,7 +155,7 @@ Cada decisión que cambia cómo se miden, procesan, interpretan o guardan los da
 - **Decisión**: el artículo de la asignatura Sistemas Inteligentes desarrolla la propuesta completa (`docs/propuesta_articulo.md`) con sus cuatro objetivos, acotada así: la comparación de segmentación se hace solo en flores; el conjunto de datos se prepara y se declara, sin publicarlo; las semillas quedan fuera. El artículo para CIAT desarrolla la misma propuesta con alcance completo.
 - **Motivo**: el plazo (2 o 3 de diciembre de 2026) y la falta de GPU (P-13).
 - **Sustituye a**: la pregunta acotada sobre características de una red preentrenada frente al Fourier, que queda como posible análisis complementario.
-- **Estado**: vigente.
+- **Estado**: sustituida por F-42.
 
 ### F-24 · La serie del artículo no usa datos genéticos
 - **Fecha**: 2026-11-24
@@ -243,6 +243,7 @@ Cada decisión que cambia cómo se miden, procesan, interpretan o guardan los da
 - **Limitación**: no detecta errores menores del 15 % ni un error compartido por todas las fotos de una accesión.
 - **Evidencia**: notebook `0.2-jep-calidad-imagen`, celdas 0.2-C16 a 0.2-C18.
 - **Estado**: vigente.
+- **Precisión (2026-11-25)**: la foto no se excluye. Siguiendo el principio de F-05, recibe una escala inferida, la de la foto vecina en orden de captura con el mismo encuadre (0.2-C17), y queda marcada con `escala_inferida`. El valor global de F-05 no se usa porque se midió en flores y en hojas la escala cambia dentro de cada día.
 ### F-30 · Validación imagen-calibrador: accesiones incluidas y métricas
 - **Fecha**: 2026-11-24
 - **Decisión**: (1) la validación de flor excluye las accesiones cuyas flores se eligieron con el instrumento (`usar_en_validacion = False`: CIAT32197 y CIAT32208), como establece el paso 3 de F-03; `VA-41` a `VA-56` se regeneran sin ellas. (2) Además del sesgo, los límites de acuerdo, la correlación de Pearson y la concordancia de Lin, la validación reporta MAE, RMSE, MAPE y MAE sin sesgo (el error que queda al quitar el desfase constante) para los 7 pares, como cifras `VA-57` a `VA-84`. (3) La concordancia de Lin se calcula con momentos poblacionales (Lin, 1989) y los límites de acuerdo con la desviación típica muestral.
@@ -268,10 +269,75 @@ Cada decisión que cambia cómo se miden, procesan, interpretan o guardan los da
 - **Precisa**: F-13, F-30.
 - **Evidencia**: notebook `0.3-jep-validacion-repetibilidad`, celdas 0.3-C22 a 0.3-C31; P-23.
 - **Estado**: vigente.
+- **Precisión (2026-11-25)**: la variedad de alas agrandadas entra en el análisis principal del ancho de flor, porque es biología real; su exclusión pasa a ser un análisis de sensibilidad (F-35). El lote erróneo del calibrador en el ancho de vaina se mantiene excluido del análisis principal, porque es un error de medida documentado (P-23).
 ### F-33 · Partición de las flores para la segmentación
 - **Fecha**: 2026-11-25
 - **Decisión**: el conjunto de prueba tiene 25 accesiones elegibles (3 flores en el balanceado y calibrador válido), repartidas por día de fotografía en proporción a la colección y, dentro de cada día, por grupo de color dominante (F-10), con un mínimo de dos accesiones blancas o crema por bloque de normalización del color y una accesión de la variedad de alas agrandadas forzada por bloque. De cada accesión de prueba se anotan a mano 2 flores elegidas al azar, en la primera foto de cada individuo; 10 flores (6 de febrero y 4 de marzo, con al menos una blanca o crema por bloque) las anotan las dos personas. La validación tiene 20 accesiones que no son de prueba, por día y por grupo de color, con un mínimo de dos blancas o crema; el resto es entrenamiento. Semilla 2026 (validación, 2027). Las accesiones de prueba se alternan entre las dos personas anotadoras, ordenadas por bloque y grupo de color.
 - **Motivo**: la tarea de los modelos es segmentar la flor, no identificar accesiones; separar por accesión evita evaluarlos sobre flores de accesiones vistas en el entrenamiento, que comparten color, forma, tamaño y sesión de fotografía (F-27). La estratificación asegura los casos difíciles (flores blancas, alas agrandadas) en prueba y en validación.
 - **Evidencia**: `results/tables/articulo/1.0-jep-particion-accesion/particion_accesiones.csv` y `flores_prueba.csv`; notebook `1.0-jep-particion-accesion`, celdas 1.0-C01 a 1.0-C04 (1.0-C04 comprueba que la partición se reproduce desde el código).
 - **Aplica**: F-27, F-30, F-32.
+- **Estado**: vigente.
+- **Precisión (2026-11-25)**: la referencia de las flores de prueba es asistida (F-36), no trazada desde cero. Las accesiones de validación ajustan la U-Net y las de validación y entrenamiento forman la validación cruzada (F-37).
+### F-34 · Emparejamiento de cada foto con su medida manual
+- **Fecha**: 2026-11-25
+- **Decisión**: cada foto se empareja con su medida manual por accesión y orden de captura, sin usar los valores medidos. En flor, el orden de la primera toma de cada individuo (F-03) corresponde a las REP 1 a 3; en vaina y hoja, el orden de captura, que coincide con la REP de la etiqueta en todas las fotos. El criterio y la confianza de cada par están en `results/tables/articulo/0.4-jep-correspondencia-repeticiones/emparejamiento_fotos.csv`. Quedan sin par las tomas sin individuo, los individuos decididos con el calibrador (F-30), las accesiones con distinto número de individuos que de REP manuales y la fila REP5 sin foto propia (F-28). La validación imagen-calibrador se analiza individuo a individuo con todos los pares, sin exclusiones a priori, y por medias de accesión como complemento. Las diferencias grandes se describen con la regla de F-35.
+- **Motivo**: según el protocolo de campo, foto y medida se tomaron en la misma sesión (flor: primero la foto; vaina y hoja: primero la medida).
+- **Limitación en vaina y hoja**: los órganos de una accesión difieren tanto como las accesiones entre sí y cada método capta esas diferencias, pero la correlación imagen-calibrador del par dentro de las accesiones es baja; ni el parecido entre órganos ni la resolución del calibrador la explican, y su causa no está determinada. El error individuo a individuo de vaina y hoja incluye una parte que no se debe a la medida; el emparejamiento por similitud (`pares_protocolo_similitud.csv`) da su cota inferior. Las comparaciones entre métodos no se ven afectadas. En flor, la correlación del par supera a la que hay entre dimensiones dentro de cada método.
+- **Evidencia**: notebook `0.4-jep-correspondencia-repeticiones`, celdas 0.4-C01 a 0.4-C11.
+- **Sustituye a**: F-13.
+- **Estado**: vigente.
+
+### F-35 · Descripción de las diferencias grandes entre imagen y calibrador
+- **Fecha**: 2026-11-25, fijada antes de calcular la validación de los métodos.
+- **Decisión**: ningún par se excluye a priori, salvo errores de medida documentados (lote erróneo del calibrador, F-32). Para cada método, órgano y rasgo, cada par se clasifica por d = imagen - calibrador: dentro de los límites de acuerdo (|d - sesgo| <= 1,96 DE), fuera de ellos, o extremo con un criterio robusto (|d - mediana| > 3,5 x 1,4826 x MAD); también en porcentaje de la media del par. Se reporta, por categoría, cuántos pares hay frente al 5 % esperado y su reparto por día, accesión, grupo de color, confianza del emparejamiento y causas conocidas, y cuántas accesiones reúnen la mitad de los extremos. Todos los pares extremos se revisan con su foto y su máscara y se clasifican en: error de máscara, diferencia de definición, posible error del calibrador, posible error de emparejamiento o sin causa aparente. Las métricas principales usan todos los pares; al lado se dan, como sensibilidad, sin cada grupo de causa conocida (por ejemplo, sin la variedad de alas agrandadas), y métricas robustas (mediana del error absoluto, límites por percentiles 2,5 y 97,5).
+- **Motivo**: describir las diferencias grandes en lugar de excluirlas evita elegir los datos por su resultado.
+- **Modifica**: F-32.
+- **Estado**: vigente.
+
+### F-36 · Referencia asistida de máscaras
+- **Fecha**: 2026-11-25
+- **Decisión**: la referencia de las 50 flores de prueba (F-33) se traza en Roboflow con Smart Select y corrección manual, en dos sesiones separadas: contorno de la flor y partes (F-41). Quedan prohibidos Label Assist, Auto Label y cualquier propuesta de modelos entrenados. Las 10 flores de doble anotación las corrige también la segunda persona, para medir la reproducibilidad de la referencia asistida. Se registra el tiempo por flor y por sesión (F-39). Guía: `docs/guia_anotacion_flores.md`, versión 2.
+- **Consecuencias declaradas**: a nivel de máscara se mide acuerdo con la referencia asistida, no exactitud; SAM queda favorecido por ser de la misma familia que Smart Select; la reproducibilidad entre personas sale optimista porque ambas parten de la misma propuesta; una de las personas es autora del método clásico. La exactitud se mide a nivel de descriptor, frente al calibrador, que es independiente de toda segmentación.
+- **Precisa**: F-33.
+- **Estado**: vigente.
+
+### F-37 · Partición híbrida, validación cruzada y búsqueda de hiperparámetros
+- **Fecha**: 2026-11-25
+- **Decisión**: las 25 accesiones de prueba de F-33 no se usan para entrenar ni para ajustar ningún método de contorno, y se predicen con los modelos finales. Las 101 accesiones restantes forman una validación cruzada de 5 pliegues agrupada por accesión y estratificada por día de fotografía y grupo de color. El Random Forest busca sus hiperparámetros por validación cruzada anidada y agrupada dentro de cada pliegue externo. La U-Net ajusta sus hiperparámetros con una rejilla corta sobre las 20 accesiones de validación de F-33, declarada como búsqueda limitada por el costo en CPU, y después se entrena en los 5 pliegues con esos valores. Toda transformación aprendida (escalado, normalización) se ajusta solo con datos de entrenamiento. Las predicciones fuera de pliegue dan descriptores sin fuga para las 101 accesiones, y los modelos finales, entrenados con las 101, los dan para las 25 de prueba. Los intervalos de confianza remuestrean accesiones, y las métricas se reportan también por día y bloque de normalización del color (F-27). Excepción declarada: el clasificador de partes (F-41).
+- **Motivo**: una prueba separada desde el principio, búsqueda de hiperparámetros sin fuga y descriptores de toda la colección para la validación frente al calibrador.
+- **Precisa**: F-27, F-33.
+- **Estado**: vigente.
+
+### F-38 · Métodos de segmentación de flores
+- **Fecha**: 2026-11-25
+- **Decisión**: se comparan cuatro métodos en las 804 fotos de flor, evaluados en la rejilla de trabajo del método clásico: (1) el pipeline clásico de reglas (`scripts/procesar_flores.py`), como línea base; (2) un Random Forest por píxel con rasgos de color (Lab y HSV) y de textura a varias escalas, como método de aprendizaje automático; (3) una U-Net con codificador MobileNetV2 preentrenado en ImageNet, entrenada en CPU, como método de aprendizaje profundo; (4) SAM ViT-B sin entrenar, como modelo fundacional, con una indicación tomada del método clásico: su recuadro ampliado con un margen fijo y un punto positivo en el centroide de su máscara. El Random Forest y la U-Net se entrenan con las máscaras clásicas filtradas por avisos de calidad, de las accesiones de entrenamiento de cada pliegue.
+- **Motivo**: cubrir reglas, aprendizaje automático, aprendizaje profundo y un modelo fundacional con métodos viables en CPU; la rúbrica del curso pide al menos dos métodos vistos en clase (Random Forest y MobileNet).
+- **Limitación declarada**: los métodos entrenados aprenden imitando al clásico; si lo superan frente a la referencia o frente al calibrador, generalizan mejor que su maestro.
+- **Estado**: vigente.
+
+### F-39 · Costo de cada método
+- **Fecha**: 2026-11-25
+- **Decisión**: forman parte de la comparación el tiempo de anotación asistida por flor (contorno y partes por separado), el tiempo de entrenamiento y el tiempo de inferencia por imagen de cada método, medidos en el mismo equipo y en CPU.
+- **Estado**: vigente.
+
+### F-40 · Validación del color
+- **Fecha**: 2026-11-25
+- **Decisión**: (1) sensibilidad del color al método: diferencia ΔE2000 entre el color calibrado (F-09) que da cada método y el del clásico, flor a flor; (2) clasificación del grupo RHS de la flor a partir de su color calibrado, con regresión logística multinomial y Random Forest, validación cruzada agrupada por accesión, exactitud balanceada, F1 macro y matrices de confusión. Las clases son grupos de la carta RHS formados a partir de los códigos manuales, con una tabla de grupos verificada con la carta física; la columna objetivo y la agrupación se fijan tras el inventario de color (notebook 0.5). No se convierte a CIELAB, así que no depende de P-05.
+- **Estado**: vigente.
+
+### F-41 · Segmentación por partes de la flor
+- **Fecha**: 2026-11-25
+- **Decisión**: tres clases, que no se superponen: pétalo pigmentado (tinte púrpura, violeta o azul visible a cualquier intensidad, nervaduras incluidas), zona clara (tejido de pétalo sin tinte visible: mancha central blanca y amarilla y cualquier zona blanca o crema) y partes verdes (cáliz, pedúnculo, brácteas). El borde de la mancha se traza en la mitad del degradado entre el pétalo pigmentado vecino y el centro claro; el amarillo central es zona clara. En las flores blancas o crema todo el pétalo es zona clara, y se reportan aparte. La referencia son las 50 flores de prueba anotadas con Smart Select y corrección, en una sesión distinta de la del contorno. Se comparan las reglas existentes (`frac_pigmentada`, `frac_verde` y color del pétalo) con un Random Forest multiclase por píxel. Excepción declarada a F-37: el Random Forest de partes se evalúa con validación cruzada agrupada por accesión dentro de las 50 flores; un modelo final entrenado con las 50 se aplica al resto de la colección para medir la repetibilidad de las proporciones (F-12). No hay medida manual de las proporciones: su calidad se juzga por el acuerdo con la referencia y por esa repetibilidad. Sin red profunda por partes en la asignatura.
+- **Estado**: vigente.
+
+### F-42 · Alcance: producto robusto y producto del curso
+- **Fecha**: 2026-11-25
+- **Decisión**: se desarrolla primero el producto robusto (artículo para CIAT, `docs/propuesta_articulo.md`) y de él se extrae el proyecto final de la asignatura Sistemas Inteligentes, que se limita a flores y tiene tres objetivos: (1) los cuatro métodos de segmentación (F-38); (2) la validación de los descriptores florales: tamaño flor a flor frente al calibrador, color (F-40) y partes (F-41), y si el acuerdo de la máscara predice el error del descriptor; (3) la estructura de la colección en versión ligera y la preparación del conjunto de datos. Entregables del curso: presentación oral de 20 minutos el 2 de diciembre de 2026 (día de la entrega), repositorio con acceso para la docente, video de máximo 5 minutos con inferencia en vivo, declaración de uso de IA generativa en la presentación y en el README, y artículo opcional IEEE de exactamente 4 páginas en español. El artículo para CIAT, con vainas, hojas y la validación completa, va después.
+- **Sustituye a**: F-22.
+- **Estado**: vigente.
+
+### F-43 · Estructura del repositorio y muestra de datos
+- **Fecha**: 2026-11-25
+- **Decisión**: el repositorio sigue la estructura que pide la rúbrica: `README.md` completo en la raíz (descripción, instalación y ejecución, estructura, resultados, enlace al video, declaración de uso de IA y un aviso que explica las dos series de notebooks); `/data` con una muestra pequeña (recortes, máscaras y medidas de unas pocas accesiones) e instrucciones para obtener los RAW; `/notebooks` (la serie `articulo/` es el flujo reproducible; la serie 01 a 13 se queda en su sitio por F-23 y P-06 queda para después de la entrega); `/src` y `/scripts` con el código; `/docs` con la presentación, el diccionario de datos y las guías; `/paper` para el artículo.
+- **Precisa**: F-18: la muestra de `/data` se versiona.
 - **Estado**: vigente.
