@@ -4,6 +4,21 @@ Registro cronológico del trabajo, una entrada por sesión, la más reciente arr
 
 ---
 
+## 2026-11-25 · Propuesta acordada y documentación
+
+- **Propuesta**: tres objetivos con alcance del curso extraído del producto para CIAT (F-42); referencia asistida (F-36); partición híbrida con validación cruzada y búsqueda de hiperparámetros (F-37); métodos: clásico, Random Forest, U-Net MobileNetV2 y SAM ViT-B (F-38); costo (F-39); color RHS (F-40); partes (F-41); estructura del repositorio (F-43).
+- **Validación**: alas agrandadas en el análisis principal (precisión de F-32); diferencias grandes descritas, no excluidas (F-35); IMG_8646 con escala inferida (precisión de F-29).
+- **Documentos**: propuesta, estructura, estado, guía de anotación v2, flujo de trabajo y esqueleto del README.
+- **Siguiente**: notebook 0.5 (inventario de color), entorno (2.0) y prueba piloto de anotación.
+
+## 2026-11-25 · Notebook 0.4: correspondencia entre fotos y medidas manuales
+
+- **Emparejamiento**: por orden de captura en los tres órganos, con criterio y confianza sin usar los valores medidos (F-34, sustituye a F-13).
+- **Correspondencia**: clara en flor en todos los días; débil en vaina y hoja, sin un orden alternativo y sin que la explique el parecido entre órganos.
+- **Acotación**: emparejamiento por similitud como cota del error individual; distribuciones dentro de la accesión desplazadas en bloque con la misma dispersión, salvo el largo de flor.
+- **Producto**: `mediciones_manuales_con_fotos.xlsx`.
+- **Pendiente**: RAW de IMG_8553.
+
 ## 2026-11-24 · Notebook 0.3: validación y repetibilidad
 
 - **Cifras**: `RP-01` a `RP-26` y `VA-01` a `VA-56` verificadas contra sus fuentes; método de repetibilidad localizado (notebook 09, celda 16) y precisado en F-12.

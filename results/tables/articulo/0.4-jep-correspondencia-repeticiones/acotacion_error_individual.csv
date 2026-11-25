@@ -1,0 +1,25 @@
+organo,rasgo,emparejamiento,n,sesgo,DE_dif,LoA_inf,LoA_sup,MAE,mediana_AE,tabla,pares,cambian_entre_emparejamientos,fuera_LoA,fuera_LoA_%,extremos,extremos_que_cambian,extremos_lote calibrador,extremos_alas agrandadas,extremos_escala o foto excluida,accesiones_con_extremos
+vaina,largo,"A protocolo, todos",672.0,2.9998,13.7933,-24.0352,30.0347,9.9001,6.613,metricas,,,,,,,,,,
+vaina,largo,"B protocolo, mismas unidades",650.0,3.1144,13.8903,-24.1106,30.3394,9.9596,6.613,metricas,,,,,,,,,,
+vaina,largo,C similitud (cota),650.0,3.1144,6.1742,-8.987,15.2159,4.3726,2.8745,metricas,,,,,,,,,,
+vaina,ancho,"A protocolo, todos",671.0,1.2298,1.5454,-1.7991,4.2588,1.4681,1.1309,metricas,,,,,,,,,,
+vaina,ancho,"B protocolo, mismas unidades",650.0,1.2238,1.5444,-1.8032,4.2508,1.4601,1.1257,metricas,,,,,,,,,,
+vaina,ancho,C similitud (cota),650.0,1.2238,1.1771,-1.0834,3.531,1.2493,1.0232,metricas,,,,,,,,,,
+hoja,largo,"A protocolo, todos",671.0,-10.8502,17.0307,-44.2304,22.53,15.9757,13.8326,metricas,,,,,,,,,,
+hoja,largo,"B protocolo, mismas unidades",645.0,-10.6373,17.0006,-43.9585,22.6838,15.8231,13.7019,metricas,,,,,,,,,,
+hoja,largo,C similitud (cota),645.0,-10.6373,9.3771,-29.0164,7.7417,11.7539,10.418,metricas,,,,,,,,,,
+hoja,ancho,"A protocolo, todos",671.0,0.0658,13.6758,-26.7388,26.8703,9.9345,7.0029,metricas,,,,,,,,,,
+hoja,ancho,"B protocolo, mismas unidades",645.0,0.3078,13.6346,-26.416,27.0317,9.9018,7.0017,metricas,,,,,,,,,,
+hoja,ancho,C similitud (cota),645.0,0.3078,7.6987,-14.7815,15.3972,5.7856,4.5402,metricas,,,,,,,,,,
+flor,largo,"A protocolo, todos",361.0,-8.1182,4.6922,-17.3149,1.0785,8.3881,8.113,metricas,,,,,,,,,,
+flor,largo,"B protocolo, mismas unidades",354.0,-8.0642,4.7009,-17.278,1.1495,8.3395,8.0498,metricas,,,,,,,,,,
+flor,largo,C similitud (cota),354.0,-8.0642,4.2807,-16.4543,0.3259,8.2503,7.869,metricas,,,,,,,,,,
+flor,ancho,"A protocolo, todos",361.0,1.6487,4.1914,-6.5664,9.8638,3.0517,2.1347,metricas,,,,,,,,,,
+flor,ancho,"B protocolo, mismas unidades",354.0,1.5848,4.1638,-6.5763,9.7459,3.014,2.1168,metricas,,,,,,,,,,
+flor,ancho,C similitud (cota),354.0,1.5848,3.8075,-5.8779,9.0475,2.7845,1.9807,metricas,,,,,,,,,,
+vaina,largo,,,,,,,,,diferencias_grandes,672.0,448.0,45.0,6.6964,21.0,21.0,0.0,0.0,0.0,17.0
+vaina,ancho,,,,,,,,,diferencias_grandes,671.0,448.0,42.0,6.2593,38.0,31.0,25.0,0.0,0.0,19.0
+hoja,largo,,,,,,,,,diferencias_grandes,671.0,458.0,34.0,5.0671,8.0,8.0,0.0,0.0,0.0,5.0
+hoja,ancho,,,,,,,,,diferencias_grandes,671.0,458.0,46.0,6.8554,18.0,17.0,0.0,0.0,0.0,14.0
+flor,largo,,,,,,,,,diferencias_grandes,361.0,179.0,14.0,3.8781,6.0,3.0,0.0,1.0,0.0,6.0
+flor,ancho,,,,,,,,,diferencias_grandes,361.0,179.0,24.0,6.6482,18.0,12.0,0.0,11.0,0.0,12.0

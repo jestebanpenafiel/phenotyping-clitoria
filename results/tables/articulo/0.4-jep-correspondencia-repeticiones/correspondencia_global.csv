@@ -1,0 +1,11 @@
+organo,rasgo,emparejamiento,n_acc,n_pares,r_dentro,perm_p2.5,perm_mediana,perm_p97.5,p_valor,permutaciones,semilla
+vaina,largo,etiqueta REP,135,671,0.188,-0.1027,-0.0003,0.1023,0.0015,2000,0
+vaina,largo,individuo del balanceado,135,658,0.1927,-0.101,-0.0015,0.105,0.001,2000,0
+vaina,ancho máximo,etiqueta REP,127,630,0.1951,-0.1064,-0.0003,0.0979,0.0005,2000,0
+vaina,ancho máximo,individuo del balanceado,127,617,0.2042,-0.0987,0.0003,0.1052,0.0005,2000,0
+hoja,largo,etiqueta REP,135,667,0.1727,-0.1083,0.0012,0.1144,0.0015,2000,0
+hoja,largo,individuo del balanceado,135,653,0.1593,-0.109,0.0002,0.1084,0.0035,2000,0
+hoja,ancho,etiqueta REP,135,667,0.0944,-0.1112,-0.0006,0.1133,0.051,2000,0
+hoja,ancho,individuo del balanceado,135,653,0.095,-0.1101,0.002,0.1167,0.0465,2000,0
+flor,largo,orden de captura,119,357,0.5212,-0.1681,0.0019,0.1785,0.0005,2000,0
+flor,ancho,orden de captura,119,357,0.5845,-0.175,-0.0051,0.1942,0.0005,2000,0
