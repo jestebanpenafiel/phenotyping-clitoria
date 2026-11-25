@@ -17,6 +17,7 @@ Lo que todavía no sabemos, no hemos verificado o no hemos decidido. Cada pregun
 - **Por qué importa**: la imagen ordena las accesiones casi igual que el calibrador, pero mide sistemáticamente menos en el largo de hoja (`VA-28`) y de flor (`VA-44`), con una concordancia baja en flor (`VA-48`). Ese patrón apunta a una diferencia de definición, no a un error de medida. Sin saber la definición, la validación no se puede interpretar del todo.
 - **Respuesta parcial (2026-11-24)**: el calibrador midió la hoja **con peciolo**, la vaina **con pico** y la flor **con pedúnculo**.
 - **Lo que falta**: comprobar qué incluye la medida de imagen. Si en las fotos el peciolo o el pedúnculo quedaron cortados, o la máscara no los recoge, eso explicaría que la imagen mida menos en hoja y flor. Se comprueba revisando máscaras.
+- **Hoja (2026-11-24)**: la imagen recoge la lámina y parte del peciolo: frente al largo manual sin peciolo, el sesgo cambia de signo, y la diferencia entre imagen y calibrador se relaciona con la longitud del peciolo. Probablemente la segmentación pierde la parte más fina del peciolo; falta confirmarlo en las máscaras. En vaina, el calibrador mide el ancho máximo (P-23). Evidencia: notebook `0.3-jep-validacion-repetibilidad`, celdas 0.3-C17 y 0.3-C29.
 
 ### P-05 · ¿Dónde está la tabla de equivalencias RHS a CIELAB?
 - **Pregunta**: un registro dice que los valores CIELAB publicados de la carta RHS no bastaron y que se construyó una tabla propia con fotos del proyecto. No se ha localizado el archivo.
@@ -80,6 +81,13 @@ Lo que todavía no sabemos, no hemos verificado o no hemos decidido. Cada pregun
 - **Por qué importa**: el objetivo 3 los necesita como factor de contraste; los grupos R1 a R6 son genéticos (F-24).
 - **Cuándo**: al agrupar accesiones (etapa 4) o en el artículo para CIAT.
 - **Relacionada con**: F-24, F-25.
+- **Respuesta parcial (2026-11-24)**: la variedad de alas agrandadas (F-16) se puede definir solo por fenotipo: ancho de ala del calibrador mayor que el doble de la mediana de la colección, con un hueco natural entre las accesiones que lo cumplen (`VA-85`) y las demás. Es un primer morfotipo fenotípico; falta decidir si entra como factor de contraste en el objetivo 3 (F-25). Evidencia: `0.3-jep-validacion-repetibilidad`, celdas 0.3-C24 y 0.3-C25.
+
+### P-22 · ¿Puede la imagen contar los folíolos?
+- **Pregunta**: el conteo de folíolos de la imagen (`n_foliolos`) no concuerda con el del calibrador: subestima y apenas se correlaciona, probablemente porque los folíolos que se tocan se unen en la máscara.
+- **Por qué importa**: el número de folíolos es un descriptor de la colección que hoy no se obtiene de la imagen.
+- **Cómo se resuelve**: separar los folíolos en la máscara (por ejemplo, por su esqueleto o por distancia) o con un detector; queda para el artículo para CIAT.
+- **Evidencia**: notebook `0.3-jep-validacion-repetibilidad`, celda 0.3-C17.
 
 ---
 
@@ -99,6 +107,12 @@ Lo que todavía no sabemos, no hemos verificado o no hemos decidido. Cada pregun
 ---
 
 ## Resueltas
+
+### P-23 · ¿Qué midió el calibrador como ancho de vaina? — resuelta 2026-11-24
+- **Hallazgo**: varias accesiones de la serie CIAT32164 a CIAT32211 tienen un ancho de vaina del calibrador muy por debajo del que muestran sus fotos.
+- **Respuesta**: una medida independiente del ancho (color verde de la vaina, con la escala del cuadro de 2 cm) coincide con el calibrador en el resto de la colección, pero en las accesiones de `exclusiones_calibrador.csv` (`VA-86`) el calibrador registra aproximadamente la mitad del ancho real en dos o más repeticiones, probablemente el grosor de la vaina. El problema es de esas accesiones, no de todo el surco 16. El calibrador de hoja y vaina se registró en milímetros enteros. La limpieza de F-11 no lo detectó porque cada valor, por separado, es plausible.
+- **Consecuencias**: F-32. El calibrador mide el ancho máximo de la vaina. La repetibilidad del calibrador en el ancho de vaina estaba inflada por este lote; sin él, imagen y calibrador son comparables (`ancho_vaina_escenarios.csv`).
+- **Evidencia**: notebook `0.3-jep-validacion-repetibilidad`, celdas 0.3-C23 a 0.3-C31; tablas `ancho_independiente_vainas.csv`, `exclusiones_calibrador.csv` y `ancho_vaina_escenarios.csv`.
 
 ### P-03 · ¿Dónde se fusionan las tomas repetidas de flor? — resuelta 2026-11-24
 - **Respuesta**: en `notebooks/09_correcciones_y_balance.ipynb`, celda 15 ("CELDA L — Balance definitivo"), que define las reglas y las decisiones por accesión (`DECISIONES`). La celda 14 genera las fichas de decisión. Según su mensaje final, la celda 30 guarda `individuos_flor.csv` y `balanceado_flor.csv`, y la celda 31 les añade los coeficientes de Fourier anclados (F-07).

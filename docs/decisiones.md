@@ -257,3 +257,14 @@ Cada decisión que cambia cómo se miden, procesan, interpretan o guardan los da
 - **Motivo**: el signo de los coeficientes b y c de flor depende de la colocación de la flor, no de la accesión (precisión de F-07); la amplitud elimina ese artefacto.
 - **Evidencia**: notebook `0.3-jep-validacion-repetibilidad`, celdas 0.3-C06, 0.3-C08, 0.3-C10 y 0.3-C11.
 - **Estado**: vigente.
+### F-32 · Validaciones principales del ancho de flor y del ancho de vaina
+- **Fecha**: 2026-11-24
+- **Decisión**:
+  1. **Ancho de flor**: la validación principal excluye, además de las accesiones de F-30, las de la variedad de alas agrandadas (ancho de ala del calibrador mayor que el doble de la mediana de la colección, `VA-85`), porque en ellas la imagen mide la silueta con las alas abiertas y el calibrador un ancho cercano al del estandarte. Principal: `VA-87` a `VA-98`; sensibilidad con todas: `VA-49` a `VA-56` y `VA-81` a `VA-84`.
+  2. **Ancho de vaina**: la medida principal de la imagen es el ancho máximo y la secundaria el ancho medio. La validación principal excluye las accesiones de `results/tables/articulo/0.3-jep-validacion-repetibilidad/exclusiones_calibrador.csv` (`VA-86`), en las que el calibrador registra menos del 70 % del ancho medido de forma independiente en dos o más de cinco repeticiones. Principal: `VA-99` a `VA-110`; secundaria: `VA-111` a `VA-122`; sensibilidad con todas: `VA-09` a `VA-24` y `VA-61` a `VA-68`. La comparación de repetibilidad entre imagen y calibrador en el ancho de vaina usa el mismo criterio (`ancho_vaina_escenarios.csv`).
+  3. Se declara que el calibrador de hoja y vaina se registró en milímetros enteros.
+  4. Estas accesiones solo salen del acuerdo con el calibrador: siguen en la repetibilidad de la imagen y en el objetivo 3. Las de alas agrandadas se marcan en las figuras.
+- **Motivo**: los dos criterios son independientes de la imagen que se valida (el ancho de ala del calibrador, con un hueco natural, y una medida independiente del ancho de vaina); sin ellos, la validación mezclaría rasgos definidos de otra forma y un error de captura demostrado.
+- **Precisa**: F-13, F-30.
+- **Evidencia**: notebook `0.3-jep-validacion-repetibilidad`, celdas 0.3-C22 a 0.3-C31; P-23.
+- **Estado**: vigente.
