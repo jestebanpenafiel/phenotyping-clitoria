@@ -268,3 +268,10 @@ Cada decisión que cambia cómo se miden, procesan, interpretan o guardan los da
 - **Precisa**: F-13, F-30.
 - **Evidencia**: notebook `0.3-jep-validacion-repetibilidad`, celdas 0.3-C22 a 0.3-C31; P-23.
 - **Estado**: vigente.
+### F-33 · Partición de las flores para la segmentación
+- **Fecha**: 2026-11-25
+- **Decisión**: el conjunto de prueba tiene 25 accesiones elegibles (3 flores en el balanceado y calibrador válido), repartidas por día de fotografía en proporción a la colección y, dentro de cada día, por grupo de color dominante (F-10), con un mínimo de dos accesiones blancas o crema por bloque de normalización del color y una accesión de la variedad de alas agrandadas forzada por bloque. De cada accesión de prueba se anotan a mano 2 flores elegidas al azar, en la primera foto de cada individuo; 10 flores (6 de febrero y 4 de marzo, con al menos una blanca o crema por bloque) las anotan las dos personas. La validación tiene 20 accesiones que no son de prueba, por día y por grupo de color, con un mínimo de dos blancas o crema; el resto es entrenamiento. Semilla 2026 (validación, 2027). Las accesiones de prueba se alternan entre las dos personas anotadoras, ordenadas por bloque y grupo de color.
+- **Motivo**: la tarea de los modelos es segmentar la flor, no identificar accesiones; separar por accesión evita evaluarlos sobre flores de accesiones vistas en el entrenamiento, que comparten color, forma, tamaño y sesión de fotografía (F-27). La estratificación asegura los casos difíciles (flores blancas, alas agrandadas) en prueba y en validación.
+- **Evidencia**: `results/tables/articulo/1.0-jep-particion-accesion/particion_accesiones.csv` y `flores_prueba.csv`; notebook `1.0-jep-particion-accesion`, celdas 1.0-C01 a 1.0-C04 (1.0-C04 comprueba que la partición se reproduce desde el código).
+- **Aplica**: F-27, F-30, F-32.
+- **Estado**: vigente.

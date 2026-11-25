@@ -1,0 +1,127 @@
+accesion,n_individuos,dia,bloque_color,grupo_color,polimorfica,alas_agrandadas,valida_calibrador,conjunto,semilla,decision
+CIAT17364,3,2026-02-23,fondo,purpura oscura,False,True,True,validacion,2027,F-33
+CIAT17365,3,2026-02-23,fondo,purpura oscura,False,False,True,validacion,2027,F-33
+CIAT17768,3,2026-02-24,fondo,purpura oscura,False,False,True,entrenamiento,2026,F-33
+CIAT18445,3,2026-02-24,fondo,purpura oscura,True,False,True,entrenamiento,2026,F-33
+CIAT18446,3,2026-02-24,fondo,purpura oscura,False,False,True,prueba,2026,F-33
+CIAT18447,3,2026-02-24,fondo,purpura oscura,False,False,True,validacion,2027,F-33
+CIAT19092,3,2026-02-24,fondo,purpura oscura,False,True,True,entrenamiento,2026,F-33
+CIAT19211,3,2026-02-24,fondo,purpura oscura,False,False,True,entrenamiento,2026,F-33
+CIAT19212,3,2026-02-24,fondo,blanca/crema,False,False,True,entrenamiento,2026,F-33
+CIAT19213,3,2026-02-24,fondo,blanca/crema,False,False,True,prueba,2026,F-33
+CIAT19221,3,2026-02-24,fondo,blanca/crema,False,False,True,entrenamiento,2026,F-33
+CIAT21698,1,2026-02-25,fondo,purpura oscura,False,False,True,entrenamiento,2026,F-33
+CIAT21699,3,2026-02-25,fondo,purpura oscura,True,False,True,entrenamiento,2026,F-33
+CIAT21700,3,2026-02-25,fondo,purpura oscura,False,False,True,entrenamiento,2026,F-33
+CIAT21702,3,2026-02-25,fondo,purpura oscura,False,False,True,entrenamiento,2026,F-33
+CIAT21703,3,2026-02-25,fondo,purpura oscura,False,False,True,validacion,2027,F-33
+CIAT21705,3,2026-02-25,fondo,blanca/crema,False,False,True,entrenamiento,2026,F-33
+CIAT21815,3,2026-02-25,fondo,purpura oscura,False,True,True,entrenamiento,2026,F-33
+CIAT22035,3,2026-02-25,fondo,purpura oscura,True,False,True,entrenamiento,2026,F-33
+CIAT22049,3,2026-02-25,fondo,blanca/crema,False,False,True,entrenamiento,2026,F-33
+CIAT22274,3,2026-02-25,fondo,purpura oscura,False,False,True,entrenamiento,2026,F-33
+CIAT22420,3,2026-02-25,fondo,purpura oscura,False,False,True,entrenamiento,2026,F-33
+CIAT22450,3,2026-02-25,fondo,purpura oscura,False,False,True,prueba,2026,F-33
+CIAT22498,3,2026-02-25,fondo,azul,True,False,True,validacion,2027,F-33
+CIAT22610,3,2026-02-25,fondo,purpura oscura,False,False,True,validacion,2027,F-33
+CIAT22611,3,2026-02-25,fondo,purpura oscura,True,False,True,entrenamiento,2026,F-33
+CIAT22612,3,2026-02-25,fondo,azul,True,False,True,entrenamiento,2026,F-33
+CIAT22613,3,2026-02-25,fondo,purpura oscura,False,False,True,prueba,2026,F-33
+CIAT22614,3,2026-02-25,fondo,blanca/crema,False,False,True,prueba,2026,F-33
+CIAT22615,3,2026-02-26,fondo,purpura oscura,False,False,True,entrenamiento,2026,F-33
+CIAT22616,3,2026-02-26,fondo,purpura oscura,False,False,True,entrenamiento,2026,F-33
+CIAT22617,3,2026-02-26,fondo,purpura oscura,True,False,True,validacion,2027,F-33
+CIAT22618,3,2026-02-26,fondo,blanca/crema,False,False,True,entrenamiento,2026,F-33
+CIAT22619,3,2026-02-26,fondo,purpura oscura,False,False,True,prueba,2026,F-33
+CIAT22620,3,2026-02-26,fondo,purpura oscura,False,False,True,entrenamiento,2026,F-33
+CIAT22621,3,2026-02-26,fondo,blanca/crema,False,False,True,entrenamiento,2026,F-33
+CIAT22622,3,2026-02-26,fondo,purpura oscura,False,False,True,validacion,2027,F-33
+CIAT22623,3,2026-02-26,fondo,purpura oscura,True,False,True,entrenamiento,2026,F-33
+CIAT22624,3,2026-02-26,fondo,blanca/crema,True,False,True,prueba,2026,F-33
+CIAT22625,3,2026-02-26,fondo,purpura oscura,False,False,True,entrenamiento,2026,F-33
+CIAT22626,3,2026-02-26,fondo,purpura oscura,False,False,True,entrenamiento,2026,F-33
+CIAT22627,3,2026-02-26,fondo,purpura oscura,True,False,True,entrenamiento,2026,F-33
+CIAT22628,3,2026-02-26,fondo,purpura oscura,False,False,True,validacion,2027,F-33
+CIAT22629,3,2026-02-26,fondo,purpura oscura,False,False,True,entrenamiento,2026,F-33
+CIAT32009,3,2026-02-26,fondo,purpura oscura,False,False,True,entrenamiento,2026,F-33
+CIAT32014,3,2026-02-26,fondo,blanca/crema,False,False,True,validacion,2027,F-33
+CIAT32029,3,2026-02-26,fondo,purpura oscura,False,True,True,prueba,2026,F-33
+CIAT32034,3,2026-02-26,fondo,purpura oscura,True,False,True,prueba,2026,F-33
+CIAT32154,3,2026-02-26,fondo,purpura oscura,True,False,True,entrenamiento,2026,F-33
+CIAT32155,3,2026-02-26,fondo,purpura oscura,False,False,True,entrenamiento,2026,F-33
+CIAT32156,3,2026-02-26,fondo,purpura oscura,True,False,True,prueba,2026,F-33
+CIAT32157,3,2026-02-26,fondo,purpura oscura,False,False,True,entrenamiento,2026,F-33
+CIAT32158,3,2026-02-26,fondo,purpura oscura,False,False,True,entrenamiento,2026,F-33
+CIAT32159,3,2026-02-26,fondo,purpura oscura,False,False,True,entrenamiento,2026,F-33
+CIAT32160,3,2026-03-17,carta,purpura oscura,True,False,True,validacion,2027,F-33
+CIAT32161,3,2026-03-17,carta,purpura oscura,False,True,True,prueba,2026,F-33
+CIAT32162,3,2026-03-17,carta,purpura oscura,False,False,True,prueba,2026,F-33
+CIAT32163,3,2026-03-17,carta,purpura oscura,False,False,True,entrenamiento,2026,F-33
+CIAT32164,3,2026-03-17,carta,purpura oscura,False,False,True,entrenamiento,2026,F-33
+CIAT32165,3,2026-03-17,carta,purpura oscura,False,False,True,entrenamiento,2026,F-33
+CIAT32166,3,2026-03-17,carta,purpura oscura,False,False,True,validacion,2027,F-33
+CIAT32167,3,2026-03-17,carta,purpura oscura,False,False,True,entrenamiento,2026,F-33
+CIAT32168,3,2026-03-17,carta,purpura oscura,False,False,True,entrenamiento,2026,F-33
+CIAT32169,3,2026-03-17,carta,purpura oscura,False,False,True,entrenamiento,2026,F-33
+CIAT32170,3,2026-03-17,carta,purpura oscura,False,False,True,entrenamiento,2026,F-33
+CIAT32171,3,2026-03-17,carta,purpura oscura,False,False,True,prueba,2026,F-33
+CIAT32172,3,2026-03-17,carta,azul,True,False,True,entrenamiento,2026,F-33
+CIAT32173,3,2026-03-18,carta,purpura oscura,False,False,True,entrenamiento,2026,F-33
+CIAT32174,3,2026-03-18,carta,purpura oscura,False,False,True,entrenamiento,2026,F-33
+CIAT32175,3,2026-03-18,carta,purpura oscura,False,False,True,prueba,2026,F-33
+CIAT32176,3,2026-03-18,carta,purpura oscura,False,False,True,entrenamiento,2026,F-33
+CIAT32177,3,2026-03-18,carta,purpura oscura,False,False,True,entrenamiento,2026,F-33
+CIAT32178,3,2026-03-18,carta,blanca/crema,False,False,True,validacion,2027,F-33
+CIAT32179,3,2026-03-18,carta,blanca/crema,False,False,True,prueba,2026,F-33
+CIAT32180,3,2026-03-18,carta,blanca/crema,False,False,True,entrenamiento,2026,F-33
+CIAT32181,3,2026-03-18,carta,azul,True,False,True,entrenamiento,2026,F-33
+CIAT32182,3,2026-03-18,carta,purpura oscura,False,False,True,entrenamiento,2026,F-33
+CIAT32183,3,2026-03-18,carta,purpura oscura,True,False,True,entrenamiento,2026,F-33
+CIAT32184,3,2026-03-18,carta,purpura oscura,True,False,True,entrenamiento,2026,F-33
+CIAT32185,3,2026-03-18,carta,purpura oscura,False,False,True,validacion,2027,F-33
+CIAT32186,3,2026-03-18,carta,purpura oscura,False,False,True,entrenamiento,2026,F-33
+CIAT32187,3,2026-03-18,carta,blanca/crema,False,False,True,prueba,2026,F-33
+CIAT32188,3,2026-03-18,carta,purpura oscura,False,False,True,entrenamiento,2026,F-33
+CIAT32189,3,2026-03-18,carta,purpura oscura,True,False,True,prueba,2026,F-33
+CIAT32190,3,2026-03-18,carta,purpura oscura,True,False,True,validacion,2027,F-33
+CIAT32191,2,2026-03-18,carta,purpura oscura,False,False,True,entrenamiento,2026,F-33
+CIAT32192,3,2026-03-18,carta,purpura oscura,True,False,True,entrenamiento,2026,F-33
+CIAT32193,3,2026-03-18,carta,azul,False,False,True,entrenamiento,2026,F-33
+CIAT32194,3,2026-03-18,carta,purpura oscura,False,False,True,entrenamiento,2026,F-33
+CIAT32195,3,2026-03-18,carta,blanca/crema,False,False,True,entrenamiento,2026,F-33
+CIAT32196,3,2026-03-18,carta,blanca/crema,False,False,True,entrenamiento,2026,F-33
+CIAT32197,3,2026-03-18,carta,blanca/crema,False,False,False,entrenamiento,2026,F-33
+CIAT32198,3,2026-03-18,carta,purpura oscura,True,False,True,prueba,2026,F-33
+CIAT32199,3,2026-03-18,carta,purpura oscura,False,False,True,entrenamiento,2026,F-33
+CIAT32200,3,2026-03-18,carta,purpura oscura,False,True,True,validacion,2027,F-33
+CIAT32202,3,2026-03-18,carta,azul,True,False,True,validacion,2027,F-33
+CIAT32203,3,2026-03-18,carta,purpura oscura,False,False,True,entrenamiento,2026,F-33
+CIAT32204,3,2026-03-18,carta,purpura oscura,False,False,True,entrenamiento,2026,F-33
+CIAT32205,3,2026-03-18,carta,purpura oscura,False,False,True,prueba,2026,F-33
+CIAT32206,3,2026-03-18,carta,purpura oscura,False,False,True,entrenamiento,2026,F-33
+CIAT32207,3,2026-03-18,carta,purpura oscura,False,False,True,validacion,2027,F-33
+CIAT32208,3,2026-03-18,carta,purpura oscura,True,False,False,entrenamiento,2026,F-33
+CIAT32209,3,2026-03-18,carta,azul,True,False,True,entrenamiento,2026,F-33
+CIAT32211,3,2026-03-18,carta,purpura oscura,False,False,True,prueba,2026,F-33
+CIAT32212,3,2026-03-18,carta,purpura oscura,False,False,True,entrenamiento,2026,F-33
+CIAT32213,3,2026-03-18,carta,azul,False,False,True,prueba,2026,F-33
+CIAT4846,3,2026-02-23,fondo,purpura oscura,False,False,True,entrenamiento,2026,F-33
+CIAT712,3,2026-02-23,fondo,azul,False,False,True,prueba,2026,F-33
+CIAT7469,3,2026-02-23,fondo,purpura oscura,False,False,True,entrenamiento,2026,F-33
+CIAT768,3,2026-02-23,fondo,purpura oscura,False,False,True,entrenamiento,2026,F-33
+CIAT772,3,2026-02-23,fondo,purpura oscura,False,False,True,prueba,2026,F-33
+CIAT7757,3,2026-02-23,fondo,purpura oscura,False,False,True,validacion,2027,F-33
+CIAT7759,3,2026-02-23,fondo,purpura oscura,False,False,True,prueba,2026,F-33
+CIAT7883,3,2026-02-23,fondo,purpura oscura,False,False,True,entrenamiento,2026,F-33
+CIAT9134,3,2026-02-23,fondo,purpura oscura,True,False,True,prueba,2026,F-33
+CIAT9135,3,2026-02-23,fondo,azul,False,False,True,entrenamiento,2026,F-33
+CIAT9136,3,2026-02-23,fondo,azul,False,False,True,validacion,2027,F-33
+CIAT931,3,2026-02-23,fondo,purpura oscura,False,False,True,entrenamiento,2026,F-33
+CIAT9336,3,2026-02-23,fondo,purpura oscura,False,False,True,entrenamiento,2026,F-33
+CIAT9343,3,2026-02-23,fondo,purpura oscura,False,False,True,entrenamiento,2026,F-33
+CIAT9432,3,2026-02-23,fondo,purpura oscura,False,False,True,entrenamiento,2026,F-33
+CIAT9433,3,2026-02-23,fondo,purpura oscura,False,False,True,entrenamiento,2026,F-33
+CIAT9434,3,2026-02-23,fondo,purpura oscura,False,False,True,entrenamiento,2026,F-33
+CIAT9466,3,2026-02-23,fondo,purpura oscura,True,False,True,entrenamiento,2026,F-33
+CIAT955,3,2026-02-23,fondo,blanca/crema,False,False,True,entrenamiento,2026,F-33
+CIAT956,3,2026-02-23,fondo,blanca/crema,False,False,True,entrenamiento,2026,F-33
