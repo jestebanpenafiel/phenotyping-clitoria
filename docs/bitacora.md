@@ -4,6 +4,15 @@ Registro cronológico del trabajo, una entrada por sesión, la más reciente arr
 
 ---
 
+## 2026-11-26 · Notebook 2.0: método clásico y entorno
+
+- **Entorno**: librerías de la U-Net, SAM y COCO instaladas; pesos de SAM ViT-B en `models/sam/`, excluidos de Git.
+- **Caché**: las 804 fotos decodificadas (`vis` y `lin` en la rejilla de trabajo); tiempo de decodificación por foto como costo común (F-39).
+- **Clásico**: máscaras de las 804 fotos regeneradas desde la caché, con tiempos de segmentación y de halo; reproducen las vigentes salvo diferencias por debajo del 1 % del área en las flores refinadas con GrabCut, que no es determinista (precisión de F-38).
+- **Tiempos**: por ahora, los de las ejecuciones completas con el equipo en uso (precisión de F-39).
+- **Anotación**: contorno de A exportado y validado (1.2-C01); partes en curso.
+- **Siguiente**: notebook 2.1, Random Forest por píxel.
+
 ## 2026-11-25 · Propuesta acordada y documentación
 
 - **Propuesta**: tres objetivos con alcance del curso extraído del producto para CIAT (F-42); referencia asistida (F-36); partición híbrida con validación cruzada y búsqueda de hiperparámetros (F-37); métodos: clásico, Random Forest, U-Net MobileNetV2 y SAM ViT-B (F-38); costo (F-39); color RHS (F-40); partes (F-41); estructura del repositorio (F-43).

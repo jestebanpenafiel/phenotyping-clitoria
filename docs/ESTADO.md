@@ -16,8 +16,8 @@ Caracterización por imagen de la colección de *Clitoria ternatea* del banco de
 | etapa | estado |
 |---|---|
 | 0 · Recapitulación | 0.1 a 0.4 cerrados (F-34); 0.5 por hacer |
-| 1 · Referencia | partición (F-33) y exportación hechas; anotación asistida por empezar (F-36) |
-| 2 · Segmentación | por hacer (F-37, F-38) |
+| 1 · Referencia | partición (F-33) y exportación hechas; anotación asistida en curso: contorno de A exportado y validado (F-36) |
+| 2 · Segmentación | 2.0 hecho: caché y máscaras del clásico de las 804 fotos; 2.1 a 2.5 por hacer (F-37, F-38) |
 | 3 · Descriptores | por hacer (F-34, F-35, F-40, F-41) |
 | 4 · Estructura | por hacer, versión ligera |
 | 5 · Datos y comunicación | por hacer (F-43) |
