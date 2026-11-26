@@ -36,3 +36,6 @@ borradores/
 
 # --- Versiones archivadas (su historia queda en Git; ver docs/archivo_manifiesto.csv)
 _archivo/
+
+# Pesos de modelos (SAM y otros); no se versionan (F-18)
+models/
