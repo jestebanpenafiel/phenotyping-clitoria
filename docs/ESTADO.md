@@ -18,7 +18,7 @@ Caracterización por imagen de la colección de *Clitoria ternatea* del banco de
 | 0 · Recapitulación | 0.1 a 0.4 cerrados (F-34); 0.5 por hacer |
 | 1 · Referencia | cerrada: partición (F-33), exportación, referencia del contorno (1.2) y de las partes (1.3) de las 50 flores de prueba (F-36, F-41) |
 | 2 · Segmentación | 2.0 a 2.4 hechos: máscaras de los cuatro métodos, evaluación frente a la referencia y costos (F-44); 2.5 por hacer (F-37, F-38, F-41) |
-| 3 · Descriptores | por hacer (F-34, F-35, F-40, F-41) |
+| 3 · Descriptores | 3.0 hecho: correspondencia revisada (358 pares principales) y descriptores de los cuatro métodos; 3.1 a 3.3 por hacer (F-34, F-35, F-40, F-41, F-45) |
 | 4 · Estructura | por hacer, versión ligera |
 | 5 · Datos y comunicación | por hacer (F-43) |
 

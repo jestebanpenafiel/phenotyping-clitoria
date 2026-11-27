@@ -1,0 +1,805 @@
+accesion,foto,t,flor,orden_en_flor,primera_foto_flor,rep,emparejamiento,decision_autor,individuo_F03,confianza_F34,cal_largo,cal_ancho,alas_agrandadas
+CIAT17364,IMG_9902.JPG,2026-02-23 15:41:41,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,46.14,27.02,True
+CIAT17364,IMG_9903.JPG,2026-02-23 15:41:54,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,46.14,27.02,True
+CIAT17364,IMG_9904.JPG,2026-02-23 15:42:05,1.0,3,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,46.14,27.02,True
+CIAT17364,IMG_9905.JPG,2026-02-23 15:42:29,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,60.54,32.03,True
+CIAT17364,IMG_9906.JPG,2026-02-23 15:42:34,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,60.54,32.03,True
+CIAT17364,IMG_9907.JPG,2026-02-23 15:43:05,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,56.54,29.25,True
+CIAT17364,IMG_9908.JPG,2026-02-23 15:43:08,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,56.54,29.25,True
+CIAT17364,IMG_9909.JPG,2026-02-23 15:43:11,3.0,3,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,56.54,29.25,True
+CIAT17365,IMG_9910.JPG,2026-02-23 15:52:17,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,64.33,37.97,False
+CIAT17365,IMG_9911.JPG,2026-02-23 15:53:33,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,61.87,30.3,False
+CIAT17365,IMG_9912.JPG,2026-02-23 15:53:36,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,61.87,30.3,False
+CIAT17365,IMG_9913.JPG,2026-02-23 15:54:34,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,63.26,42.65,False
+CIAT17365,IMG_9914.JPG,2026-02-23 15:54:40,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,63.26,42.65,False
+CIAT17365,IMG_9915.JPG,2026-02-23 15:54:43,3.0,3,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,63.26,42.65,False
+CIAT17768,IMG_9916.JPG,2026-02-24 08:44:52,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,56.75,34.24,False
+CIAT17768,IMG_9917.JPG,2026-02-24 08:44:57,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,56.75,34.24,False
+CIAT17768,IMG_9918.JPG,2026-02-24 08:48:34,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,57.1,35.59,False
+CIAT17768,IMG_9919.JPG,2026-02-24 08:48:38,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,57.1,35.59,False
+CIAT17768,IMG_9920.JPG,2026-02-24 08:51:16,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,66.05,38.47,False
+CIAT17768,IMG_9921.JPG,2026-02-24 08:51:21,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,66.05,38.47,False
+CIAT18445,IMG_9922.JPG,2026-02-24 09:10:21,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,55.93,33.78,False
+CIAT18445,IMG_9923.JPG,2026-02-24 09:10:26,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,55.93,33.78,False
+CIAT18445,IMG_9924.JPG,2026-02-24 09:10:47,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,56.41,32.31,False
+CIAT18445,IMG_9925.JPG,2026-02-24 09:10:51,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,56.41,32.31,False
+CIAT18445,IMG_9926.JPG,2026-02-24 09:11:19,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,53.19,32.74,False
+CIAT18445,IMG_9927.JPG,2026-02-24 09:11:22,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,53.19,32.74,False
+CIAT18445,IMG_9928.JPG,2026-02-24 09:11:25,3.0,3,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,53.19,32.74,False
+CIAT18446,IMG_9929.JPG,2026-02-24 09:21:58,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,59.54,32.86,False
+CIAT18446,IMG_9930.JPG,2026-02-24 09:22:04,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,59.54,32.86,False
+CIAT18446,IMG_9931.JPG,2026-02-24 09:22:09,1.0,3,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,59.54,32.86,False
+CIAT18446,IMG_9932.JPG,2026-02-24 09:24:42,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,54.7,34.8,False
+CIAT18446,IMG_9933.JPG,2026-02-24 09:24:45,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,54.7,34.8,False
+CIAT18446,IMG_9934.JPG,2026-02-24 09:25:46,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,56.39,34.02,False
+CIAT18446,IMG_9935.JPG,2026-02-24 09:25:50,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,56.39,34.02,False
+CIAT18447,IMG_9936.JPG,2026-02-24 09:33:45,1.0,1,True,1.0,supuesto_confirmatorio,confirmada,1.0,alta,62.18,34.13,False
+CIAT18447,IMG_9937.JPG,2026-02-24 09:33:48,1.0,2,False,1.0,supuesto_confirmatorio,confirmada,1.0,alta,62.18,34.13,False
+CIAT18447,IMG_9938.JPG,2026-02-24 09:36:22,2.0,1,True,2.0,supuesto_confirmatorio,confirmada,2.0,alta,60.33,35.69,False
+CIAT18447,IMG_9939.JPG,2026-02-24 09:36:30,2.0,2,False,2.0,supuesto_confirmatorio,confirmada,3.0,alta,60.33,35.69,False
+CIAT18447,IMG_9940.JPG,2026-02-24 09:36:34,2.0,3,False,2.0,supuesto_confirmatorio,confirmada,3.0,alta,60.33,35.69,False
+CIAT19092,IMG_9941.JPG,2026-02-24 09:40:59,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,59.37,29.44,True
+CIAT19092,IMG_9942.JPG,2026-02-24 09:41:04,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,59.37,29.44,True
+CIAT19092,IMG_9944.JPG,2026-02-24 09:44:44,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,56.43,29.78,True
+CIAT19092,IMG_9945.JPG,2026-02-24 09:44:53,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,56.43,29.78,True
+CIAT19092,IMG_9946.JPG,2026-02-24 09:46:29,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,55.49,23.8,True
+CIAT19092,IMG_9947.JPG,2026-02-24 09:46:33,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,55.49,23.8,True
+CIAT19092,IMG_9948.JPG,2026-02-24 09:46:39,3.0,3,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,55.49,23.8,True
+CIAT19211,IMG_9949.JPG,2026-02-24 09:50:35,1.0,1,True,1.0,protocolo,confirmada,1.0,media,58.32,33.91,False
+CIAT19211,IMG_9950.JPG,2026-02-24 09:50:39,1.0,2,False,1.0,protocolo,confirmada,1.0,media,58.32,33.91,False
+CIAT19211,IMG_9951.JPG,2026-02-24 09:52:42,2.0,1,True,2.0,protocolo,confirmada,2.0,media,54.4,29.62,False
+CIAT19211,IMG_9952.JPG,2026-02-24 09:52:45,2.0,2,False,2.0,protocolo,confirmada,2.0,media,54.4,29.62,False
+CIAT19211,IMG_9953.JPG,2026-02-24 09:52:50,2.0,3,False,2.0,protocolo,confirmada,2.0,media,54.4,29.62,False
+CIAT19211,IMG_9954.JPG,2026-02-24 09:56:59,3.0,1,True,3.0,protocolo,confirmada,3.0,media,48.06,24.31,False
+CIAT19211,IMG_9955.JPG,2026-02-24 09:57:15,3.0,2,False,3.0,protocolo,confirmada,3.0,media,48.06,24.31,False
+CIAT19211,IMG_9956.JPG,2026-02-24 09:57:24,3.0,3,False,3.0,protocolo,confirmada,3.0,media,48.06,24.31,False
+CIAT19212,IMG_9957.JPG,2026-02-24 10:00:00,1.0,1,True,1.0,protocolo,confirmada,1.0,alta,50.01,21.61,False
+CIAT19212,IMG_9958.JPG,2026-02-24 10:00:04,1.0,2,False,1.0,protocolo,confirmada,1.0,alta,50.01,21.61,False
+CIAT19212,IMG_9959.JPG,2026-02-24 10:00:07,1.0,3,False,1.0,protocolo,confirmada,1.0,alta,50.01,21.61,False
+CIAT19212,IMG_9960.JPG,2026-02-24 10:03:02,2.0,1,True,2.0,protocolo,confirmada,2.0,alta,49.06,23.26,False
+CIAT19212,IMG_9961.JPG,2026-02-24 10:03:07,2.0,2,False,2.0,protocolo,confirmada,2.0,alta,49.06,23.26,False
+CIAT19212,IMG_9962.JPG,2026-02-24 10:06:42,3.0,1,True,3.0,protocolo,confirmada,3.0,alta,51.73,24.28,False
+CIAT19212,IMG_9963.JPG,2026-02-24 10:06:45,3.0,2,False,3.0,protocolo,confirmada,3.0,alta,51.73,24.28,False
+CIAT19213,IMG_9972.JPG,2026-02-24 10:31:43,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,49.2,23.03,False
+CIAT19213,IMG_9973.JPG,2026-02-24 10:31:47,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,49.2,23.03,False
+CIAT19213,IMG_9974.JPG,2026-02-24 10:32:36,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,35.62,20.2,False
+CIAT19213,IMG_9975.JPG,2026-02-24 10:32:41,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,35.62,20.2,False
+CIAT19213,IMG_9976.JPG,2026-02-24 10:33:50,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,40.01,17.83,False
+CIAT19213,IMG_9977.JPG,2026-02-24 10:33:53,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,40.01,17.83,False
+CIAT19213,IMG_9978.JPG,2026-02-24 10:33:56,3.0,3,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,40.01,17.83,False
+CIAT19221,IMG_9964.JPG,2026-02-24 10:23:43,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,50.59,20.22,False
+CIAT19221,IMG_9965.JPG,2026-02-24 10:23:49,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,50.59,20.22,False
+CIAT19221,IMG_9966.JPG,2026-02-24 10:23:52,1.0,3,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,50.59,20.22,False
+CIAT19221,IMG_9967.JPG,2026-02-24 10:24:55,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,50.8,22.9,False
+CIAT19221,IMG_9968.JPG,2026-02-24 10:24:59,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,50.8,22.9,False
+CIAT19221,IMG_9969.JPG,2026-02-24 10:28:11,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,44.7,17.58,False
+CIAT19221,IMG_9970.JPG,2026-02-24 10:28:18,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,44.7,17.58,False
+CIAT19221,IMG_9971.JPG,2026-02-24 10:28:22,3.0,3,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,44.7,17.58,False
+CIAT21698,IMG_0059.JPG,2026-02-25 08:25:14,1.0,1,True,1.0,supuesto_confirmatorio,confirmada,1.0,,62.15,27.61,False
+CIAT21698,IMG_0060.JPG,2026-02-25 08:25:20,1.0,2,False,1.0,supuesto_confirmatorio,confirmada,1.0,,62.15,27.61,False
+CIAT21699,IMG_0061.JPG,2026-02-25 08:33:47,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,53.44,32.27,False
+CIAT21699,IMG_0062.JPG,2026-02-25 08:34:29,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,53.44,32.27,False
+CIAT21699,IMG_0063.JPG,2026-02-25 08:34:34,1.0,3,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,53.44,32.27,False
+CIAT21699,IMG_0064.JPG,2026-02-25 08:34:42,1.0,4,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,53.44,32.27,False
+CIAT21699,IMG_0065.JPG,2026-02-25 08:35:57,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,55.64,39.68,False
+CIAT21699,IMG_0066.JPG,2026-02-25 08:36:04,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,55.64,39.68,False
+CIAT21699,IMG_0067.JPG,2026-02-25 08:42:01,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,64.55,41.17,False
+CIAT21699,IMG_0068.JPG,2026-02-25 08:42:07,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,64.55,41.17,False
+CIAT21700,IMG_0069.JPG,2026-02-25 08:52:26,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,59.85,34.79,False
+CIAT21700,IMG_0070.JPG,2026-02-25 08:52:30,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,59.85,34.79,False
+CIAT21700,IMG_0071.JPG,2026-02-25 08:52:56,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,47.59,30.42,False
+CIAT21700,IMG_0072.JPG,2026-02-25 08:53:02,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,47.59,30.42,False
+CIAT21700,IMG_0073.JPG,2026-02-25 08:54:56,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,54.59,32.73,False
+CIAT21700,IMG_0074.JPG,2026-02-25 08:55:06,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,54.59,32.73,False
+CIAT21702,IMG_0075.JPG,2026-02-25 09:05:31,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,64.16,33.32,False
+CIAT21702,IMG_0076.JPG,2026-02-25 09:05:36,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,64.16,33.32,False
+CIAT21702,IMG_0077.JPG,2026-02-25 09:06:38,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,61.37,34.36,False
+CIAT21702,IMG_0078.JPG,2026-02-25 09:06:43,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,61.37,34.36,False
+CIAT21702,IMG_0079.JPG,2026-02-25 09:10:34,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,49.53,32.19,False
+CIAT21702,IMG_0080.JPG,2026-02-25 09:10:40,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,49.53,32.19,False
+CIAT21702,IMG_0081.JPG,2026-02-25 09:10:45,3.0,3,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,49.53,32.19,False
+CIAT21702,IMG_0082.JPG,2026-02-25 09:10:59,3.0,4,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,49.53,32.19,False
+CIAT21702,IMG_0083.JPG,2026-02-25 09:11:05,3.0,5,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,49.53,32.19,False
+CIAT21703,IMG_0084.JPG,2026-02-25 09:31:43,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,67.86,40.87,False
+CIAT21703,IMG_0085.JPG,2026-02-25 09:31:49,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,67.86,40.87,False
+CIAT21703,IMG_0086.JPG,2026-02-25 09:31:54,1.0,3,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,67.86,40.87,False
+CIAT21703,IMG_0087.JPG,2026-02-25 09:33:26,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,64.54,39.34,False
+CIAT21703,IMG_0088.JPG,2026-02-25 09:33:30,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,64.54,39.34,False
+CIAT21703,IMG_0089.JPG,2026-02-25 09:33:36,2.0,3,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,64.54,39.34,False
+CIAT21703,IMG_0090.JPG,2026-02-25 09:35:44,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,65.77,42.32,False
+CIAT21703,IMG_0091.JPG,2026-02-25 09:35:48,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,65.77,42.32,False
+CIAT21703,IMG_0092.JPG,2026-02-25 09:35:53,3.0,3,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,65.77,42.32,False
+CIAT21705,IMG_0093.JPG,2026-02-25 09:46:31,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,47.26,33.33,False
+CIAT21705,IMG_0094.JPG,2026-02-25 09:46:35,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,47.26,33.33,False
+CIAT21705,IMG_0095.JPG,2026-02-25 09:47:18,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,59.37,35.7,False
+CIAT21705,IMG_0096.JPG,2026-02-25 09:47:22,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,59.37,35.7,False
+CIAT21705,IMG_0097.JPG,2026-02-25 09:49:38,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,63.3,38.3,False
+CIAT21705,IMG_0098.JPG,2026-02-25 09:49:43,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,63.3,38.3,False
+CIAT21815,IMG_0099.JPG,2026-02-25 10:03:22,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,54.59,30.68,True
+CIAT21815,IMG_0100.JPG,2026-02-25 10:03:25,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,54.59,30.68,True
+CIAT21815,IMG_0101.JPG,2026-02-25 10:04:05,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,58.91,29.4,True
+CIAT21815,IMG_0102.JPG,2026-02-25 10:04:12,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,58.91,29.4,True
+CIAT21815,IMG_0103.JPG,2026-02-25 10:04:22,2.0,3,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,58.91,29.4,True
+CIAT21815,IMG_0104.JPG,2026-02-25 10:04:59,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,63.67,31.44,True
+CIAT21815,IMG_0105.JPG,2026-02-25 10:05:04,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,63.67,31.44,True
+CIAT22035,IMG_0106.JPG,2026-02-25 10:15:45,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,58.38,36.44,False
+CIAT22035,IMG_0107.JPG,2026-02-25 10:15:57,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,58.38,36.44,False
+CIAT22035,IMG_0108.JPG,2026-02-25 10:16:05,1.0,3,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,58.38,36.44,False
+CIAT22035,IMG_0109.JPG,2026-02-25 10:16:46,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,58.5,33.94,False
+CIAT22035,IMG_0110.JPG,2026-02-25 10:16:51,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,58.5,33.94,False
+CIAT22035,IMG_0111.JPG,2026-02-25 10:16:57,2.0,3,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,58.5,33.94,False
+CIAT22035,IMG_0112.JPG,2026-02-25 10:18:58,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,55.43,35.05,False
+CIAT22035,IMG_0113.JPG,2026-02-25 10:19:05,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,55.43,35.05,False
+CIAT22049,IMG_0114.JPG,2026-02-25 10:31:09,1.0,1,True,1.0,protocolo,confirmada,1.0,alta,55.1,35.49,False
+CIAT22049,IMG_0115.JPG,2026-02-25 10:31:16,1.0,2,False,1.0,protocolo,confirmada,1.0,alta,55.1,35.49,False
+CIAT22049,IMG_0116.JPG,2026-02-25 10:32:06,2.0,1,True,2.0,protocolo,confirmada,2.0,alta,60.2,32.94,False
+CIAT22049,IMG_0117.JPG,2026-02-25 10:32:11,2.0,2,False,2.0,protocolo,confirmada,2.0,alta,60.2,32.94,False
+CIAT22049,IMG_0118.JPG,2026-02-25 10:33:02,3.0,1,True,3.0,protocolo,confirmada,3.0,alta,63.59,34.3,False
+CIAT22049,IMG_0119.JPG,2026-02-25 10:33:20,3.0,2,False,3.0,protocolo,confirmada,3.0,alta,63.59,34.3,False
+CIAT22274,IMG_0120.JPG,2026-02-25 11:01:17,1.0,1,True,1.0,protocolo,confirmada,1.0,alta,55.23,29.49,False
+CIAT22274,IMG_0121.JPG,2026-02-25 11:01:24,1.0,2,False,1.0,protocolo,confirmada,1.0,alta,55.23,29.49,False
+CIAT22274,IMG_0122.JPG,2026-02-25 11:01:28,1.0,3,False,1.0,protocolo,confirmada,1.0,alta,55.23,29.49,False
+CIAT22274,IMG_0123.JPG,2026-02-25 11:01:54,2.0,1,True,2.0,protocolo,confirmada,2.0,alta,56.06,29.21,False
+CIAT22274,IMG_0124.JPG,2026-02-25 11:02:00,2.0,2,False,2.0,protocolo,confirmada,2.0,alta,56.06,29.21,False
+CIAT22274,IMG_0125.JPG,2026-02-25 11:02:05,2.0,3,False,2.0,protocolo,confirmada,2.0,alta,56.06,29.21,False
+CIAT22274,IMG_0126.JPG,2026-02-25 11:02:44,3.0,1,True,3.0,protocolo,confirmada,3.0,alta,55.68,28.93,False
+CIAT22274,IMG_0127.JPG,2026-02-25 11:02:53,3.0,2,False,3.0,protocolo,confirmada,3.0,alta,55.68,28.93,False
+CIAT22420,IMG_0128.JPG,2026-02-25 11:11:21,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,59.85,35.61,False
+CIAT22420,IMG_0129.JPG,2026-02-25 11:11:31,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,59.85,35.61,False
+CIAT22420,IMG_0130.JPG,2026-02-25 11:12:20,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,58.53,35.96,False
+CIAT22420,IMG_0131.JPG,2026-02-25 11:12:24,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,58.53,35.96,False
+CIAT22420,IMG_0132.JPG,2026-02-25 11:12:30,2.0,3,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,58.53,35.96,False
+CIAT22420,IMG_0133.JPG,2026-02-25 11:12:36,2.0,4,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,58.53,35.96,False
+CIAT22420,IMG_0134.JPG,2026-02-25 11:13:29,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,58.48,37.41,False
+CIAT22420,IMG_0135.JPG,2026-02-25 11:13:38,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,58.48,37.41,False
+CIAT22450,IMG_0136.JPG,2026-02-25 13:29:46,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,55.07,28.28,False
+CIAT22450,IMG_0137.JPG,2026-02-25 13:30:46,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,56.56,33.3,False
+CIAT22450,IMG_0138.JPG,2026-02-25 13:30:53,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,56.56,33.3,False
+CIAT22450,IMG_0139.JPG,2026-02-25 13:31:55,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,63.77,38.47,False
+CIAT22450,IMG_0140.JPG,2026-02-25 13:32:00,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,63.77,38.47,False
+CIAT22450,IMG_0141.JPG,2026-02-25 13:32:06,3.0,3,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,63.77,38.47,False
+CIAT22450,IMG_0142.JPG,2026-02-25 13:32:31,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,55.07,28.28,False
+CIAT22450,IMG_0143.JPG,2026-02-25 13:32:36,1.0,3,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,55.07,28.28,False
+CIAT22498,IMG_0144.JPG,2026-02-25 13:36:15,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,69.8,36.64,False
+CIAT22498,IMG_0145.JPG,2026-02-25 13:36:22,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,69.8,36.64,False
+CIAT22498,IMG_0146.JPG,2026-02-25 13:36:50,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,50.43,29.84,False
+CIAT22498,IMG_0147.JPG,2026-02-25 13:36:56,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,50.43,29.84,False
+CIAT22498,IMG_0148.JPG,2026-02-25 13:38:00,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,68.59,36.73,False
+CIAT22498,IMG_0149.JPG,2026-02-25 13:38:04,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,68.59,36.73,False
+CIAT22498,IMG_0150.JPG,2026-02-25 13:38:09,3.0,3,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,68.59,36.73,False
+CIAT22498,IMG_0151.JPG,2026-02-25 13:38:14,3.0,4,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,68.59,36.73,False
+CIAT22610,IMG_0152.JPG,2026-02-25 13:49:22,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,59.56,44.38,False
+CIAT22610,IMG_0153.JPG,2026-02-25 13:49:26,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,59.56,44.38,False
+CIAT22610,IMG_0154.JPG,2026-02-25 13:49:50,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,57.55,40.72,False
+CIAT22610,IMG_0155.JPG,2026-02-25 13:49:56,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,57.55,40.72,False
+CIAT22610,IMG_0156.JPG,2026-02-25 13:50:25,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,56.16,42.27,False
+CIAT22610,IMG_0157.JPG,2026-02-25 13:50:29,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,56.16,42.27,False
+CIAT22611,IMG_0158.JPG,2026-02-25 14:00:13,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,57.27,35.51,False
+CIAT22611,IMG_0159.JPG,2026-02-25 14:00:26,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,57.27,35.51,False
+CIAT22611,IMG_0160.JPG,2026-02-25 14:02:11,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,60.6,33.45,False
+CIAT22611,IMG_0161.JPG,2026-02-25 14:02:13,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,60.6,33.45,False
+CIAT22611,IMG_0162.JPG,2026-02-25 14:02:52,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,50.08,34.29,False
+CIAT22611,IMG_0163.JPG,2026-02-25 14:03:01,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,50.08,34.29,False
+CIAT22612,IMG_0164.JPG,2026-02-25 14:20:57,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,59.67,33.94,False
+CIAT22612,IMG_0165.JPG,2026-02-25 14:21:01,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,59.67,33.94,False
+CIAT22612,IMG_0166.JPG,2026-02-25 14:21:39,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,59.02,33.83,False
+CIAT22612,IMG_0167.JPG,2026-02-25 14:21:43,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,59.02,33.83,False
+CIAT22612,IMG_0168.JPG,2026-02-25 14:22:15,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,62.62,33.12,False
+CIAT22612,IMG_0169.JPG,2026-02-25 14:22:18,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,62.62,33.12,False
+CIAT22612,IMG_0170.JPG,2026-02-25 14:22:23,3.0,3,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,62.62,33.12,False
+CIAT22613,IMG_0171.JPG,2026-02-25 14:54:52,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,68.64,45.12,False
+CIAT22613,IMG_0172.JPG,2026-02-25 14:55:03,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,68.64,45.12,False
+CIAT22613,IMG_0173.JPG,2026-02-25 14:55:47,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,60.88,34.35,False
+CIAT22613,IMG_0174.JPG,2026-02-25 14:55:53,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,60.88,34.35,False
+CIAT22613,IMG_0175.JPG,2026-02-25 14:56:33,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,65.73,44.81,False
+CIAT22613,IMG_0176.JPG,2026-02-25 14:56:39,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,65.73,44.81,False
+CIAT22614,IMG_0177.JPG,2026-02-25 15:22:08,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,61.86,35.42,False
+CIAT22614,IMG_0178.JPG,2026-02-25 15:22:13,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,61.86,35.42,False
+CIAT22614,IMG_0179.JPG,2026-02-25 15:22:41,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,65.12,35.28,False
+CIAT22614,IMG_0180.JPG,2026-02-25 15:22:48,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,65.12,35.28,False
+CIAT22614,IMG_0181.JPG,2026-02-25 15:23:35,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,58.77,29.16,False
+CIAT22614,IMG_0182.JPG,2026-02-25 15:23:42,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,58.77,29.16,False
+CIAT22615,IMG_0184.JPG,2026-02-26 08:30:04,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,66.02,32.07,False
+CIAT22615,IMG_0185.JPG,2026-02-26 08:30:12,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,66.02,32.07,False
+CIAT22615,IMG_0186.JPG,2026-02-26 08:32:05,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,55.3,32.11,False
+CIAT22615,IMG_0187.JPG,2026-02-26 08:32:10,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,55.3,32.11,False
+CIAT22615,IMG_0188.JPG,2026-02-26 08:32:42,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,68.66,36.19,False
+CIAT22615,IMG_0189.JPG,2026-02-26 08:32:47,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,68.66,36.19,False
+CIAT22615,IMG_0190.JPG,2026-02-26 08:32:59,3.0,3,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,68.66,36.19,False
+CIAT22616,IMG_0191.JPG,2026-02-26 08:44:41,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,61.14,37.22,False
+CIAT22616,IMG_0192.JPG,2026-02-26 08:44:48,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,61.14,37.22,False
+CIAT22616,IMG_0193.JPG,2026-02-26 08:46:18,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,56.55,34.22,False
+CIAT22616,IMG_0194.JPG,2026-02-26 08:46:26,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,56.55,34.22,False
+CIAT22616,IMG_0195.JPG,2026-02-26 08:48:53,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,55.57,33.14,False
+CIAT22616,IMG_0196.JPG,2026-02-26 08:48:59,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,55.57,33.14,False
+CIAT22617,IMG_0197.JPG,2026-02-26 09:05:56,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,62.14,39.81,False
+CIAT22617,IMG_0198.JPG,2026-02-26 09:06:02,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,62.14,39.81,False
+CIAT22617,IMG_0199.JPG,2026-02-26 09:07:43,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,68.07,36.2,False
+CIAT22617,IMG_0200.JPG,2026-02-26 09:07:49,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,68.07,36.2,False
+CIAT22617,IMG_0201.JPG,2026-02-26 09:08:30,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,58.26,35.1,False
+CIAT22617,IMG_0202.JPG,2026-02-26 09:08:35,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,58.26,35.1,False
+CIAT22618,IMG_0215.JPG,2026-02-26 09:36:41,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,59.36,33.42,False
+CIAT22618,IMG_0216.JPG,2026-02-26 09:36:47,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,59.36,33.42,False
+CIAT22618,IMG_0217.JPG,2026-02-26 09:37:17,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,57.97,32.2,False
+CIAT22618,IMG_0218.JPG,2026-02-26 09:37:23,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,57.97,32.2,False
+CIAT22618,IMG_0219.JPG,2026-02-26 09:38:39,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,67.03,32.82,False
+CIAT22618,IMG_0220.JPG,2026-02-26 09:38:44,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,67.03,32.82,False
+CIAT22619,IMG_0203.JPG,2026-02-26 09:28:46,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,52.61,29.76,False
+CIAT22619,IMG_0204.JPG,2026-02-26 09:28:51,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,52.61,29.76,False
+CIAT22619,IMG_0205.JPG,2026-02-26 09:28:55,1.0,3,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,52.61,29.76,False
+CIAT22619,IMG_0206.JPG,2026-02-26 09:29:00,1.0,4,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,52.61,29.76,False
+CIAT22619,IMG_0207.JPG,2026-02-26 09:29:04,1.0,5,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,52.61,29.76,False
+CIAT22619,IMG_0208.JPG,2026-02-26 09:29:09,1.0,6,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,52.61,29.76,False
+CIAT22619,IMG_0209.JPG,2026-02-26 09:29:51,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,54.61,31.7,False
+CIAT22619,IMG_0210.JPG,2026-02-26 09:29:55,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,54.61,31.7,False
+CIAT22619,IMG_0211.JPG,2026-02-26 09:30:01,2.0,3,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,54.61,31.7,False
+CIAT22619,IMG_0212.JPG,2026-02-26 09:30:05,2.0,4,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,54.61,31.7,False
+CIAT22619,IMG_0213.JPG,2026-02-26 09:30:33,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,63.37,37.49,False
+CIAT22619,IMG_0214.JPG,2026-02-26 09:30:39,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,63.37,37.49,False
+CIAT22620,IMG_0222.JPG,2026-02-26 09:57:25,1.0,1,True,1.0,protocolo,confirmada,1.0,alta,62.81,35.69,False
+CIAT22620,IMG_0223.JPG,2026-02-26 09:57:33,1.0,2,False,1.0,protocolo,confirmada,1.0,alta,62.81,35.69,False
+CIAT22620,IMG_0224.JPG,2026-02-26 09:58:01,2.0,1,True,2.0,protocolo,confirmada,2.0,alta,65.23,35.91,False
+CIAT22620,IMG_0225.JPG,2026-02-26 09:58:06,2.0,2,False,2.0,protocolo,confirmada,2.0,alta,65.23,35.91,False
+CIAT22620,IMG_0226.JPG,2026-02-26 09:58:34,3.0,1,True,3.0,protocolo,confirmada,3.0,alta,59.39,35.28,False
+CIAT22620,IMG_0227.JPG,2026-02-26 09:58:41,3.0,2,False,3.0,protocolo,confirmada,3.0,alta,59.39,35.28,False
+CIAT22621,IMG_0228.JPG,2026-02-26 10:10:42,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,53.39,34.18,False
+CIAT22621,IMG_0229.JPG,2026-02-26 10:10:47,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,53.39,34.18,False
+CIAT22621,IMG_0230.JPG,2026-02-26 10:12:06,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,49.72,31.52,False
+CIAT22621,IMG_0231.JPG,2026-02-26 10:12:10,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,49.72,31.52,False
+CIAT22621,IMG_0232.JPG,2026-02-26 10:13:25,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,50.47,38.09,False
+CIAT22621,IMG_0233.JPG,2026-02-26 10:13:30,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,50.47,38.09,False
+CIAT22622,IMG_0234.JPG,2026-02-26 10:29:25,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,55.39,38.85,False
+CIAT22622,IMG_0235.JPG,2026-02-26 10:29:29,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,55.39,38.85,False
+CIAT22622,IMG_0236.JPG,2026-02-26 10:29:50,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,58.69,36.92,False
+CIAT22622,IMG_0237.JPG,2026-02-26 10:29:54,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,58.69,36.92,False
+CIAT22622,IMG_0238.JPG,2026-02-26 10:30:15,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,59.92,39.07,False
+CIAT22622,IMG_0239.JPG,2026-02-26 10:30:19,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,59.92,39.07,False
+CIAT22623,IMG_0240.JPG,2026-02-26 10:31:13,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,65.66,36.07,False
+CIAT22623,IMG_0241.JPG,2026-02-26 10:31:17,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,65.66,36.07,False
+CIAT22623,IMG_0242.JPG,2026-02-26 10:31:47,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,78.25,40.6,False
+CIAT22623,IMG_0243.JPG,2026-02-26 10:31:51,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,78.25,40.6,False
+CIAT22623,IMG_0244.JPG,2026-02-26 10:32:18,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,57.28,32.18,False
+CIAT22623,IMG_0246.JPG,2026-02-26 10:33:07,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,57.28,32.18,False
+CIAT22624,IMG_0269.JPG,2026-02-26 11:09:47,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,52.21,29.87,False
+CIAT22624,IMG_0272.JPG,2026-02-26 11:10:24,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,52.21,29.87,False
+CIAT22624,IMG_0273.JPG,2026-02-26 11:11:03,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,65.14,31.94,False
+CIAT22624,IMG_0274.JPG,2026-02-26 11:11:08,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,65.14,31.94,False
+CIAT22624,IMG_0276.JPG,2026-02-26 11:11:56,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,59.21,29.94,False
+CIAT22624,IMG_0278.JPG,2026-02-26 11:12:17,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,59.21,29.94,False
+CIAT22625,IMG_0263.JPG,2026-02-26 10:47:55,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,61.01,36.47,False
+CIAT22625,IMG_0264.JPG,2026-02-26 10:47:59,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,61.01,36.47,False
+CIAT22625,IMG_0265.JPG,2026-02-26 10:48:46,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,79.35,45.02,False
+CIAT22625,IMG_0266.JPG,2026-02-26 10:48:51,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,79.35,45.02,False
+CIAT22625,IMG_0267.JPG,2026-02-26 10:49:12,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,63.49,46.43,False
+CIAT22625,IMG_0268.JPG,2026-02-26 10:49:17,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,63.49,46.43,False
+CIAT22626,IMG_0279.JPG,2026-02-26 13:19:48,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,79.53,38.11,False
+CIAT22626,IMG_0280.JPG,2026-02-26 13:19:54,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,79.53,38.11,False
+CIAT22626,IMG_0281.JPG,2026-02-26 13:20:23,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,68.74,44.17,False
+CIAT22626,IMG_0282.JPG,2026-02-26 13:20:28,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,68.74,44.17,False
+CIAT22626,IMG_0283.JPG,2026-02-26 13:20:52,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,69.15,40.27,False
+CIAT22626,IMG_0284.JPG,2026-02-26 13:20:59,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,69.15,40.27,False
+CIAT22627,IMG_0285.JPG,2026-02-26 13:24:12,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,60.51,38.19,False
+CIAT22627,IMG_0286.JPG,2026-02-26 13:24:18,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,60.51,38.19,False
+CIAT22627,IMG_0287.JPG,2026-02-26 13:25:10,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,52.62,32.22,False
+CIAT22627,IMG_0288.JPG,2026-02-26 13:25:15,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,52.62,32.22,False
+CIAT22627,IMG_0289.JPG,2026-02-26 13:25:55,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,60.1,36.97,False
+CIAT22627,IMG_0290.JPG,2026-02-26 13:26:01,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,60.1,36.97,False
+CIAT22628,IMG_0297.JPG,2026-02-26 13:32:09,1.0,1,True,1.0,protocolo,confirmada,1.0,alta,68.84,40.65,False
+CIAT22628,IMG_0298.JPG,2026-02-26 13:32:14,1.0,2,False,1.0,protocolo,confirmada,1.0,alta,68.84,40.65,False
+CIAT22628,IMG_0299.JPG,2026-02-26 13:33:31,2.0,1,True,2.0,protocolo,confirmada,2.0,alta,59.7,32.02,False
+CIAT22628,IMG_0300.JPG,2026-02-26 13:33:35,2.0,2,False,2.0,protocolo,confirmada,2.0,alta,59.7,32.02,False
+CIAT22628,IMG_0301.JPG,2026-02-26 13:34:32,3.0,1,True,3.0,protocolo,confirmada,3.0,alta,58.37,32.22,False
+CIAT22628,IMG_0302.JPG,2026-02-26 13:34:37,3.0,2,False,3.0,protocolo,confirmada,3.0,alta,58.37,32.22,False
+CIAT22629,IMG_0291.JPG,2026-02-26 13:28:46,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,67.17,38.61,False
+CIAT22629,IMG_0292.JPG,2026-02-26 13:28:51,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,67.17,38.61,False
+CIAT22629,IMG_0293.JPG,2026-02-26 13:29:30,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,63.56,44.13,False
+CIAT22629,IMG_0294.JPG,2026-02-26 13:29:35,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,63.56,44.13,False
+CIAT22629,IMG_0295.JPG,2026-02-26 13:30:14,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,59.92,34.28,False
+CIAT22629,IMG_0296.JPG,2026-02-26 13:30:19,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,59.92,34.28,False
+CIAT32009,IMG_0303.JPG,2026-02-26 14:04:48,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,63.5,34.71,False
+CIAT32009,IMG_0304.JPG,2026-02-26 14:04:52,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,63.5,34.71,False
+CIAT32009,IMG_0305.JPG,2026-02-26 14:05:18,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,65.17,35.5,False
+CIAT32009,IMG_0306.JPG,2026-02-26 14:05:22,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,65.17,35.5,False
+CIAT32009,IMG_0307.JPG,2026-02-26 14:06:27,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,64.76,38.45,False
+CIAT32009,IMG_0308.JPG,2026-02-26 14:06:32,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,64.76,38.45,False
+CIAT32014,IMG_0321.JPG,2026-02-26 14:17:14,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,69.68,34.56,False
+CIAT32014,IMG_0322.JPG,2026-02-26 14:17:19,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,69.68,34.56,False
+CIAT32014,IMG_0323.JPG,2026-02-26 14:18:06,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,66.44,36.47,False
+CIAT32014,IMG_0324.JPG,2026-02-26 14:18:11,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,66.44,36.47,False
+CIAT32014,IMG_0325.JPG,2026-02-26 14:19:16,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,,34.81,False
+CIAT32014,IMG_0326.JPG,2026-02-26 14:19:20,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,,34.81,False
+CIAT32029,IMG_0315.JPG,2026-02-26 14:12:31,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,59.4,34.4,True
+CIAT32029,IMG_0316.JPG,2026-02-26 14:12:35,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,59.4,34.4,True
+CIAT32029,IMG_0317.JPG,2026-02-26 14:13:25,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,61.48,32.7,True
+CIAT32029,IMG_0318.JPG,2026-02-26 14:13:31,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,61.48,32.7,True
+CIAT32029,IMG_0319.JPG,2026-02-26 14:13:49,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,51.77,30.15,True
+CIAT32029,IMG_0320.JPG,2026-02-26 14:13:54,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,51.77,30.15,True
+CIAT32034,IMG_0309.JPG,2026-02-26 14:08:50,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,81.26,40.77,False
+CIAT32034,IMG_0310.JPG,2026-02-26 14:08:54,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,81.26,40.77,False
+CIAT32034,IMG_0311.JPG,2026-02-26 14:09:25,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,66.09,34.73,False
+CIAT32034,IMG_0312.JPG,2026-02-26 14:09:29,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,66.09,34.73,False
+CIAT32034,IMG_0313.JPG,2026-02-26 14:10:13,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,74.4,37.08,False
+CIAT32034,IMG_0314.JPG,2026-02-26 14:10:17,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,74.4,37.08,False
+CIAT32154,IMG_0327.JPG,2026-02-26 14:41:53,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,63.42,36.26,False
+CIAT32154,IMG_0328.JPG,2026-02-26 14:41:57,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,63.42,36.26,False
+CIAT32154,IMG_0330.JPG,2026-02-26 14:42:47,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,65.41,35.26,False
+CIAT32154,IMG_0331.JPG,2026-02-26 14:42:54,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,65.41,35.26,False
+CIAT32154,IMG_0332.JPG,2026-02-26 14:43:00,2.0,3,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,65.41,35.26,False
+CIAT32154,IMG_0333.JPG,2026-02-26 14:44:55,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,63.06,32.85,False
+CIAT32154,IMG_0334.JPG,2026-02-26 14:45:01,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,63.06,32.85,False
+CIAT32155,IMG_0335.JPG,2026-02-26 14:46:17,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,59.44,35.55,False
+CIAT32155,IMG_0336.JPG,2026-02-26 14:46:23,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,59.44,35.55,False
+CIAT32155,IMG_0337.JPG,2026-02-26 14:46:42,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,54.82,35.9,False
+CIAT32155,IMG_0338.JPG,2026-02-26 14:46:46,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,54.82,35.9,False
+CIAT32155,IMG_0339.JPG,2026-02-26 14:47:25,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,58.13,24.92,False
+CIAT32155,IMG_0340.JPG,2026-02-26 14:47:30,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,58.13,24.92,False
+CIAT32156,IMG_0341.JPG,2026-02-26 15:16:08,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,52.38,28.87,False
+CIAT32156,IMG_0342.JPG,2026-02-26 15:16:13,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,52.38,28.87,False
+CIAT32156,IMG_0343.JPG,2026-02-26 15:16:18,1.0,3,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,52.38,28.87,False
+CIAT32156,IMG_0344.JPG,2026-02-26 15:16:46,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,55.14,29.52,False
+CIAT32156,IMG_0345.JPG,2026-02-26 15:16:51,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,55.14,29.52,False
+CIAT32156,IMG_0346.JPG,2026-02-26 15:17:03,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,64.54,37.04,False
+CIAT32156,IMG_0347.JPG,2026-02-26 15:17:08,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,64.54,37.04,False
+CIAT32156,IMG_0348.JPG,2026-02-26 15:17:13,3.0,3,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,64.54,37.04,False
+CIAT32157,IMG_0349.JPG,2026-02-26 15:19:00,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,40.53,25.3,False
+CIAT32157,IMG_0350.JPG,2026-02-26 15:19:04,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,40.53,25.3,False
+CIAT32157,IMG_0351.JPG,2026-02-26 15:19:43,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,65.42,41.21,False
+CIAT32157,IMG_0352.JPG,2026-02-26 15:19:48,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,65.42,41.21,False
+CIAT32157,IMG_0353.JPG,2026-02-26 15:19:52,2.0,3,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,65.42,41.21,False
+CIAT32157,IMG_0354.JPG,2026-02-26 15:20:08,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,55.66,37.29,False
+CIAT32157,IMG_0355.JPG,2026-02-26 15:20:13,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,55.66,37.29,False
+CIAT32158,IMG_0356.JPG,2026-02-26 15:21:11,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,64.92,37.08,False
+CIAT32158,IMG_0357.JPG,2026-02-26 15:21:16,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,64.92,37.08,False
+CIAT32158,IMG_0358.JPG,2026-02-26 15:21:37,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,68.5,35.01,False
+CIAT32158,IMG_0359.JPG,2026-02-26 15:21:40,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,68.5,35.01,False
+CIAT32158,IMG_0360.JPG,2026-02-26 15:22:03,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,57.8,29.42,False
+CIAT32158,IMG_0361.JPG,2026-02-26 15:22:07,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,57.8,29.42,False
+CIAT32158,IMG_0362.JPG,2026-02-26 15:22:13,3.0,3,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,57.8,29.42,False
+CIAT32159,IMG_0363.JPG,2026-02-26 15:24:01,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,70.08,40.08,False
+CIAT32159,IMG_0364.JPG,2026-02-26 15:24:06,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,70.08,40.08,False
+CIAT32159,IMG_0365.JPG,2026-02-26 15:24:32,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,71.12,38.07,False
+CIAT32159,IMG_0366.JPG,2026-02-26 15:24:36,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,71.12,38.07,False
+CIAT32159,IMG_0367.JPG,2026-02-26 15:24:57,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,69.95,40.02,False
+CIAT32159,IMG_0368.JPG,2026-02-26 15:25:02,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,69.95,40.02,False
+CIAT32160,IMG_0454.JPG,2026-03-17 09:09:21,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,64.43,39.77,False
+CIAT32160,IMG_0455.JPG,2026-03-17 09:09:25,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,64.43,39.77,False
+CIAT32160,IMG_0456.JPG,2026-03-17 09:10:44,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,63.93,37.53,False
+CIAT32160,IMG_0457.JPG,2026-03-17 09:10:48,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,63.93,37.53,False
+CIAT32160,IMG_0458.JPG,2026-03-17 09:11:16,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,55.08,32.04,False
+CIAT32160,IMG_0459.JPG,2026-03-17 09:11:20,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,55.08,32.04,False
+CIAT32161,IMG_0460.JPG,2026-03-17 09:16:55,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,58.11,33.72,True
+CIAT32161,IMG_0461.JPG,2026-03-17 09:17:11,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,58.11,33.72,True
+CIAT32161,IMG_0462.JPG,2026-03-17 09:17:27,1.0,3,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,58.11,33.72,True
+CIAT32161,IMG_0463.JPG,2026-03-17 09:18:08,1.0,4,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,58.11,33.72,True
+CIAT32161,IMG_0464.JPG,2026-03-17 09:18:23,1.0,5,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,58.11,33.72,True
+CIAT32161,IMG_0465.JPG,2026-03-17 09:18:42,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,57.03,36.63,True
+CIAT32161,IMG_0466.JPG,2026-03-17 09:18:46,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,57.03,36.63,True
+CIAT32161,IMG_0467.JPG,2026-03-17 09:19:04,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,58.97,31.05,True
+CIAT32161,IMG_0468.JPG,2026-03-17 09:19:08,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,58.97,31.05,True
+CIAT32162,IMG_0469.JPG,2026-03-17 09:43:11,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,59.22,35.28,False
+CIAT32162,IMG_0470.JPG,2026-03-17 09:43:15,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,59.22,35.28,False
+CIAT32162,IMG_0471.JPG,2026-03-17 09:43:43,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,56.57,32.38,False
+CIAT32162,IMG_0472.JPG,2026-03-17 09:44:29,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,56.72,34.19,False
+CIAT32162,IMG_0473.JPG,2026-03-17 09:44:34,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,56.72,34.19,False
+CIAT32162,IMG_0474.JPG,2026-03-17 09:44:38,3.0,3,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,56.72,34.19,False
+CIAT32163,IMG_0475.JPG,2026-03-17 10:23:22,1.0,1,True,1.0,protocolo,confirmada,1.0,media,62.93,35.56,False
+CIAT32163,IMG_0476.JPG,2026-03-17 10:23:27,1.0,2,False,1.0,protocolo,confirmada,1.0,media,62.93,35.56,False
+CIAT32163,IMG_0477.JPG,2026-03-17 10:23:41,2.0,1,True,2.0,protocolo,confirmada,2.0,media,67.05,37.08,False
+CIAT32163,IMG_0478.JPG,2026-03-17 10:24:08,3.0,1,True,3.0,protocolo,confirmada,3.0,media,65.41,37.85,False
+CIAT32163,IMG_0479.JPG,2026-03-17 10:24:24,3.0,2,False,3.0,protocolo,confirmada,3.0,media,65.41,37.85,False
+CIAT32164,IMG_0480.JPG,2026-03-17 10:36:15,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,73.07,42.45,False
+CIAT32164,IMG_0481.JPG,2026-03-17 10:36:23,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,73.07,42.45,False
+CIAT32164,IMG_0482.JPG,2026-03-17 10:36:50,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,48.01,26.72,False
+CIAT32164,IMG_0483.JPG,2026-03-17 10:36:56,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,48.01,26.72,False
+CIAT32164,IMG_0484.JPG,2026-03-17 10:37:21,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,53.05,34.11,False
+CIAT32164,IMG_0485.JPG,2026-03-17 10:37:24,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,53.05,34.11,False
+CIAT32165,IMG_0486.JPG,2026-03-17 10:45:14,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,58.2,25.11,False
+CIAT32165,IMG_0487.JPG,2026-03-17 10:45:18,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,58.2,25.11,False
+CIAT32165,IMG_0488.JPG,2026-03-17 10:45:41,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,57.38,29.67,False
+CIAT32165,IMG_0489.JPG,2026-03-17 10:45:45,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,57.38,29.67,False
+CIAT32165,IMG_0490.JPG,2026-03-17 10:46:03,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,53.15,29.49,False
+CIAT32165,IMG_0491.JPG,2026-03-17 10:46:06,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,53.15,29.49,False
+CIAT32166,IMG_0492.JPG,2026-03-17 13:27:00,1.0,1,True,1.0,protocolo,confirmada,1.0,media,63.3,35.01,False
+CIAT32166,IMG_0493.JPG,2026-03-17 13:27:20,1.0,2,False,1.0,protocolo,confirmada,1.0,media,63.3,35.01,False
+CIAT32166,IMG_0494.JPG,2026-03-17 13:27:33,1.0,3,False,1.0,protocolo,confirmada,1.0,media,63.3,35.01,False
+CIAT32166,IMG_0495.JPG,2026-03-17 13:28:14,2.0,1,True,2.0,protocolo,confirmada,2.0,media,59.08,39.97,False
+CIAT32166,IMG_0496.JPG,2026-03-17 13:28:17,2.0,2,False,2.0,protocolo,confirmada,2.0,media,59.08,39.97,False
+CIAT32166,IMG_0497.JPG,2026-03-17 13:28:55,3.0,1,True,3.0,protocolo,confirmada,3.0,media,60.66,35.83,False
+CIAT32166,IMG_0498.JPG,2026-03-17 13:28:58,3.0,2,False,3.0,protocolo,confirmada,3.0,media,60.66,35.83,False
+CIAT32167,IMG_0499.JPG,2026-03-17 13:30:42,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,59.3,31.59,False
+CIAT32167,IMG_0500.JPG,2026-03-17 13:30:45,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,59.3,31.59,False
+CIAT32167,IMG_0501.JPG,2026-03-17 13:31:13,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,68.49,26.73,False
+CIAT32167,IMG_0502.JPG,2026-03-17 13:31:16,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,68.49,26.73,False
+CIAT32167,IMG_0503.JPG,2026-03-17 13:31:58,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,54.84,28.36,False
+CIAT32167,IMG_0504.JPG,2026-03-17 13:32:02,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,54.84,28.36,False
+CIAT32168,IMG_0505.JPG,2026-03-17 13:33:53,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,68.59,33.66,False
+CIAT32168,IMG_0506.JPG,2026-03-17 13:33:57,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,68.59,33.66,False
+CIAT32168,IMG_0507.JPG,2026-03-17 13:34:25,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,67.8,34.25,False
+CIAT32168,IMG_0508.JPG,2026-03-17 13:34:28,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,67.8,34.25,False
+CIAT32168,IMG_0509.JPG,2026-03-17 13:34:48,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,65.12,30.28,False
+CIAT32168,IMG_0510.JPG,2026-03-17 13:34:51,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,65.12,30.28,False
+CIAT32169,IMG_0511.JPG,2026-03-17 14:23:07,1.0,1,True,,sin_par,confirmada,1.0,media,,,False
+CIAT32169,IMG_0512.JPG,2026-03-17 14:23:10,1.0,2,False,,sin_par,confirmada,1.0,media,,,False
+CIAT32169,IMG_0513.JPG,2026-03-17 14:23:12,1.0,3,False,,sin_par,confirmada,1.0,media,,,False
+CIAT32169,IMG_0514.JPG,2026-03-17 14:23:35,2.0,1,True,,sin_par,confirmada,2.0,media,,,False
+CIAT32169,IMG_0515.JPG,2026-03-17 14:24:00,3.0,1,True,,sin_par,confirmada,3.0,media,,,False
+CIAT32169,IMG_0516.JPG,2026-03-17 14:25:00,4.0,1,True,,sin_par,confirmada,3.0,media,,,False
+CIAT32169,IMG_0517.JPG,2026-03-17 14:25:03,4.0,2,False,,sin_par,confirmada,3.0,media,,,False
+CIAT32170,IMG_0518.JPG,2026-03-17 14:26:01,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,63.52,40.62,False
+CIAT32170,IMG_0519.JPG,2026-03-17 14:26:05,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,63.52,40.62,False
+CIAT32170,IMG_0520.JPG,2026-03-17 14:26:38,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,67.68,39.91,False
+CIAT32170,IMG_0521.JPG,2026-03-17 14:26:41,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,67.68,39.91,False
+CIAT32170,IMG_0522.JPG,2026-03-17 14:28:56,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,67.0,38.1,False
+CIAT32170,IMG_0523.JPG,2026-03-17 14:28:59,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,67.0,38.1,False
+CIAT32171,IMG_0524.JPG,2026-03-17 14:30:34,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,52.39,24.53,False
+CIAT32171,IMG_0525.JPG,2026-03-17 14:31:06,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,59.47,32.9,False
+CIAT32171,IMG_0526.JPG,2026-03-17 14:31:09,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,59.47,32.9,False
+CIAT32171,IMG_0527.JPG,2026-03-17 14:32:11,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,59.76,33.69,False
+CIAT32171,IMG_0528.JPG,2026-03-17 14:32:14,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,59.76,33.69,False
+CIAT32172,IMG_0529.JPG,2026-03-17 14:58:59,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,57.27,30.24,False
+CIAT32172,IMG_0530.JPG,2026-03-17 14:59:03,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,57.27,30.24,False
+CIAT32172,IMG_0531.JPG,2026-03-17 15:00:47,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,77.75,50.62,False
+CIAT32172,IMG_0532.JPG,2026-03-17 15:00:50,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,77.75,50.62,False
+CIAT32172,IMG_0533.JPG,2026-03-17 15:02:19,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,59.08,28.18,False
+CIAT32172,IMG_0534.JPG,2026-03-17 15:02:22,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,59.08,28.18,False
+CIAT32173,IMG_0535.JPG,2026-03-18 08:39:01,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,63.63,40.17,False
+CIAT32173,IMG_0536.JPG,2026-03-18 08:39:40,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,67.77,44.76,False
+CIAT32173,IMG_0537.JPG,2026-03-18 08:39:41,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,67.77,44.76,False
+CIAT32173,IMG_0538.JPG,2026-03-18 08:39:58,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,67.94,,False
+CIAT32173,IMG_0539.JPG,2026-03-18 08:40:02,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,67.94,,False
+CIAT32174,IMG_0540.JPG,2026-03-18 08:42:05,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,61.45,31.55,False
+CIAT32174,IMG_0541.JPG,2026-03-18 08:42:09,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,61.45,31.55,False
+CIAT32174,IMG_0542.JPG,2026-03-18 08:42:27,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,60.3,38.13,False
+CIAT32174,IMG_0543.JPG,2026-03-18 08:42:47,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,52.3,30.69,False
+CIAT32174,IMG_0544.JPG,2026-03-18 08:42:51,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,52.3,30.69,False
+CIAT32175,IMG_0545.JPG,2026-03-18 08:43:47,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,54.03,27.5,False
+CIAT32175,IMG_0546.JPG,2026-03-18 08:43:51,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,54.03,27.5,False
+CIAT32175,IMG_0547.JPG,2026-03-18 08:44:09,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,54.7,29.61,False
+CIAT32175,IMG_0548.JPG,2026-03-18 08:44:28,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,52.25,32.58,False
+CIAT32175,IMG_0549.JPG,2026-03-18 08:44:33,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,52.25,32.58,False
+CIAT32176,IMG_0550.JPG,2026-03-18 09:12:31,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,58.32,35.58,False
+CIAT32176,IMG_0551.JPG,2026-03-18 09:12:47,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,68.6,40.62,False
+CIAT32176,IMG_0552.JPG,2026-03-18 09:13:07,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,54.36,28.77,False
+CIAT32177,IMG_0558.JPG,2026-03-18 09:15:32,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,64.71,34.3,False
+CIAT32177,IMG_0559.JPG,2026-03-18 09:15:57,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,58.58,33.08,False
+CIAT32177,IMG_0560.JPG,2026-03-18 09:16:01,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,58.58,33.08,False
+CIAT32177,IMG_0561.JPG,2026-03-18 09:16:47,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,63.72,32.83,False
+CIAT32177,IMG_0562.JPG,2026-03-18 09:16:50,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,63.72,32.83,False
+CIAT32177,IMG_0563.JPG,2026-03-18 09:16:57,3.0,3,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,63.72,32.83,False
+CIAT32178,IMG_0553.JPG,2026-03-18 09:13:56,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,65.7,41.12,False
+CIAT32178,IMG_0554.JPG,2026-03-18 09:14:00,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,65.7,41.12,False
+CIAT32178,IMG_0555.JPG,2026-03-18 09:14:08,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,62.38,38.62,False
+CIAT32178,IMG_0556.JPG,2026-03-18 09:14:19,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,63.16,43.97,False
+CIAT32178,IMG_0557.JPG,2026-03-18 09:14:22,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,63.16,43.97,False
+CIAT32179,IMG_0564.JPG,2026-03-18 09:38:50,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,68.04,39.97,False
+CIAT32179,IMG_0565.JPG,2026-03-18 09:39:05,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,53.86,39.42,False
+CIAT32179,IMG_0566.JPG,2026-03-18 09:39:09,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,53.86,39.42,False
+CIAT32179,IMG_0567.JPG,2026-03-18 09:39:23,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,52.37,36.74,False
+CIAT32179,IMG_0568.JPG,2026-03-18 09:39:26,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,52.37,36.74,False
+CIAT32180,IMG_0569.JPG,2026-03-18 09:40:15,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,63.67,34.97,False
+CIAT32180,IMG_0570.JPG,2026-03-18 09:40:18,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,63.67,34.97,False
+CIAT32180,IMG_0571.JPG,2026-03-18 09:40:31,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,63.33,40.66,False
+CIAT32180,IMG_0572.JPG,2026-03-18 09:41:03,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,67.67,34.82,False
+CIAT32180,IMG_0573.JPG,2026-03-18 09:41:06,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,67.67,34.82,False
+CIAT32181,IMG_0580.JPG,2026-03-18 10:02:57,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,62.34,36.3,False
+CIAT32181,IMG_0581.JPG,2026-03-18 10:03:23,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,62.84,35.79,False
+CIAT32181,IMG_0582.JPG,2026-03-18 10:03:25,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,62.84,35.79,False
+CIAT32181,IMG_0583.JPG,2026-03-18 10:03:43,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,59.7,38.27,False
+CIAT32181,IMG_0584.JPG,2026-03-18 10:03:46,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,59.7,38.27,False
+CIAT32182,IMG_0585.JPG,2026-03-18 10:09:45,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,62.83,36.78,False
+CIAT32182,IMG_0586.JPG,2026-03-18 10:09:48,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,62.83,36.78,False
+CIAT32182,IMG_0587.JPG,2026-03-18 10:10:08,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,56.78,34.75,False
+CIAT32182,IMG_0588.JPG,2026-03-18 10:10:11,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,56.78,34.75,False
+CIAT32182,IMG_0589.JPG,2026-03-18 10:10:34,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,59.93,35.79,False
+CIAT32182,IMG_0590.JPG,2026-03-18 10:10:36,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,59.93,35.79,False
+CIAT32183,IMG_0574.JPG,2026-03-18 09:47:30,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,63.31,35.03,False
+CIAT32183,IMG_0575.JPG,2026-03-18 09:47:33,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,63.31,35.03,False
+CIAT32183,IMG_0576.JPG,2026-03-18 09:48:40,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,54.12,28.8,False
+CIAT32183,IMG_0577.JPG,2026-03-18 09:48:43,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,54.12,28.8,False
+CIAT32183,IMG_0578.JPG,2026-03-18 09:48:58,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,63.23,35.82,False
+CIAT32183,IMG_0579.JPG,2026-03-18 09:49:01,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,63.23,35.82,False
+CIAT32184,IMG_0597.JPG,2026-03-18 10:25:17,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,61.45,35.42,False
+CIAT32184,IMG_0598.JPG,2026-03-18 10:25:20,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,61.45,35.42,False
+CIAT32184,IMG_0599.JPG,2026-03-18 10:25:44,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,56.66,33.25,False
+CIAT32184,IMG_0600.JPG,2026-03-18 10:25:47,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,56.66,33.25,False
+CIAT32184,IMG_0601.JPG,2026-03-18 10:26:07,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,63.95,38.29,False
+CIAT32184,IMG_0602.JPG,2026-03-18 10:26:10,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,63.95,38.29,False
+CIAT32185,IMG_0591.JPG,2026-03-18 10:23:30,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,61.11,28.03,False
+CIAT32185,IMG_0592.JPG,2026-03-18 10:23:33,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,61.11,28.03,False
+CIAT32185,IMG_0593.JPG,2026-03-18 10:23:47,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,65.01,37.18,False
+CIAT32185,IMG_0594.JPG,2026-03-18 10:23:50,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,65.01,37.18,False
+CIAT32185,IMG_0595.JPG,2026-03-18 10:24:34,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,60.41,29.13,False
+CIAT32185,IMG_0596.JPG,2026-03-18 10:24:37,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,60.41,29.13,False
+CIAT32186,IMG_0604.JPG,2026-03-18 13:14:08,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,58.53,31.51,False
+CIAT32186,IMG_0605.JPG,2026-03-18 13:14:12,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,58.53,31.51,False
+CIAT32186,IMG_0606.JPG,2026-03-18 13:14:14,1.0,3,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,58.53,31.51,False
+CIAT32186,IMG_0607.JPG,2026-03-18 13:14:45,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,55.75,31.64,False
+CIAT32186,IMG_0608.JPG,2026-03-18 13:15:23,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,60.31,34.12,False
+CIAT32186,IMG_0609.JPG,2026-03-18 13:15:26,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,60.31,34.12,False
+CIAT32187,IMG_0610.JPG,2026-03-18 13:19:45,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,73.43,43.83,False
+CIAT32187,IMG_0611.JPG,2026-03-18 13:19:48,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,73.43,43.83,False
+CIAT32187,IMG_0612.JPG,2026-03-18 13:20:13,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,61.13,32.67,False
+CIAT32187,IMG_0613.JPG,2026-03-18 13:20:17,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,61.13,32.67,False
+CIAT32187,IMG_0614.JPG,2026-03-18 13:21:19,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,68.29,35.98,False
+CIAT32187,IMG_0615.JPG,2026-03-18 13:21:22,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,68.29,35.98,False
+CIAT32188,IMG_0616.JPG,2026-03-18 13:22:18,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,51.56,29.05,False
+CIAT32188,IMG_0617.JPG,2026-03-18 13:22:21,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,51.56,29.05,False
+CIAT32188,IMG_0618.JPG,2026-03-18 13:22:53,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,58.34,28.94,False
+CIAT32188,IMG_0619.JPG,2026-03-18 13:22:56,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,58.34,28.94,False
+CIAT32188,IMG_0620.JPG,2026-03-18 13:23:24,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,65.26,36.58,False
+CIAT32188,IMG_0621.JPG,2026-03-18 13:23:27,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,65.26,36.58,False
+CIAT32188,IMG_0622.JPG,2026-03-18 13:23:30,3.0,3,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,65.26,36.58,False
+CIAT32189,IMG_0623.JPG,2026-03-18 13:40:30,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,60.55,25.0,False
+CIAT32189,IMG_0624.JPG,2026-03-18 13:40:36,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,60.55,25.0,False
+CIAT32189,IMG_0625.JPG,2026-03-18 13:40:58,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,57.5,33.14,False
+CIAT32189,IMG_0626.JPG,2026-03-18 13:41:02,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,57.5,33.14,False
+CIAT32189,IMG_0627.JPG,2026-03-18 13:41:42,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,51.1,28.54,False
+CIAT32189,IMG_0628.JPG,2026-03-18 13:41:45,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,51.1,28.54,False
+CIAT32190,IMG_0633.JPG,2026-03-18 13:55:33,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,baja,54.65,30.1,False
+CIAT32190,IMG_0634.JPG,2026-03-18 13:55:36,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,baja,54.65,30.1,False
+CIAT32190,IMG_0635.JPG,2026-03-18 13:56:14,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,59.31,32.09,False
+CIAT32190,IMG_0636.JPG,2026-03-18 13:56:17,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,59.31,32.09,False
+CIAT32190,IMG_0637.JPG,2026-03-18 13:57:24,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,58.0,32.98,False
+CIAT32190,IMG_0638.JPG,2026-03-18 13:57:28,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,58.0,32.98,False
+CIAT32191,IMG_0639.JPG,2026-03-18 14:02:38,1.0,1,True,1.0,protocolo,confirmada,1.0,,53.74,36.59,False
+CIAT32191,IMG_0640.JPG,2026-03-18 14:02:42,1.0,2,False,1.0,protocolo,confirmada,1.0,,53.74,36.59,False
+CIAT32191,IMG_0641.JPG,2026-03-18 14:03:19,2.0,1,True,2.0,protocolo,confirmada,2.0,,60.67,31.06,False
+CIAT32191,IMG_0642.JPG,2026-03-18 14:03:22,2.0,2,False,2.0,protocolo,confirmada,2.0,,60.67,31.06,False
+CIAT32191,IMG_0643.JPG,2026-03-18 14:04:49,3.0,1,True,3.0,protocolo,confirmada,,,52.28,20.84,False
+CIAT32191,IMG_0644.JPG,2026-03-18 14:04:51,3.0,2,False,3.0,protocolo,confirmada,,,52.28,20.84,False
+CIAT32192,IMG_0629.JPG,2026-03-18 13:50:13,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,52.97,31.92,False
+CIAT32192,IMG_0630.JPG,2026-03-18 13:50:32,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,50.83,30.86,False
+CIAT32192,IMG_0631.JPG,2026-03-18 13:51:10,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,56.53,33.02,False
+CIAT32192,IMG_0632.JPG,2026-03-18 13:51:14,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,56.53,33.02,False
+CIAT32193,IMG_0645.JPG,2026-03-18 14:26:38,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,59.42,30.85,False
+CIAT32193,IMG_0646.JPG,2026-03-18 14:26:41,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,59.42,30.85,False
+CIAT32193,IMG_0647.JPG,2026-03-18 14:27:00,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,baja,61.12,37.03,False
+CIAT32193,IMG_0648.JPG,2026-03-18 14:27:03,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,baja,61.12,37.03,False
+CIAT32193,IMG_0649.JPG,2026-03-18 14:27:25,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,61.01,35.56,False
+CIAT32193,IMG_0650.JPG,2026-03-18 14:27:28,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,61.01,35.56,False
+CIAT32193,IMG_0651.JPG,2026-03-18 14:27:32,3.0,3,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,61.01,35.56,False
+CIAT32194,IMG_0652.JPG,2026-03-18 14:28:30,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,,,False
+CIAT32194,IMG_0653.JPG,2026-03-18 14:28:33,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,,,False
+CIAT32194,IMG_0654.JPG,2026-03-18 14:29:13,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,63.05,30.95,False
+CIAT32194,IMG_0655.JPG,2026-03-18 14:29:16,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,63.05,30.95,False
+CIAT32194,IMG_0656.JPG,2026-03-18 14:29:39,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,64.25,34.61,False
+CIAT32194,IMG_0657.JPG,2026-03-18 14:29:42,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,64.25,34.61,False
+CIAT32195,IMG_0658.JPG,2026-03-18 14:32:05,1.0,1,True,1.0,supuesto_confirmatorio,confirmada,1.0,alta,43.97,8.35,False
+CIAT32195,IMG_0659.JPG,2026-03-18 14:32:11,1.0,2,False,1.0,supuesto_confirmatorio,confirmada,2.0,alta,43.97,8.35,False
+CIAT32195,IMG_0660.JPG,2026-03-18 14:33:02,2.0,1,True,2.0,supuesto_confirmatorio,confirmada,3.0,alta,47.89,16.1,False
+CIAT32195,IMG_0661.JPG,2026-03-18 14:33:05,2.0,2,False,2.0,supuesto_confirmatorio,confirmada,3.0,alta,47.89,16.1,False
+CIAT32196,IMG_0662.JPG,2026-03-18 14:57:00,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,42.85,18.69,False
+CIAT32196,IMG_0663.JPG,2026-03-18 14:57:03,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,42.85,18.69,False
+CIAT32196,IMG_0664.JPG,2026-03-18 14:57:33,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,45.16,14.17,False
+CIAT32196,IMG_0665.JPG,2026-03-18 14:57:37,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,45.16,14.17,False
+CIAT32196,IMG_0666.JPG,2026-03-18 14:58:08,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,41.88,18.31,False
+CIAT32196,IMG_0667.JPG,2026-03-18 14:58:11,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,41.88,18.31,False
+CIAT32196,IMG_0668.JPG,2026-03-18 14:58:23,3.0,3,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,41.88,18.31,False
+CIAT32197,IMG_0669.JPG,2026-03-18 14:59:21,1.0,1,True,1.0,excluida_instrumento,corregida por el autor,1.0,,41.26,15.8,False
+CIAT32197,IMG_0670.JPG,2026-03-18 15:01:50,1.0,2,False,1.0,excluida_instrumento,corregida por el autor,2.0,,41.26,15.8,False
+CIAT32197,IMG_0671.JPG,2026-03-18 15:01:53,1.0,3,False,1.0,excluida_instrumento,confirmada,2.0,,41.26,15.8,False
+CIAT32197,IMG_0672.JPG,2026-03-18 15:04:12,2.0,1,True,2.0,excluida_instrumento,confirmada,,,42.33,14.8,False
+CIAT32197,IMG_0673.JPG,2026-03-18 15:04:15,2.0,2,False,2.0,excluida_instrumento,confirmada,,,42.33,14.8,False
+CIAT32197,IMG_0674.JPG,2026-03-18 15:05:31,3.0,1,True,3.0,excluida_instrumento,confirmada,3.0,,39.04,14.42,False
+CIAT32197,IMG_0675.JPG,2026-03-18 15:05:34,3.0,2,False,3.0,excluida_instrumento,confirmada,3.0,,39.04,14.42,False
+CIAT32198,IMG_0676.JPG,2026-03-18 15:06:52,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,56.45,32.74,False
+CIAT32198,IMG_0677.JPG,2026-03-18 15:06:56,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,56.45,32.74,False
+CIAT32198,IMG_0678.JPG,2026-03-18 15:07:07,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,56.97,29.75,False
+CIAT32198,IMG_0679.JPG,2026-03-18 15:07:25,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,60.09,30.22,False
+CIAT32198,IMG_0680.JPG,2026-03-18 15:07:28,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,60.09,30.22,False
+CIAT32198,IMG_0681.JPG,2026-03-18 15:07:32,3.0,3,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,60.09,30.22,False
+CIAT32199,IMG_0682.JPG,2026-03-18 15:30:31,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,57.12,28.94,False
+CIAT32199,IMG_0683.JPG,2026-03-18 15:30:44,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,60.67,31.55,False
+CIAT32199,IMG_0684.JPG,2026-03-18 15:31:14,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,61.96,31.77,False
+CIAT32199,IMG_0685.JPG,2026-03-18 15:31:21,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,61.96,31.77,False
+CIAT32200,IMG_0692.JPG,2026-03-18 15:36:48,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,54.33,29.66,True
+CIAT32200,IMG_0693.JPG,2026-03-18 15:36:58,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,58.0,29.8,True
+CIAT32200,IMG_0694.JPG,2026-03-18 15:37:15,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,57.69,30.73,True
+CIAT32200,IMG_0695.JPG,2026-03-18 15:37:18,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,57.69,30.73,True
+CIAT32202,IMG_0686.JPG,2026-03-18 15:32:11,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,60.85,38.73,False
+CIAT32202,IMG_0687.JPG,2026-03-18 15:32:14,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,60.85,38.73,False
+CIAT32202,IMG_0688.JPG,2026-03-18 15:33:06,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,67.7,38.36,False
+CIAT32202,IMG_0689.JPG,2026-03-18 15:33:09,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,67.7,38.36,False
+CIAT32202,IMG_0690.JPG,2026-03-18 15:34:03,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,55.6,29.14,False
+CIAT32202,IMG_0691.JPG,2026-03-18 15:34:07,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,55.6,29.14,False
+CIAT32203,IMG_0706.JPG,2026-03-18 16:08:03,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,57.05,34.5,False
+CIAT32203,IMG_0707.JPG,2026-03-18 16:08:33,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,57.36,31.02,False
+CIAT32203,IMG_0708.JPG,2026-03-18 16:08:36,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,57.36,31.02,False
+CIAT32203,IMG_0709.JPG,2026-03-18 16:08:57,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,56.33,30.87,False
+CIAT32203,IMG_0710.JPG,2026-03-18 16:09:00,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,56.33,30.87,False
+CIAT32203,IMG_0711.JPG,2026-03-18 16:09:05,3.0,3,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,56.33,30.87,False
+CIAT32204,IMG_0696.JPG,2026-03-18 16:03:05,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,64.18,28.62,False
+CIAT32204,IMG_0697.JPG,2026-03-18 16:03:31,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,59.11,28.73,False
+CIAT32204,IMG_0698.JPG,2026-03-18 16:03:59,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,58.67,31.04,False
+CIAT32204,IMG_0699.JPG,2026-03-18 16:04:02,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,58.67,31.04,False
+CIAT32205,IMG_0712.JPG,2026-03-18 16:09:44,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,62.38,41.47,False
+CIAT32205,IMG_0713.JPG,2026-03-18 16:10:10,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,55.16,38.28,False
+CIAT32205,IMG_0714.JPG,2026-03-18 16:10:13,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,55.16,38.28,False
+CIAT32205,IMG_0715.JPG,2026-03-18 16:10:33,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,61.18,36.06,False
+CIAT32205,IMG_0716.JPG,2026-03-18 16:10:37,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,61.18,36.06,False
+CIAT32206,IMG_0700.JPG,2026-03-18 16:05:16,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,69.8,30.86,False
+CIAT32206,IMG_0701.JPG,2026-03-18 16:05:18,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,69.8,30.86,False
+CIAT32206,IMG_0702.JPG,2026-03-18 16:06:52,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,baja,54.81,22.35,False
+CIAT32206,IMG_0703.JPG,2026-03-18 16:06:56,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,baja,54.81,22.35,False
+CIAT32206,IMG_0704.JPG,2026-03-18 16:07:21,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,55.65,28.8,False
+CIAT32206,IMG_0705.JPG,2026-03-18 16:07:24,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,55.65,28.8,False
+CIAT32207,IMG_0717.JPG,2026-03-18 16:41:16,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,55.95,32.64,False
+CIAT32207,IMG_0718.JPG,2026-03-18 16:41:54,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,49.49,30.03,False
+CIAT32207,IMG_0719.JPG,2026-03-18 16:42:36,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,48.8,22.04,False
+CIAT32207,IMG_0720.JPG,2026-03-18 16:42:39,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,48.8,22.04,False
+CIAT32208,IMG_0734.JPG,2026-03-18 16:49:39,1.0,1,True,1.0,excluida_instrumento,confirmada,,,56.85,29.05,False
+CIAT32208,IMG_0735.JPG,2026-03-18 16:49:42,1.0,2,False,1.0,excluida_instrumento,confirmada,,,56.85,29.05,False
+CIAT32208,IMG_0736.JPG,2026-03-18 16:50:45,2.0,1,True,2.0,excluida_instrumento,confirmada,1.0,,64.39,33.48,False
+CIAT32208,IMG_0737.JPG,2026-03-18 16:51:29,3.0,1,True,3.0,excluida_instrumento,confirmada,2.0,,53.73,25.15,False
+CIAT32208,IMG_0738.JPG,2026-03-18 16:51:53,3.0,2,False,3.0,excluida_instrumento,confirmada,3.0,,53.73,25.15,False
+CIAT32209,IMG_0730.JPG,2026-03-18 16:46:54,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,37.14,30.0,False
+CIAT32209,IMG_0731.JPG,2026-03-18 16:47:07,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,61.52,29.55,False
+CIAT32209,IMG_0732.JPG,2026-03-18 16:48:21,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,69.88,34.94,False
+CIAT32209,IMG_0733.JPG,2026-03-18 16:48:25,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,69.88,34.94,False
+CIAT32211,IMG_0721.JPG,2026-03-18 16:43:29,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,58.99,36.4,False
+CIAT32211,IMG_0722.JPG,2026-03-18 16:43:32,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,58.99,36.4,False
+CIAT32211,IMG_0723.JPG,2026-03-18 16:43:51,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,60.85,35.34,False
+CIAT32211,IMG_0724.JPG,2026-03-18 16:44:04,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,59.97,37.4,False
+CIAT32212,IMG_0725.JPG,2026-03-18 16:44:44,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,63.23,33.84,False
+CIAT32212,IMG_0726.JPG,2026-03-18 16:44:54,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,63.68,35.77,False
+CIAT32212,IMG_0727.JPG,2026-03-18 16:44:56,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,63.68,35.77,False
+CIAT32212,IMG_0728.JPG,2026-03-18 16:45:06,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,66.59,35.56,False
+CIAT32212,IMG_0729.JPG,2026-03-18 16:45:08,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,66.59,35.56,False
+CIAT32213,IMG_0739.JPG,2026-03-18 16:52:53,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,59.77,33.66,False
+CIAT32213,IMG_0740.JPG,2026-03-18 16:53:14,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,59.26,34.51,False
+CIAT32213,IMG_0741.JPG,2026-03-18 16:53:17,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,59.26,34.51,False
+CIAT32213,IMG_0742.JPG,2026-03-18 16:53:34,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,58.42,29.13,False
+CIAT32213,IMG_0743.JPG,2026-03-18 16:53:37,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,58.42,29.13,False
+CIAT4846,IMG_9763.JPG,2026-02-23 10:41:56,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,54.64,32.25,False
+CIAT4846,IMG_9764.JPG,2026-02-23 10:42:01,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,54.64,32.25,False
+CIAT4846,IMG_9765.JPG,2026-02-23 10:42:05,1.0,3,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,54.64,32.25,False
+CIAT4846,IMG_9766.JPG,2026-02-23 10:42:51,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,54.7,34.46,False
+CIAT4846,IMG_9767.JPG,2026-02-23 10:44:11,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,59.8,31.43,False
+CIAT4846,IMG_9768.JPG,2026-02-23 10:44:15,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,59.8,31.43,False
+CIAT712,IMG_9748.JPG,2026-02-23 10:20:11,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,53.0,30.0,False
+CIAT712,IMG_9749.JPG,2026-02-23 10:20:19,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,53.0,30.0,False
+CIAT712,IMG_9750.JPG,2026-02-23 10:21:36,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,62.64,27.44,False
+CIAT712,IMG_9751.JPG,2026-02-23 10:21:47,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,62.64,27.44,False
+CIAT712,IMG_9752.JPG,2026-02-23 10:21:53,2.0,3,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,62.64,27.44,False
+CIAT712,IMG_9753.JPG,2026-02-23 10:22:16,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,53.51,26.48,False
+CIAT712,IMG_9754.JPG,2026-02-23 10:22:57,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,53.51,26.48,False
+CIAT7469,IMG_9794.JPG,2026-02-23 11:11:33,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,61.15,34.15,False
+CIAT7469,IMG_9795.JPG,2026-02-23 11:11:46,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,61.15,34.15,False
+CIAT7469,IMG_9796.JPG,2026-02-23 11:12:06,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,61.18,33.55,False
+CIAT7469,IMG_9797.JPG,2026-02-23 11:12:12,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,61.18,33.55,False
+CIAT7469,IMG_9798.JPG,2026-02-23 11:13:19,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,67.14,34.37,False
+CIAT7469,IMG_9799.JPG,2026-02-23 11:13:23,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,67.14,34.37,False
+CIAT7469,IMG_9800.JPG,2026-02-23 11:13:29,3.0,3,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,67.14,34.37,False
+CIAT7469,IMG_9801.JPG,2026-02-23 11:13:36,3.0,4,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,67.14,34.37,False
+CIAT768,IMG_9755.JPG,2026-02-23 10:25:00,1.0,1,True,1.0,protocolo,confirmada,1.0,,64.0,36.0,False
+CIAT768,IMG_9756.JPG,2026-02-23 10:31:48,1.0,2,False,1.0,protocolo,confirmada,2.0,,64.0,36.0,False
+CIAT768,IMG_9757.JPG,2026-02-23 10:36:35,1.0,3,False,1.0,protocolo,confirmada,2.0,,64.0,36.0,False
+CIAT768,IMG_9758.JPG,2026-02-23 10:37:56,2.0,1,True,2.0,protocolo,confirmada,3.0,,61.0,36.0,False
+CIAT768,IMG_9759.JPG,2026-02-23 10:38:53,3.0,1,True,3.0,protocolo,confirmada,4.0,,65.0,38.0,False
+CIAT768,IMG_9760.JPG,2026-02-23 10:38:58,3.0,2,False,3.0,protocolo,confirmada,4.0,,65.0,38.0,False
+CIAT768,IMG_9761.JPG,2026-02-23 10:39:16,3.0,3,False,3.0,protocolo,confirmada,4.0,,65.0,38.0,False
+CIAT768,IMG_9762.JPG,2026-02-23 10:39:23,3.0,4,False,3.0,protocolo,confirmada,4.0,,65.0,38.0,False
+CIAT772,IMG_9769.JPG,2026-02-23 10:47:19,1.0,1,True,1.0,protocolo,confirmada,,,71.58,39.91,False
+CIAT772,IMG_9770.JPG,2026-02-23 10:47:25,1.0,2,False,1.0,protocolo,confirmada,,,71.58,39.91,False
+CIAT772,IMG_9771.JPG,2026-02-23 10:47:51,2.0,1,True,2.0,protocolo,confirmada,,,64.25,35.06,False
+CIAT772,IMG_9772.JPG,2026-02-23 10:47:55,2.0,2,False,2.0,protocolo,confirmada,,,64.25,35.06,False
+CIAT772,IMG_9773.JPG,2026-02-23 10:48:44,3.0,1,True,3.0,protocolo,confirmada,1.0,baja,63.72,39.87,False
+CIAT772,IMG_9774.JPG,2026-02-23 10:48:48,3.0,2,False,3.0,protocolo,confirmada,1.0,baja,63.72,39.87,False
+CIAT772,IMG_9775.JPG,2026-02-23 10:48:56,3.0,3,False,3.0,protocolo,confirmada,1.0,baja,63.72,39.87,False
+CIAT772,IMG_9776.JPG,2026-02-23 10:49:24,3.0,4,False,3.0,protocolo,confirmada,1.0,baja,63.72,39.87,False
+CIAT772,IMG_9777.JPG,2026-02-23 10:49:45,3.0,5,False,3.0,protocolo,confirmada,1.0,baja,63.72,39.87,False
+CIAT772,IMG_9778.JPG,2026-02-23 10:50:26,3.0,6,False,3.0,protocolo,confirmada,1.0,baja,63.72,39.87,False
+CIAT772,IMG_9779.JPG,2026-02-23 10:51:13,3.0,7,False,3.0,protocolo,confirmada,1.0,baja,63.72,39.87,False
+CIAT772,IMG_9780.JPG,2026-02-23 10:51:19,3.0,8,False,3.0,protocolo,confirmada,1.0,baja,63.72,39.87,False
+CIAT772,IMG_9781.JPG,2026-02-23 10:51:26,3.0,9,False,3.0,protocolo,confirmada,1.0,baja,63.72,39.87,False
+CIAT772,IMG_9782.JPG,2026-02-23 10:51:32,3.0,10,False,3.0,protocolo,confirmada,1.0,baja,63.72,39.87,False
+CIAT772,IMG_9783.JPG,2026-02-23 10:51:37,3.0,11,False,3.0,protocolo,confirmada,1.0,baja,63.72,39.87,False
+CIAT772,IMG_9784.JPG,2026-02-23 10:51:43,3.0,12,False,3.0,protocolo,confirmada,1.0,baja,63.72,39.87,False
+CIAT772,IMG_9785.JPG,2026-02-23 10:51:49,3.0,13,False,3.0,protocolo,confirmada,1.0,baja,63.72,39.87,False
+CIAT772,IMG_9786.JPG,2026-02-23 10:51:54,3.0,14,False,3.0,protocolo,confirmada,1.0,baja,63.72,39.87,False
+CIAT772,IMG_9787.JPG,2026-02-23 10:52:08,3.0,15,False,3.0,protocolo,confirmada,1.0,baja,63.72,39.87,False
+CIAT772,IMG_9788.JPG,2026-02-23 10:52:26,1.0,3,False,1.0,protocolo,confirmada,2.0,baja,71.58,39.91,False
+CIAT772,IMG_9789.JPG,2026-02-23 11:05:04,2.0,3,False,2.0,protocolo,confirmada,3.0,baja,64.25,35.06,False
+CIAT772,IMG_9790.JPG,2026-02-23 11:05:10,2.0,4,False,2.0,protocolo,confirmada,3.0,baja,64.25,35.06,False
+CIAT772,IMG_9791.JPG,2026-02-23 11:05:35,3.0,16,False,3.0,protocolo,confirmada,2.0,baja,63.72,39.87,False
+CIAT772,IMG_9792.JPG,2026-02-23 11:05:57,1.0,4,False,1.0,protocolo,confirmada,2.0,baja,71.58,39.91,False
+CIAT7757,IMG_9802.JPG,2026-02-23 11:16:46,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,54.7,32.63,False
+CIAT7757,IMG_9803.JPG,2026-02-23 11:16:50,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,54.7,32.63,False
+CIAT7757,IMG_9804.JPG,2026-02-23 11:18:14,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,50.01,32.84,False
+CIAT7757,IMG_9805.JPG,2026-02-23 11:18:19,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,50.01,32.84,False
+CIAT7757,IMG_9806.JPG,2026-02-23 11:18:51,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,57.78,30.9,False
+CIAT7757,IMG_9807.JPG,2026-02-23 11:19:01,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,57.78,30.9,False
+CIAT7757,IMG_9808.JPG,2026-02-23 11:21:41,3.0,3,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,57.78,30.9,False
+CIAT7759,IMG_9825.JPG,2026-02-23 13:56:54,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,58.35,32.8,False
+CIAT7759,IMG_9826.JPG,2026-02-23 13:57:05,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,58.35,32.8,False
+CIAT7759,IMG_9827.JPG,2026-02-23 13:57:25,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,61.93,34.4,False
+CIAT7759,IMG_9828.JPG,2026-02-23 13:57:44,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,61.93,34.4,False
+CIAT7759,IMG_9829.JPG,2026-02-23 13:57:50,2.0,3,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,61.93,34.4,False
+CIAT7759,IMG_9830.JPG,2026-02-23 13:58:28,2.0,4,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,61.93,34.4,False
+CIAT7759,IMG_9831.JPG,2026-02-23 13:58:33,2.0,5,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,61.93,34.4,False
+CIAT7759,IMG_9832.JPG,2026-02-23 13:58:48,2.0,6,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,61.93,34.4,False
+CIAT7759,IMG_9833.JPG,2026-02-23 13:59:07,2.0,7,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,61.93,34.4,False
+CIAT7759,IMG_9834.JPG,2026-02-23 13:59:45,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,53.32,29.08,False
+CIAT7759,IMG_9835.JPG,2026-02-23 13:59:51,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,53.32,29.08,False
+CIAT7759,IMG_9836.JPG,2026-02-23 14:00:44,3.0,3,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,53.32,29.08,False
+CIAT7759,IMG_9837.JPG,2026-02-23 14:01:00,2.0,8,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,61.93,34.4,False
+CIAT7759,IMG_9838.JPG,2026-02-23 14:01:11,2.0,9,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,61.93,34.4,False
+CIAT7759,IMG_9839.JPG,2026-02-23 14:01:27,2.0,10,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,61.93,34.4,False
+CIAT7759,IMG_9840.JPG,2026-02-23 14:01:32,2.0,11,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,61.93,34.4,False
+CIAT7759,IMG_9841.JPG,2026-02-23 14:01:40,2.0,12,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,61.93,34.4,False
+CIAT7759,IMG_9842.JPG,2026-02-23 14:01:55,2.0,13,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,61.93,34.4,False
+CIAT7759,IMG_9843.JPG,2026-02-23 14:02:04,2.0,14,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,61.93,34.4,False
+CIAT7759,IMG_9844.JPG,2026-02-23 14:02:24,2.0,15,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,61.93,34.4,False
+CIAT7883,IMG_9845.JPG,2026-02-23 14:05:35,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,63.1,37.14,False
+CIAT7883,IMG_9846.JPG,2026-02-23 14:05:40,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,63.1,37.14,False
+CIAT7883,IMG_9847.JPG,2026-02-23 14:05:51,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,63.62,33.62,False
+CIAT7883,IMG_9848.JPG,2026-02-23 14:05:56,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,63.62,33.62,False
+CIAT7883,IMG_9849.JPG,2026-02-23 14:06:14,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,60.57,27.9,False
+CIAT7883,IMG_9850.JPG,2026-02-23 14:06:17,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,60.57,27.9,False
+CIAT9134,IMG_9851.JPG,2026-02-23 14:11:51,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,55.32,30.18,False
+CIAT9134,IMG_9852.JPG,2026-02-23 14:11:58,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,55.32,30.18,False
+CIAT9134,IMG_9853.JPG,2026-02-23 14:12:54,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,53.69,29.7,False
+CIAT9134,IMG_9854.JPG,2026-02-23 14:12:57,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,53.69,29.7,False
+CIAT9134,IMG_9855.JPG,2026-02-23 14:14:07,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,60.44,24.44,False
+CIAT9135,IMG_9856.JPG,2026-02-23 14:24:06,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,52.64,31.21,False
+CIAT9135,IMG_9857.JPG,2026-02-23 14:24:11,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,52.64,31.21,False
+CIAT9135,IMG_9858.JPG,2026-02-23 14:24:43,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,58.27,34.33,False
+CIAT9135,IMG_9859.JPG,2026-02-23 14:24:47,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,58.27,34.33,False
+CIAT9135,IMG_9860.JPG,2026-02-23 14:25:26,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,54.26,26.58,False
+CIAT9135,IMG_9861.JPG,2026-02-23 14:25:30,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,54.26,26.58,False
+CIAT9136,IMG_9862.JPG,2026-02-23 14:31:38,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,61.18,37.18,False
+CIAT9136,IMG_9863.JPG,2026-02-23 14:32:06,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,64.56,33.93,False
+CIAT9136,IMG_9864.JPG,2026-02-23 14:33:00,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,55.27,30.86,False
+CIAT9136,IMG_9865.JPG,2026-02-23 14:33:06,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,55.27,30.86,False
+CIAT931,IMG_9809.JPG,2026-02-23 13:30:57,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,61.9,35.05,False
+CIAT931,IMG_9810.JPG,2026-02-23 13:31:03,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,61.9,35.05,False
+CIAT931,IMG_9811.JPG,2026-02-23 13:31:18,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,57.15,35.29,False
+CIAT931,IMG_9812.JPG,2026-02-23 13:31:33,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,56.71,38.69,False
+CIAT931,IMG_9813.JPG,2026-02-23 13:31:37,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,56.71,38.69,False
+CIAT9336,IMG_9866.JPG,2026-02-23 14:45:45,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,64.72,38.79,False
+CIAT9336,IMG_9867.JPG,2026-02-23 14:45:50,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,64.72,38.79,False
+CIAT9336,IMG_9868.JPG,2026-02-23 14:46:11,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,63.87,36.73,False
+CIAT9336,IMG_9869.JPG,2026-02-23 14:46:29,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,57.6,36.06,False
+CIAT9336,IMG_9870.JPG,2026-02-23 14:46:34,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,57.6,36.06,False
+CIAT9343,IMG_9871.JPG,2026-02-23 14:58:18,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,62.32,33.8,False
+CIAT9343,IMG_9872.JPG,2026-02-23 14:58:32,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,62.32,33.8,False
+CIAT9343,IMG_9873.JPG,2026-02-23 14:59:16,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,65.75,35.6,False
+CIAT9343,IMG_9874.JPG,2026-02-23 14:59:21,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,65.75,35.6,False
+CIAT9343,IMG_9875.JPG,2026-02-23 14:59:46,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,64.93,38.33,False
+CIAT9343,IMG_9876.JPG,2026-02-23 14:59:51,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,64.93,38.33,False
+CIAT9432,IMG_9877.JPG,2026-02-23 15:01:16,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,62.48,35.73,False
+CIAT9432,IMG_9878.JPG,2026-02-23 15:01:19,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,62.48,35.73,False
+CIAT9432,IMG_9879.JPG,2026-02-23 15:01:49,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,61.99,34.08,False
+CIAT9432,IMG_9880.JPG,2026-02-23 15:01:57,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,61.99,34.08,False
+CIAT9432,IMG_9881.JPG,2026-02-23 15:02:05,2.0,3,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,61.99,34.08,False
+CIAT9432,IMG_9882.JPG,2026-02-23 15:02:20,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,57.41,29.93,False
+CIAT9432,IMG_9883.JPG,2026-02-23 15:02:24,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,57.41,29.93,False
+CIAT9433,IMG_9884.JPG,2026-02-23 15:11:29,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,56.9,30.72,False
+CIAT9433,IMG_9885.JPG,2026-02-23 15:11:33,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,56.9,30.72,False
+CIAT9433,IMG_9886.JPG,2026-02-23 15:14:01,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,57.54,32.27,False
+CIAT9433,IMG_9887.JPG,2026-02-23 15:14:07,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,57.54,32.27,False
+CIAT9433,IMG_9888.JPG,2026-02-23 15:14:27,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,55.1,30.8,False
+CIAT9433,IMG_9889.JPG,2026-02-23 15:14:30,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,55.1,30.8,False
+CIAT9433,IMG_9890.JPG,2026-02-23 15:14:33,3.0,3,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,55.1,30.8,False
+CIAT9434,IMG_9891.JPG,2026-02-23 15:25:06,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,52.08,31.27,False
+CIAT9434,IMG_9892.JPG,2026-02-23 15:25:11,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,52.08,31.27,False
+CIAT9434,IMG_9893.JPG,2026-02-23 15:25:23,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,61.82,36.53,False
+CIAT9434,IMG_9894.JPG,2026-02-23 15:25:36,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,67.15,42.3,False
+CIAT9434,IMG_9895.JPG,2026-02-23 15:25:43,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,67.15,42.3,False
+CIAT9434,IMG_9896.JPG,2026-02-23 15:25:46,3.0,3,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,67.15,42.3,False
+CIAT9466,IMG_9897.JPG,2026-02-23 15:32:14,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,59.07,29.95,False
+CIAT9466,IMG_9898.JPG,2026-02-23 15:32:17,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,59.07,29.95,False
+CIAT9466,IMG_9899.JPG,2026-02-23 15:35:49,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,63.4,24.08,False
+CIAT9466,IMG_9900.JPG,2026-02-23 15:36:20,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,59.0,37.79,False
+CIAT9466,IMG_9901.JPG,2026-02-23 15:36:24,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,59.0,37.79,False
+CIAT955,IMG_9814.JPG,2026-02-23 13:41:37,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,54.85,31.67,False
+CIAT955,IMG_9815.JPG,2026-02-23 13:41:53,1.0,2,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,54.85,31.67,False
+CIAT955,IMG_9816.JPG,2026-02-23 13:42:04,1.0,3,False,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,54.85,31.67,False
+CIAT955,IMG_9817.JPG,2026-02-23 13:42:22,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,64.45,25.94,False
+CIAT955,IMG_9818.JPG,2026-02-23 13:43:01,2.0,2,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,64.45,25.94,False
+CIAT955,IMG_9819.JPG,2026-02-23 13:43:07,2.0,3,False,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,64.45,25.94,False
+CIAT955,IMG_9820.JPG,2026-02-23 13:44:23,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,54.93,29.87,False
+CIAT956,IMG_9821.JPG,2026-02-23 13:47:17,1.0,1,True,1.0,protocolo,sin revisar (F-03 y F-34),1.0,alta,63.2,30.94,False
+CIAT956,IMG_9822.JPG,2026-02-23 13:47:43,2.0,1,True,2.0,protocolo,sin revisar (F-03 y F-34),2.0,alta,61.08,33.22,False
+CIAT956,IMG_9823.JPG,2026-02-23 13:48:09,3.0,1,True,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,51.64,30.14,False
+CIAT956,IMG_9824.JPG,2026-02-23 13:48:14,3.0,2,False,3.0,protocolo,sin revisar (F-03 y F-34),3.0,alta,51.64,30.14,False

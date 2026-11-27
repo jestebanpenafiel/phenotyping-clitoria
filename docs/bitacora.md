@@ -4,6 +4,15 @@ Registro cronológico del trabajo, una entrada por sesión, la más reciente arr
 
 ---
 
+## 2026-11-27 · Notebook 3.0: descriptores por método y correspondencia revisada
+
+- **Descriptores**: los cuatro métodos con la misma geometría del clásico, por foto y por flor.
+- **Tomas**: las fotos de un individuo son la misma flor fotografiada de nuevo (5 s entre fotos, IoU 0,985); la fusión de F-03 promedia todas las tomas (precisión de F-03).
+- **Revisión**: agrupación verificada con un método independiente (110 de 126 accesiones coinciden) y 17 accesiones revisadas a la vista, con propuesta de IA confirmada por el autor; corrige dos emparejamientos y recupera pares (precisión de F-34).
+- **Resultado**: 358 flores en el análisis principal; la medida varía unos 0,06 mm entre fotos de la misma flor, igual en los cuatro métodos.
+- **Plan de 3.1**: fijado antes de comparar con el calibrador (F-45).
+- **Siguiente**: tamaño frente al calibrador (3.1).
+
 ## 2026-11-27 · Notebook 2.4: evaluación de las máscaras y costos
 
 - **Plan**: diseño de medidas repetidas fijado antes de ver resultados (F-44); 50 flores de 25 accesiones; IoU como variable principal.
