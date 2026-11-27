@@ -318,12 +318,14 @@ Cada decisión que cambia cómo se miden, procesan, interpretan o guardan los da
 - **Estado**: vigente.
 
 - **Precisión (2026-11-26)**: las máscaras del clásico para la comparación son las regeneradas desde la caché (`data/interim/mascaras_metodos/clasico/`, notebook 2.0, celda 2.0-C06). Reproducen las máscaras vigentes salvo en las flores refinadas con GrabCut, cuya inicialización aleatoria produce diferencias por debajo del 1 % del área entre ejecuciones (2.0-C07). En ejecuciones nuevas se fija la semilla de OpenCV antes de GrabCut.
+- **Precisión (2026-11-27)**: indicación de SAM fijada antes de comparar con la referencia: recuadro de la máscara clásica ampliado 25 px por lado (unos 3 mm), punto positivo en su centroide (o en el punto más interior de la máscara si el centroide cae fuera; no ocurrió en ninguna foto) y, de las tres candidatas, la de mayor puntuación (notebook 2.3, celdas 2.3-C02 y 2.3-C03).
 ### F-39 · Costo de cada método
 - **Fecha**: 2026-11-25
 - **Decisión**: forman parte de la comparación el tiempo de anotación asistida por flor (contorno y partes por separado), el tiempo de entrenamiento y el tiempo de inferencia por imagen de cada método, medidos en el mismo equipo y en CPU.
 - **Estado**: vigente.
 
 - **Precisión (2026-11-26)**: por ahora, los tiempos de inferencia de cada método son los de su ejecución completa sobre las 804 fotos, con el equipo en uso, y la decodificación del RAW se reporta aparte como costo común (`tiempos_decodificacion.csv`). Si las diferencias entre métodos parecen depender de las condiciones de medida, se repiten en un subconjunto fijo con el equipo en reposo.
+- **Precisión (2026-11-27)**: el clásico, el Random Forest y SAM se ejecutan en CPU. La U-Net se entrena en la GPU (NVIDIA MX550, P-13), y su inferencia se mide también en CPU para comparar los cuatro métodos en las mismas condiciones; los tiempos en GPU se dan como dato adicional, indicando el equipo.
 ### F-40 · Validación del color
 - **Fecha**: 2026-11-25
 - **Decisión**: (1) sensibilidad del color al método: diferencia ΔE2000 entre el color calibrado (F-09) que da cada método y el del clásico, flor a flor; (2) clasificación del grupo RHS de la flor a partir de su color calibrado, con regresión logística multinomial y Random Forest, validación cruzada agrupada por accesión, exactitud balanceada, F1 macro y matrices de confusión. Las clases son grupos de la carta RHS formados a partir de los códigos manuales, con una tabla de grupos verificada con la carta física; la columna objetivo y la agrupación se fijan tras el inventario de color (notebook 0.5). No se convierte a CIELAB, así que no depende de P-05.

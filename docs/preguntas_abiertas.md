@@ -141,6 +141,7 @@ Lo que todavía no sabemos, no hemos verificado o no hemos decidido. Cada pregun
 - **Respuesta**: hay una segunda persona que podría anotar máscaras de referencia. No hay GPU disponible.
 - **Consecuencia**: es viable extraer representaciones con redes ya entrenadas en CPU; entrenar o ajustar redes requeriría un servicio externo, con permiso para subir las imágenes.
 
+- **Precisión (2026-11-27)**: el equipo tiene una GPU NVIDIA GeForce MX550 de 2 GB, utilizable con PyTorch 2.11 y CUDA 12.6 (controlador 538.78). Sirve para la U-Net; para SAM ViT-B la memoria no alcanza y no acelera (notebook 2.3, celda 2.3-C01).
 ### P-14 · ¿En qué estado está el borrador de artículo anterior? — resuelta 2026-11-24
 - **Respuesta**: el borrador en plantilla MDPI ("Image-based phenomics and classical morphology...") fue un trabajo de curso y no se envió.
 - **Consecuencia**: no hay riesgo de solapamiento con un artículo enviado; su introducción y metodología se pueden reutilizar.

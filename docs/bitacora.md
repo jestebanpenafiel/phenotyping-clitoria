@@ -4,6 +4,13 @@ Registro cronológico del trabajo, una entrada por sesión, la más reciente arr
 
 ---
 
+## 2026-11-27 · Notebook 2.3: SAM ViT-B
+
+- **GPU**: PyTorch con CUDA 12.6 instalado sin cambiar las demás librerías; la NVIDIA MX550 (2 GB) funciona, pero SAM casi no se acelera en ella por falta de memoria, y se ejecutó en CPU (P-13, precisión de F-39).
+- **Indicación**: recuadro del clásico + 25 px, punto en el centroide y candidata de mayor puntuación, fijados antes de ver la referencia (precisión de F-38).
+- **Resultado**: máscaras de las 804 fotos, unos 10 s por foto en CPU; el borde queda unos 0,5 a 0,7 px por dentro del clásico en los tres grupos de color; el contorno es el más suave de los tres métodos.
+- **Siguiente**: partes en Roboflow, control de la referencia (1.2, 1.3) y U-Net en la GPU (2.2).
+
 ## 2026-11-26 · Notebook 2.1: Random Forest por píxel
 
 - **Pliegues**: 5 pliegues por accesión, estratificados por día y color, para todos los métodos entrenados (F-37).
