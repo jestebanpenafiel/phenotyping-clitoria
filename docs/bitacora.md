@@ -4,6 +4,14 @@ Registro cronológico del trabajo, una entrada por sesión, la más reciente arr
 
 ---
 
+## 2026-11-27 · Notebook 2.4: evaluación de las máscaras y costos
+
+- **Plan**: diseño de medidas repetidas fijado antes de ver resultados (F-44); 50 flores de 25 accesiones; IoU como variable principal.
+- **Resultado**: SAM se parece más a la referencia (IoU 0,988, al nivel de las anotadoras); clásico, Random Forest y U-Net no se distinguen entre sí y dibujan la flor un 1,5 % más grande; en las colas, la U-Net y SAM son los más robustos.
+- **Sensibilidad (post hoc)**: con 2 a 3 px de tolerancia de borde los cuatro métodos coinciden; la ventaja de SAM es sobre todo la convención del borde de la referencia (F-36).
+- **Costos**: desarrollo, dependencias y cómputo de cada método (F-39).
+- **Siguiente**: descriptores por método (3.0) y tamaño frente al calibrador (3.1), que deciden el borde correcto.
+
 ## 2026-11-28 · Notebook 2.2: U-Net MobileNetV2
 
 - **GPU**: la NVIDIA MX550 rinde unas 100 veces por debajo de lo esperable; todo se entrenó en CPU (precisión de P-13).

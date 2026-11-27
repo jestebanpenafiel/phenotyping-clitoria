@@ -1,0 +1,13 @@
+par,metrica,dif_media,IC_95,IC_excluye_0
+clásico − Random Forest,IoU,-0.0020432417139862147,"[-0.0064, 0.0018]",False
+clásico − Random Forest,HD95_mm,-0.26000992786827576,"[-0.9885, 0.1576]",False
+clásico − U-Net,IoU,-0.0019126817815922049,"[-0.0063, 0.0015]",False
+clásico − U-Net,HD95_mm,0.033164981671649094,"[-0.1418, 0.1945]",False
+clásico − SAM,IoU,-0.010385038213122345,"[-0.0149, -0.0072]",True
+clásico − SAM,HD95_mm,0.21755636647518561,"[0.0929, 0.3720]",True
+Random Forest − U-Net,IoU,0.00013055993239400988,"[-0.0023, 0.0021]",False
+Random Forest − U-Net,HD95_mm,0.2931749095399249,"[-0.0444, 0.8900]",False
+Random Forest − SAM,IoU,-0.008341796499136132,"[-0.0110, -0.0066]",True
+Random Forest − SAM,HD95_mm,0.47756629434346143,"[0.0659, 1.2521]",True
+U-Net − SAM,IoU,-0.008472356431530142,"[-0.0099, -0.0071]",True
+U-Net − SAM,HD95_mm,0.18439138480353656,"[0.0573, 0.3932]",True
