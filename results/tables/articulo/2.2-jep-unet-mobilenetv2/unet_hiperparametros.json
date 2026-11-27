@@ -1,0 +1,9 @@
+{
+  "lr": 0.001,
+  "epocas": 8,
+  "IoU_val_media": 0.99495,
+  "lote": 4,
+  "recorte": 512,
+  "decaimiento": 0.0001,
+  "semilla": 2026
+}

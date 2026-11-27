@@ -142,6 +142,7 @@ Lo que todavía no sabemos, no hemos verificado o no hemos decidido. Cada pregun
 - **Consecuencia**: es viable extraer representaciones con redes ya entrenadas en CPU; entrenar o ajustar redes requeriría un servicio externo, con permiso para subir las imágenes.
 
 - **Precisión (2026-11-27)**: el equipo tiene una GPU NVIDIA GeForce MX550 de 2 GB, utilizable con PyTorch 2.11 y CUDA 12.6 (controlador 538.78). Sirve para la U-Net; para SAM ViT-B la memoria no alcanza y no acelera (notebook 2.3, celda 2.3-C01).
+- **Precisión (2026-11-28)**: en la práctica, la GPU rinde unas 100 veces por debajo de lo esperable (0,17 TFLOPS en fp16, menos que la CPU), probablemente por la gestión de energía del portátil; la U-Net se entrenó en CPU (notebook 2.2, celdas 2.2-C01 y 2.2-C02).
 ### P-14 · ¿En qué estado está el borrador de artículo anterior? — resuelta 2026-11-24
 - **Respuesta**: el borrador en plantilla MDPI ("Image-based phenomics and classical morphology...") fue un trabajo de curso y no se envió.
 - **Consecuencia**: no hay riesgo de solapamiento con un artículo enviado; su introducción y metodología se pueden reutilizar.

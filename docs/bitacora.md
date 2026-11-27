@@ -4,6 +4,15 @@ Registro cronológico del trabajo, una entrada por sesión, la más reciente arr
 
 ---
 
+## 2026-11-28 · Notebook 2.2: U-Net MobileNetV2
+
+- **GPU**: la NVIDIA MX550 rinde unas 100 veces por debajo de lo esperable; todo se entrenó en CPU (precisión de P-13).
+- **Rejilla**: lr 0,001 y 8 épocas, elegidos frente al clásico con las 20 accesiones de validación; diferencias mínimas entre las dos tasas (precisión de F-37).
+- **Modelos**: final y 5 pliegues por accesión; predicciones de las 804 fotos (fuera de pliegue y de prueba) en 13,5 h.
+- **Resultado**: la U-Net se separa del clásico justo en sus casos difíciles (azules pálidas, sombra, bordes pálidos), donde a la vista tiene razón.
+- **Hito H2**: máscaras de los cuatro métodos en las 804 fotos, con tiempos.
+- **Siguiente**: evaluación de las máscaras frente a la referencia (2.4).
+
 ## 2026-11-27 · Notebook 1.3: control de las partes
 
 - **Flores blancas**: las dos personas anotaron solo la mancha amarilla; se usan cuatro regiones (verde, mancha, pigmentado y pétalo sin pigmento), con 9 flores blancas elegidas a la vista (precisión de F-41).
