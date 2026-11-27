@@ -309,6 +309,7 @@ Cada decisión que cambia cómo se miden, procesan, interpretan o guardan los da
 - **Precisa**: F-27, F-33.
 - **Estado**: vigente.
 
+- **Precisión (2026-11-26)**: en el Random Forest, la búsqueda anidada usa una submuestra equilibrada de 500 píxeles por foto (de la muestra de 2000) y 10 combinaciones aleatorias; la combinación elegida se reentrena con los 2000 píxeles por foto. La rejilla se limitó a hojas de al menos 10 píxeles por la memoria del equipo, y el óptimo quedó en ese extremo. Los pliegues de `results/tables/articulo/2.1-jep-random-forest-pixel/pliegues_accesiones.csv` los usan todos los métodos entrenados.
 ### F-38 · Métodos de segmentación de flores
 - **Fecha**: 2026-11-25
 - **Decisión**: se comparan cuatro métodos en las 804 fotos de flor, evaluados en la rejilla de trabajo del método clásico: (1) el pipeline clásico de reglas (`scripts/procesar_flores.py`), como línea base; (2) un Random Forest por píxel con rasgos de color (Lab y HSV) y de textura a varias escalas, como método de aprendizaje automático; (3) una U-Net con codificador MobileNetV2 preentrenado en ImageNet, entrenada en CPU, como método de aprendizaje profundo; (4) SAM ViT-B sin entrenar, como modelo fundacional, con una indicación tomada del método clásico: su recuadro ampliado con un margen fijo y un punto positivo en el centroide de su máscara. El Random Forest y la U-Net se entrenan con las máscaras clásicas filtradas por avisos de calidad, de las accesiones de entrenamiento de cada pliegue.

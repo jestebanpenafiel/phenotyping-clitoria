@@ -4,6 +4,15 @@ Registro cronológico del trabajo, una entrada por sesión, la más reciente arr
 
 ---
 
+## 2026-11-26 · Notebook 2.1: Random Forest por píxel
+
+- **Pliegues**: 5 pliegues por accesión, estratificados por día y color, para todos los métodos entrenados (F-37).
+- **Rasgos**: 31 por píxel (color, color suavizado, bordes, curvatura, distancia al fondo, luminosidad relativa y textura).
+- **Búsqueda anidada**: 10 combinaciones con una submuestra de 500 píxeles por foto; la misma gana en los 5 pliegues; el mínimo de píxeles por hoja es lo que más importa (precisión de F-37).
+- **Predicción**: las 804 fotos (fuera de pliegue y modelo final); reproduce al clásico, como se espera de un método que aprende de él.
+- **Memoria**: el kernel acumuló memoria y el equipo se ralentizó; se reanudó tras reiniciarlo. Los tiempos se comparan con medianas.
+- **Siguiente**: decidir el uso de la GPU (NVIDIA MX550) y seguir con SAM (2.3) y la U-Net (2.2).
+
 ## 2026-11-26 · Notebook 2.0: método clásico y entorno
 
 - **Entorno**: librerías de la U-Net, SAM y COCO instaladas; pesos de SAM ViT-B en `models/sam/`, excluidos de Git.
