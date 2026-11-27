@@ -4,6 +4,14 @@ Registro cronológico del trabajo, una entrada por sesión, la más reciente arr
 
 ---
 
+## 2026-11-27 · Notebook 1.2: control del contorno
+
+- **Exportaciones**: contorno y partes de las dos personas exportados de Roboflow; Roboflow renombró las 10 imágenes de flores dobles del proyecto de A con el código de B, y se reasignan con el manifiesto.
+- **Referencia**: 50 máscaras de contorno, de la persona principal de cada flor (precisión de F-36); corrigen al clásico en sus muescas, en las azules pálidas y en la sombra de las flores pálidas.
+- **Acuerdo entre personas**: IoU mediano 0,989 y HD95 mediano 0,22 mm en las 10 flores dobles; techo optimista por la propuesta común de Smart Select.
+- **Tiempos**: contorno 1,6 min por flor y partes 5,1, con dos correcciones de horas registradas (F-39).
+- **Siguiente**: control de las partes (1.3) y U-Net en la GPU (2.2).
+
 ## 2026-11-27 · Notebook 2.3: SAM ViT-B
 
 - **GPU**: PyTorch con CUDA 12.6 instalado sin cambiar las demás librerías; la NVIDIA MX550 (2 GB) funciona, pero SAM casi no se acelera en ella por falta de memoria, y se ejecutó en CPU (P-13, precisión de F-39).

@@ -1,0 +1,7 @@
+persona,numero_sesion,sesion,fecha,hora_inicio,hora_fin,imagenes,minutos_excel,minutos,minutos_por_imagen,correccion
+A,1,contorno,2026-11-25,18:42,19:54,29,72.0,72.0,2.48,
+A,2,partes,2026-11-25,23:50,02:30,29,3040.0,160.0,5.52,cruzó la medianoche: +24 h
+B,1,contorno,2026-11-25,21:50,22:15,31,25.0,25.0,0.81,
+B,2,partes,2026-11-25,23:50,01:02,15,145452.0,72.0,4.8,hora_fin 01:02 confirmada por la anotadora; en el Excel quedó mal escrita; cruzó la medianoche: +24 h
+B,3,partes,2026-11-26,15:06,15:50,6,44.0,44.0,7.33,
+B,4,partes,2026-11-26,17:44,18:12,10,28.0,28.0,2.8,
