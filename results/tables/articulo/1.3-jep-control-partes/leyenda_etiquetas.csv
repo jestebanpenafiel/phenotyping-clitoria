@@ -1,0 +1,6 @@
+valor,region,definicion
+0,fondo,fuera del contorno de la flor
+1,pigmentado,"resto del contorno sin verde ni mancha, en flores de color"
+2,pétalo sin pigmento,"resto del contorno sin verde ni mancha, en flores blancas o crema"
+3,mancha central,zona_clara anotada: halo blanco y amarillo en flores de color; solo el amarillo en blancas
+4,verde,verde anotado recortado con el contorno; en un solape con la zona clara gana la zona clara

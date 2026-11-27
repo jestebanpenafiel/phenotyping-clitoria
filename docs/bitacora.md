@@ -4,6 +4,14 @@ Registro cronológico del trabajo, una entrada por sesión, la más reciente arr
 
 ---
 
+## 2026-11-27 · Notebook 1.3: control de las partes
+
+- **Flores blancas**: las dos personas anotaron solo la mancha amarilla; se usan cuatro regiones (verde, mancha, pigmentado y pétalo sin pigmento), con 9 flores blancas elegidas a la vista (precisión de F-41).
+- **Referencia**: 50 imágenes de etiquetas de partes y las 60 por persona; tablas de proporciones, acuerdo, flores blancas y leyenda.
+- **Acuerdo entre personas**: alto en pétalo sin pigmento, verde y pigmentado (0,92 a 0,96); 0,70 en la mancha, en parte por una diferencia de definición (zonas crema junto a la quilla) que se declara.
+- **Hito H1**: referencia de contorno y partes completa.
+- **Siguiente**: U-Net en la GPU (2.2) y evaluación de las máscaras (2.4).
+
 ## 2026-11-27 · Notebook 1.2: control del contorno
 
 - **Exportaciones**: contorno y partes de las dos personas exportados de Roboflow; Roboflow renombró las 10 imágenes de flores dobles del proyecto de A con el código de B, y se reasignan con el manifiesto.
