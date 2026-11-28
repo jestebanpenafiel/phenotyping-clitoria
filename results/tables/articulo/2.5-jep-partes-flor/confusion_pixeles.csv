@@ -1,0 +1,37 @@
+modelo,tipo,referencia,prediccion,pixeles,pct_fila
+reglas,color,pigmentado,pigmentado,1987844,96.15820717624841
+reglas,color,pigmentado,zona clara,57982,2.8047699761617286
+reglas,color,pigmentado,verde,21438,1.037022847589858
+reglas,color,zona clara,pigmentado,67334,19.78084606345476
+reglas,color,zona clara,zona clara,133766,39.29670975323149
+reglas,color,zona clara,verde,139300,40.92244418331375
+reglas,color,verde,pigmentado,534,0.22084184580772698
+reglas,color,verde,zona clara,32112,13.280287177111852
+reglas,color,verde,verde,209156,86.49887097708041
+reglas,blanca,pigmentado,pigmentado,0,0.0
+reglas,blanca,pigmentado,zona clara,0,0.0
+reglas,blanca,pigmentado,verde,0,0.0
+reglas,blanca,zona clara,pigmentado,196,0.04547574356321012
+reglas,blanca,zona clara,zona clara,351988,81.66793890473063
+reglas,blanca,zona clara,verde,78815,18.28658535170615
+reglas,blanca,verde,pigmentado,0,0.0
+reglas,blanca,verde,zona clara,100,0.1827886232360898
+reglas,blanca,verde,verde,54608,99.81721137676391
+Random Forest,color,pigmentado,pigmentado,1898146,91.81923547258599
+Random Forest,color,pigmentado,zona clara,151231,7.315514612550695
+Random Forest,color,pigmentado,verde,17887,0.8652499148633169
+Random Forest,color,zona clara,pigmentado,17035,5.004406580493537
+Random Forest,color,zona clara,zona clara,315023,92.54494712103408
+Random Forest,color,zona clara,verde,8342,2.4506462984723854
+Random Forest,color,verde,pigmentado,344,0.14226515909711251
+Random Forest,color,verde,zona clara,5007,2.0707024755791927
+Random Forest,color,verde,verde,236451,97.7870323653237
+Random Forest,blanca,pigmentado,pigmentado,0,0.0
+Random Forest,blanca,pigmentado,zona clara,0,0.0
+Random Forest,blanca,pigmentado,verde,0,0.0
+Random Forest,blanca,zona clara,pigmentado,2634,0.6111383089055891
+Random Forest,blanca,zona clara,zona clara,421523,97.80138701017867
+Random Forest,blanca,zona clara,verde,6842,1.587474680915733
+Random Forest,blanca,verde,pigmentado,15,0.027418293485413466
+Random Forest,blanca,verde,zona clara,579,1.0583461285369598
+Random Forest,blanca,verde,verde,54114,98.91423557797762
