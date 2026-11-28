@@ -4,6 +4,13 @@ Registro cronológico del trabajo, una entrada por sesión, la más reciente arr
 
 ---
 
+## 2026-11-28 · Notebook 3.4: robustez y comparabilidad de los rasgos
+
+- **Pruebas de F-47**: estabilidad técnica, acuerdo entre métodos, invariancia, repetibilidad biológica (F-12) y validez, en 18 rasgos de tamaño, forma y Fourier.
+- **Invariancia**: el ancho del estandarte se calcula ahora por intersección con el contorno (precisión de F-46).
+- **Resultado**: tamaño y alargamiento robustos; la forma fina (Fourier, circularidad) depende del trazado del borde de cada método; la solidez es robusta con control de calidad de la máscara.
+- **Siguiente**: máscara frente a descriptor (3.3), color (3.2) y estructura de la colección con los rasgos robustos (4.0).
+
 ## 2026-11-27 · Notebook 3.1: cierre
 
 - **Pedúnculo**: la detección por tramo recto fallaba en flores de lado; nueva detección con esqueleto y color, revisada a la vista en 99 fotos y común a los cuatro métodos (precisión de F-46). Se corrigió y archivó una versión con IMG_0465 mal asignada.
