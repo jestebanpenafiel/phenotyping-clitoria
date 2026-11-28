@@ -4,6 +4,14 @@ Registro cronológico del trabajo, una entrada por sesión, la más reciente arr
 
 ---
 
+## 2026-11-28 · Notebook 3.2 (anexo): paleta de color
+
+- **Método**: el de las paletas de la tabla de semillas, sin sus datos: vocabulario común de colores y paletas propias por accesión (F-52).
+- **Resultado**: cuatro colores comunes (blanco crema, verde amarillento, violeta azulado claro y violeta oscuro), con proporciones robustas; el violeta claro es información nueva, independiente de las fracciones pigmentada y verde.
+- **Para 4.0**: bloque de color con el color del pétalo y la paleta; sin las fracciones (precisión de F-50).
+- **Para 2.5**: la fracción verde podría contar el pétalo crema como verde en las flores blancas.
+- **Siguiente**: partes de la flor (2.5).
+
 ## 2026-11-28 · Notebook 3.2: color de la flor y códigos RHS
 
 - **Color con los cuatro métodos**: reproducible desde la caché; independiente del método (ΔE2000 < 1 en el 99,7 % de las flores).
