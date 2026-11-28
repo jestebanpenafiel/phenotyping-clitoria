@@ -4,10 +4,17 @@ Registro cronológico del trabajo, una entrada por sesión, la más reciente arr
 
 ---
 
+## 2026-11-28 · Notebook 0.5: inventario de color
+
+- **Códigos RHS**: 24 códigos del estandarte; cinco números concentran casi todas las flores; 27 accesiones polimórficas.
+- **Color**: reproducible exactamente desde la caché con las funciones del pipeline.
+- **Alcance**: color (3.2) y partes (2.5) completos; estructura con encoder (F-50). Las familias de color se definen en el plan de 3.2.
+- **Siguiente**: color con las cuatro máscaras, familias de color por accesión y validación frente al código RHS (3.2).
+
 ## 2026-11-28 · Notebook 3.3: máscara frente a descriptor
 
 - **Plan**: fijado antes de calcular (F-49), con la referencia (50 flores), con el consenso (358 flores), dentro de cada flor y entre métodos.
-- **Resultado**: la calidad de la máscara explica las diferencias entre métodos (Spearman -0,48 y -0,58), pero no el error frente al calibrador, que domina la medida manual.
+- **Resultado**: las diferencias entre métodos vienen sobre todo de la convención de borde de SAM y, en menor medida, de la calidad de la máscara (Spearman de -0,15 a -0,30 dentro de cada método); la calidad de la máscara no predice el error frente al calibrador, que domina la medida manual.
 - **Figuras**: guion de la presentación acordado (P04 a P16); borrador de P13.
 - **Siguiente**: decidir el alcance del color (3.2) y las partes (2.5); estructura de la colección (4.0).
 
