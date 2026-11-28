@@ -8,7 +8,7 @@ Registro cronológico del trabajo, una entrada por sesión, la más reciente arr
 
 - **Reglas de color**: bien en el pigmentado; mal en la zona clara (la mancha amarilla sale verde) y en el verde de las blancas (el crema sale verde).
 - **Random Forest con la posición en la flor**: al nivel de las anotadoras en el pigmentado y la zona clara; la posición a lo largo del eje es el rasgo más importante; los errores, en los límites entre partes (F-53).
-- **Curvas de aprendizaje** (exploratorio): más flores apenas mejoran; limita la convención de la mancha (P-25); sin flores blancas en el entrenamiento, el modelo aprende un atajo de posición.
+- **Curvas de aprendizaje** (exploratorio): más flores apenas mejoran; limita la convención de la mancha (P-25); entrenado solo con B, el modelo pinta un anillo violeta en las blancas trazadas por B, por una causa no determinada (P-25); el modelo final no lo hace.
 - **Colección**: partes coherentes en una muestra sin referencia; proporciones estables y repetibles; un rasgo repetible puede estar sesgado.
 - **Encoder**: características de ResNet-50, MobileNetV2 y un autoencoder extraídas durante la noche (F-50).
 - **Siguiente**: estructura de la colección con rasgos a mano y encoders (4.0).
