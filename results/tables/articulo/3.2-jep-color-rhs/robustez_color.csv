@@ -1,0 +1,15 @@
+rasgo,1_ICC_tecnico,2_Lin_min_metodos,3_invariancia,4_r_media_F12,4_IC,4_nivel_F12,clasificacion_F47,nota
+petalo_L,0.9998859802246183,0.9999822353401062,por construcción,0.9133337576172663,"[0.84, 0.96]",robusto,robusto,invariancia por construcción: estadísticos del conjunto de píxeles; erosión con núcleo cuadrado
+petalo_a,0.9999252965521847,0.9999771717090494,por construcción,0.9003046768125902,"[0.83, 0.95]",robusto,robusto,invariancia por construcción: estadísticos del conjunto de píxeles; erosión con núcleo cuadrado
+petalo_b,0.9999322634501538,0.999949603685549,por construcción,0.9096609308577086,"[0.82, 0.96]",robusto,robusto,invariancia por construcción: estadísticos del conjunto de píxeles; erosión con núcleo cuadrado
+petalo_croma,0.9999088650371629,0.9999438574061621,por construcción,0.8986312220097097,"[0.81, 0.95]",robusto,robusto,invariancia por construcción: estadísticos del conjunto de píxeles; erosión con núcleo cuadrado
+petalo_tono,0.9999760485476198,0.9999731298126621,por construcción,0.9324333115077327,"[0.85, 0.97]",robusto,robusto,invariancia por construcción: estadísticos del conjunto de píxeles; erosión con núcleo cuadrado
+L_med,0.999757597619552,0.9999663426127855,por construcción,0.9092616503187576,"[0.84, 0.95]",robusto,robusto,invariancia por construcción: estadísticos del conjunto de píxeles; erosión con núcleo cuadrado
+a_med,0.9998258997623937,0.9998899507882244,por construcción,0.8944861142817893,"[0.82, 0.94]",robusto,robusto,invariancia por construcción: estadísticos del conjunto de píxeles; erosión con núcleo cuadrado
+b_med,0.99991563946454,0.9996176312017184,por construcción,0.905519613028223,"[0.82, 0.95]",robusto,robusto,invariancia por construcción: estadísticos del conjunto de píxeles; erosión con núcleo cuadrado
+croma,0.9998317856163926,0.999705544012471,por construcción,0.8928259332989498,"[0.80, 0.95]",robusto,robusto,invariancia por construcción: estadísticos del conjunto de píxeles; erosión con núcleo cuadrado
+L_sd,0.9985745550890686,0.9990222402177202,por construcción,0.8543700599292611,"[0.78, 0.90]",robusto,robusto,invariancia por construcción: estadísticos del conjunto de píxeles; erosión con núcleo cuadrado
+croma_sd,0.9939438533761864,0.9947114607694532,por construcción,0.663063907536878,"[0.50, 0.76]",con cautela,robusto,invariancia por construcción: estadísticos del conjunto de píxeles; erosión con núcleo cuadrado
+L_iqr,0.9989019496514089,0.99897374060005,por construcción,0.8565734998661575,"[0.80, 0.90]",robusto,robusto,invariancia por construcción: estadísticos del conjunto de píxeles; erosión con núcleo cuadrado
+frac_pigmentada,0.9999662908800652,0.9999321612702988,por construcción,0.9112341590271014,"[0.83, 0.96]",robusto,robusto,invariancia por construcción: estadísticos del conjunto de píxeles; erosión con núcleo cuadrado
+frac_verde,0.999748192266435,0.9989392659236583,por construcción,0.942563875063011,"[0.79, 0.98]",robusto,robusto,invariancia por construcción: estadísticos del conjunto de píxeles; erosión con núcleo cuadrado

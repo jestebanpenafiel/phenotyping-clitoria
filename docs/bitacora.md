@@ -4,6 +4,14 @@ Registro cronológico del trabajo, una entrada por sesión, la más reciente arr
 
 ---
 
+## 2026-11-28 · Notebook 3.2: color de la flor y códigos RHS
+
+- **Color con los cuatro métodos**: reproducible desde la caché; independiente del método (ΔE2000 < 1 en el 99,7 % de las flores).
+- **Robustez**: los 14 rasgos de color son robustos y más repetibles entre flores que el tamaño (precisión de F-47).
+- **Familias**: dos familias por accesión (blancas y de color); dentro del color, un gradiente continuo de luminosidad.
+- **Validación frente al RHS**: la imagen reproduce el grupo (blanco frente a color) y el orden de los números y letras de la carta (F-51).
+- **Siguiente**: paleta de color por accesión (figura), partes de la flor (2.5) y estructura con encoder (4.0).
+
 ## 2026-11-28 · Notebook 0.5: inventario de color
 
 - **Códigos RHS**: 24 códigos del estandarte; cinco números concentran casi todas las flores; 27 accesiones polimórficas.

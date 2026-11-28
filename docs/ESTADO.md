@@ -18,7 +18,7 @@ Caracterización por imagen de la colección de *Clitoria ternatea* del banco de
 | 0 · Recapitulación | 0.1 a 0.4 cerrados (F-34); 0.5 hecho: inventario RHS y color reproducible desde la caché |
 | 1 · Referencia | cerrada: partición (F-33), exportación, referencia del contorno (1.2) y de las partes (1.3) de las 50 flores de prueba (F-36, F-41) |
 | 2 · Segmentación | 2.0 a 2.4 hechos: máscaras de los cuatro métodos, evaluación frente a la referencia y costos (F-44); 2.5 por hacer (F-37, F-38, F-41) |
-| 3 · Descriptores | 3.0 y 3.1 hechos: correspondencia revisada, definiciones de F-46 y validación frente al calibrador (métodos equivalentes; F-48); 3.4 hecho: tamaño y alargamiento robustos, forma fina dependiente del método (F-47); 3.3 hecho: la calidad de la máscara no predice el error frente al calibrador; las diferencias entre métodos vienen sobre todo de la convención de borde (F-49); 3.2 por hacer (F-40, F-41) |
+| 3 · Descriptores | 3.0 y 3.1 hechos: correspondencia revisada, definiciones de F-46 y validación frente al calibrador (métodos equivalentes; F-48); 3.4 hecho: tamaño y alargamiento robustos, forma fina dependiente del método (F-47); 3.3 hecho: la calidad de la máscara no predice el error frente al calibrador; las diferencias entre métodos vienen sobre todo de la convención de borde (F-49); 3.2 hecho: color robusto e independiente del método; reproduce el grupo y el orden RHS (F-51) |
 | 4 · Estructura | por hacer, versión ligera |
 | 5 · Datos y comunicación | por hacer (F-43) |
 
