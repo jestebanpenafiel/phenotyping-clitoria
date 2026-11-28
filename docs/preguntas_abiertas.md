@@ -19,6 +19,8 @@ Lo que todavía no sabemos, no hemos verificado o no hemos decidido. Cada pregun
 - **Lo que falta**: comprobar qué incluye la medida de imagen. Si en las fotos el peciolo o el pedúnculo quedaron cortados, o la máscara no los recoge, eso explicaría que la imagen mida menos en hoja y flor. Se comprueba revisando máscaras.
 - **Hoja (2026-11-24)**: la imagen recoge la lámina y parte del peciolo: frente al largo manual sin peciolo, el sesgo cambia de signo, y la diferencia entre imagen y calibrador se relaciona con la longitud del peciolo. Probablemente la segmentación pierde la parte más fina del peciolo; falta confirmarlo en las máscaras. En vaina, el calibrador mide el ancho máximo (P-23). Evidencia: notebook `0.3-jep-validacion-repetibilidad`, celdas 0.3-C17 y 0.3-C29.
 
+- **Ancho de flor (2026-11-27)**: el calibrador midió el ancho en la parte más ancha del estandarte (dato del autor). La imagen lo reproduce con la cuerda más ancha perpendicular al eje en la mitad distal (F-46).
+- **Flor (2026-11-27)**: según el Cuadro 1 del borrador anterior, el largo de la flor se midió desde el pedúnculo hasta la punta del estandarte, y el ancho en la sección más ancha del estandarte; la imagen lo reproduce con F-46. Queda abierto el estado de la flor al medirla (P-24).
 ### P-05 · ¿Dónde está la tabla de equivalencias RHS a CIELAB?
 - **Pregunta**: un registro dice que los valores CIELAB publicados de la carta RHS no bastaron y que se construyó una tabla propia con fotos del proyecto. No se ha localizado el archivo.
 - **Por qué importa**: es la referencia para traducir el color medido a códigos RHS.
@@ -108,6 +110,14 @@ Lo que todavía no sabemos, no hemos verificado o no hemos decidido. Cada pregun
 
 ---
 
+### P-24 · ¿En qué estado estaba la flor al medirla con el calibrador?
+- **Pregunta**: ¿se cortó o acortó el pedúnculo entre la medida y la foto? ¿Se midió el estandarte sin aplanar, con su curvatura natural?
+- **Por qué importa**: con las definiciones de F-46, el calibrador sigue midiendo de 3 a 10 mm más de largo y varios mm menos de ancho que la imagen en muchas flores, con la flor bien segmentada y el eje bien detectado. Ninguna definición de la imagen corrige una diferencia en el estado de la flor; sin saberlo, el acuerdo absoluto no se puede interpretar del todo.
+- **Cómo se resuelve**: preguntar a quien hizo la medición en campo; si no se sabe, declararlo como limitación y apoyar las conclusiones en la correlación y en la comparación entre métodos, que no dependen del sesgo.
+- **Evidencia**: notebook ``3.1-jep-tamano-calibrador``, celdas 3.1-C02a y 3.1-C02b.
+- **Relacionada con**: P-01, F-46.
+
+- **Diagnóstico (2026-11-27)**: el desfase no viene de la imagen: no se relaciona con la escala de la foto (Spearman 0,07) ni con el día (razón del largo de 0,90 a 0,93 en los seis días) ni con el tamaño de la flor; la segmentación coincide con la referencia trazada a mano; la escala se verificó de forma independiente en vaina (P-23). El desfase es estable entre accesiones (una razón estimada en unas accesiones lo elimina en otras; F-48). En el largo, el calibrador tiene al menos tanto error aleatorio como la imagen: ICC entre flores de una accesión 0,37 frente a 0,50 (diferencia +0,14, IC 95 % 0,00 a 0,25); en el ancho son equivalentes (+0,02, IC -0,08 a 0,12). Una prueba con el largo del pedúnculo visible fue inconclusa (medida aproximada mal definida por las bractéolas). Evidencia: 3.1-C06 a C08. El experimento de calibración con flores frescas (fotografiar y medir con el protocolo, con un objeto de tamaño conocido) no es posible antes de la entrega y queda para el artículo para CIAT.
 ## Resueltas
 
 ### P-23 · ¿Qué midió el calibrador como ancho de vaina? — resuelta 2026-11-24

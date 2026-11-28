@@ -4,6 +4,15 @@ Registro cronológico del trabajo, una entrada por sesión, la más reciente arr
 
 ---
 
+## 2026-11-27 · Notebook 3.1 (avance): tamaño frente al calibrador
+
+- **Primera validación**: los cuatro métodos difieren entre sí en 0,1 a 0,3 mm, y del calibrador en 3 a 8 mm; el orden entre métodos dependía del signo del sesgo.
+- **Definición de los rasgos**: el rectángulo de área mínima se orienta en diagonal y subestima el largo; nuevas definiciones por el protocolo del borrador anterior (F-46): largo sobre el eje anatómico y ancho en la parte más ancha del estandarte. El sesgo del largo pasa de -8 a -5 mm.
+- **Diagnóstico del desfase**: no viene de la escala, del día, del tamaño ni de la segmentación; es estable entre accesiones y su causa queda abierta (P-24). En el largo, la imagen distingue las accesiones al menos tan bien como el calibrador.
+- **Calibración**: razón con validación cruzada por accesión; dos resultados principales, sin calibrar (sesgo) y calibrado (reproducción del valor manual y comparación entre métodos) (F-48, decidida tras ver los resultados).
+- **Criterio de robustez de los rasgos**: cinco pruebas fijadas antes de calcular (F-47).
+- **Siguiente**: comparación entre métodos calibrada, diferencias grandes (F-35) y robustez de los rasgos (3.4).
+
 ## 2026-11-27 · Notebook 3.0: descriptores por método y correspondencia revisada
 
 - **Descriptores**: los cuatro métodos con la misma geometría del clásico, por foto y por flor.
