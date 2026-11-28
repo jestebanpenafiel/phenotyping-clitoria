@@ -1,0 +1,55 @@
+analisis,descriptor,calidad,metodo,n,rho,IC_inf,IC_sup
+"1 · prueba (referencia), todas",largo,IoU con la referencia,clásico,50,-0.08187274909963986,-0.3075560311930811,0.1634817166977512
+"1 · prueba (referencia), solo primera foto",largo,IoU con la referencia,clásico,48,-0.053842813721233174,-0.29123973174279794,0.19187844241650348
+"1 · prueba (referencia), todas",largo,IoU con la referencia,Random Forest,50,-0.08168067226890756,-0.3339691695280007,0.17804693159016824
+"1 · prueba (referencia), solo primera foto",largo,IoU con la referencia,Random Forest,48,-0.04722101606600087,-0.3053976559589514,0.21402014879935713
+"1 · prueba (referencia), todas",largo,IoU con la referencia,U-Net,50,-0.1221128451380552,-0.370147889135918,0.13594695231306053
+"1 · prueba (referencia), solo primera foto",largo,IoU con la referencia,U-Net,48,-0.11517585757707338,-0.36757086910392056,0.15139672224917172
+"1 · prueba (referencia), todas",largo,IoU con la referencia,SAM,50,-0.10405762304921969,-0.40370522015021415,0.21511376738127497
+"1 · prueba (referencia), solo primera foto",largo,IoU con la referencia,SAM,48,-0.08999131567520624,-0.4063880133720714,0.23942814136340984
+"1 · prueba (referencia), todas",largo,IoU con la referencia,cuatro juntos,200,-0.0734238355958899,-0.24161496799567625,0.0890210515107564
+"1 · prueba (referencia), solo primera foto",largo,IoU con la referencia,cuatro juntos,192,-0.05772047852860593,-0.23300568460895613,0.11206959891847704
+"1 · prueba (referencia), todas",largo,HD95 con la referencia,clásico,50,-0.03990396158463385,-0.2929559466974749,0.21317818237834404
+"1 · prueba (referencia), solo primera foto",largo,HD95 con la referencia,clásico,48,-0.05112896222318714,-0.31420833860661357,0.21049228498234934
+"1 · prueba (referencia), todas",largo,HD95 con la referencia,Random Forest,50,0.0012965186074429772,-0.3237883704637838,0.29308726317226375
+"1 · prueba (referencia), solo primera foto",largo,HD95 con la referencia,Random Forest,48,-0.009769865392965696,-0.3355752241086704,0.2847870082368493
+"1 · prueba (referencia), todas",largo,HD95 con la referencia,U-Net,50,0.0114765906362545,-0.3151457648224624,0.31869289097134296
+"1 · prueba (referencia), solo primera foto",largo,HD95 con la referencia,U-Net,48,0.0031480677377333914,-0.3352217170001637,0.3115163318113015
+"1 · prueba (referencia), todas",largo,HD95 con la referencia,SAM,50,0.03606242496998799,-0.2608585901875199,0.3510165533338171
+"1 · prueba (referencia), solo primera foto",largo,HD95 con la referencia,SAM,48,0.021602257924446373,-0.2862303162590078,0.3492756775108813
+"1 · prueba (referencia), todas",largo,HD95 con la referencia,cuatro juntos,200,0.0014033713942797855,-0.22363343515326856,0.21715251240021682
+"1 · prueba (referencia), solo primera foto",largo,HD95 con la referencia,cuatro juntos,192,-0.004436482768203807,-0.23714504409622236,0.22374540985074096
+"1 · prueba (referencia), todas",ancho,IoU con la referencia,clásico,50,0.3028571428571428,0.03716454774008237,0.5122239432352933
+"1 · prueba (referencia), solo primera foto",ancho,IoU con la referencia,clásico,48,0.29939209726443766,0.03992074691799481,0.5149910096454893
+"1 · prueba (referencia), todas",ancho,IoU con la referencia,Random Forest,50,0.3812244897959184,0.10653330953601339,0.5951021324992135
+"1 · prueba (referencia), solo primera foto",ancho,IoU con la referencia,Random Forest,48,0.39806773773339127,0.11786332582646719,0.6122959014969737
+"1 · prueba (referencia), todas",ancho,IoU con la referencia,U-Net,50,0.2632893157262905,-0.054847858481949716,0.4934015529809866
+"1 · prueba (referencia), solo primera foto",ancho,IoU con la referencia,U-Net,48,0.24717759444203216,-0.06464822097270811,0.49326717556493543
+"1 · prueba (referencia), todas",ancho,IoU con la referencia,SAM,50,0.16100840336134453,-0.1193385574546415,0.4116625196406689
+"1 · prueba (referencia), solo primera foto",ancho,IoU con la referencia,SAM,48,0.17064698219713417,-0.11190596567143127,0.4332743742347725
+"1 · prueba (referencia), todas",ancho,IoU con la referencia,cuatro juntos,200,0.24246306157653943,0.03764499634164259,0.40994256864724143
+"1 · prueba (referencia), solo primera foto",ancho,IoU con la referencia,cuatro juntos,192,0.24612585790630176,0.039992980520847154,0.42459832921534324
+"1 · prueba (referencia), todas",ancho,HD95 con la referencia,clásico,50,-0.13258103241296518,-0.3529182301646997,0.12655512780078365
+"1 · prueba (referencia), solo primera foto",ancho,HD95 con la referencia,clásico,48,-0.1387320885801129,-0.38070869518836925,0.1278586863976615
+"1 · prueba (referencia), todas",ancho,HD95 con la referencia,Random Forest,50,-0.08773109243697479,-0.3362365874915284,0.2035077948586379
+"1 · prueba (referencia), solo primera foto",ancho,HD95 con la referencia,Random Forest,48,-0.10616587060356056,-0.3763005785240164,0.18811326446079196
+"1 · prueba (referencia), todas",ancho,HD95 con la referencia,U-Net,50,0.005714285714285714,-0.24926179797583428,0.2988695920678954
+"1 · prueba (referencia), solo primera foto",ancho,HD95 con la referencia,U-Net,48,-0.011723838471558836,-0.28260740230739745,0.2899813453437568
+"1 · prueba (referencia), todas",ancho,HD95 con la referencia,SAM,50,-0.07073229291716686,-0.29703671462026304,0.1884746987710317
+"1 · prueba (referencia), solo primera foto",ancho,HD95 con la referencia,SAM,48,-0.07946157186278767,-0.3170583042770512,0.18681916339291504
+"1 · prueba (referencia), todas",ancho,HD95 con la referencia,cuatro juntos,200,-0.0795241289875605,-0.2655071003373013,0.1207325785475244
+"1 · prueba (referencia), solo primera foto",ancho,HD95 con la referencia,cuatro juntos,192,-0.08775724073859748,-0.28983957969781704,0.12085928220410683
+2 · colección (consenso),largo,IoU con el consenso,clásico,358,-0.06268357547653287,-0.16799680230278255,0.05201426647001645
+2 · colección (consenso),largo,IoU con el consenso,Random Forest,358,-0.07574375979052862,-0.1903456030999724,0.04680529760093074
+2 · colección (consenso),largo,IoU con el consenso,U-Net,358,-0.13617901993433032,-0.2435544353240176,-0.024820704160448778
+2 · colección (consenso),largo,IoU con el consenso,SAM,358,0.07961949816262698,-0.01719187012463582,0.17694545886151175
+2 · colección (consenso),largo,IoU con el consenso,cuatro juntos,1432,-0.05334862439420475,-0.11021579080139447,0.0046838467857690785
+2 · colección (consenso),ancho,IoU con el consenso,clásico,358,-0.003240330694453907,-0.11773812587731407,0.10114200744970898
+2 · colección (consenso),ancho,IoU con el consenso,Random Forest,358,0.014170022749922552,-0.1035492238764002,0.1286908398157183
+2 · colección (consenso),ancho,IoU con el consenso,U-Net,358,0.0064679767738159205,-0.11903431988059841,0.13031806395086035
+2 · colección (consenso),ancho,IoU con el consenso,SAM,358,0.0308993300561693,-0.08624401247983146,0.14534790850873144
+2 · colección (consenso),ancho,IoU con el consenso,cuatro juntos,1432,0.006793162411520248,-0.051112238133985445,0.06004927936713115
+3 · dentro de la flor,largo,IoU con el consenso (centrado),cuatro juntos,1432,-0.022484357846752977,-0.0867001586173958,0.038779426973948844
+3 · dentro de la flor,ancho,IoU con el consenso (centrado),cuatro juntos,1432,0.008934713523782445,-0.05395752834365491,0.07933312818265222
+4 · entre métodos,largo,IoU con el consenso,cuatro juntos,1440,-0.4801451664746038,-0.5280127015032872,-0.431745325998953
+4 · entre métodos,ancho,IoU con el consenso,cuatro juntos,1440,-0.5816956300859295,-0.6206684420401876,-0.5417286315249865

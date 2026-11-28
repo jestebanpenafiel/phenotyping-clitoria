@@ -401,3 +401,12 @@ Cada decisión que cambia cómo se miden, procesan, interpretan o guardan los da
 - **Estado**: vigente.
 
 - **Resultado con la versión 2 (2026-11-27)**: MAE calibrado de 3,32 a 3,37 mm en el largo y de 2,76 mm en el ancho en los cuatro métodos; con un 95 % de confianza, las diferencias entre métodos son menores de 0,09 mm en el largo y de 0,03 mm en el ancho (Friedman p = 0,025 y 0,089; ninguna diferencia con Wilcoxon y Holm). Factores finales: largo x1,088 a x1,095; ancho x0,967 a x0,975 (`validacion_calibrada.csv`, `comparacion_metodos.csv`).
+
+### F-49 · Plan de análisis: ¿el acuerdo de la máscara predice el error del descriptor?
+- **Fecha**: 2026-11-28, fijado antes de calcular.
+- **Decisión**: con el largo y el ancho de F-46 (``rasgos_flor_por_flor.csv`` de 3.4, primera foto) y su error absoluto calibrado fuera de pliegue frente al calibrador (F-48): (1) en las 50 flores de prueba, relación de Spearman entre el acuerdo de la máscara con la referencia (IoU y HD95, 2.4) y el error, por método y con los cuatro juntos; (2) en las 358 flores del análisis principal, lo mismo con el IoU de cada máscara con el consenso de 3 de 4 métodos (3.4); (3) dentro de cada flor, relación entre las diferencias de calidad de máscara y de error entre métodos (valores centrados en la media de la flor), que elimina la variación entre flores y el error común del calibrador; (4) relación entre la calidad de la máscara y la diferencia entre el método y la mediana de los cuatro, que no depende del calibrador. Intervalos del 95 % por remuestreo de accesiones (2000 réplicas, semilla 2026).
+- **Resultado esperado, escrito antes de calcular**: relación clara en (4) y débil o nula en (1) a (3), porque el error frente al calibrador lo domina la medida manual (3.1).
+- **Motivo**: es la última pregunta del objetivo 2 (``propuesta_articulo.md``).
+- **Estado**: vigente.
+
+- **Resultado (2026-11-28)**: se cumple lo previsto. Entre métodos (4), la calidad de la máscara explica la diferencia con la mediana de los métodos (Spearman -0,48 en el largo y -0,58 en el ancho). Frente al calibrador no predice el error calibrado: colección -0,05 y 0,01 (IC con el cero); dentro de cada flor -0,02 y 0,01; con la referencia, largo -0,07. En el ancho con la referencia, relación positiva inesperada (+0,24, IC 0,04 a 0,41), no confirmada con el HD95 y entre 40 pruebas; [RESULTADO DE LA COMPROBACIÓN POR COLOR]. Para medir tamaño basta una máscara que pase un control de calidad básico (`relaciones_mascara_descriptor.csv`; notebook 3.3).

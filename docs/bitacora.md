@@ -4,6 +4,13 @@ Registro cronológico del trabajo, una entrada por sesión, la más reciente arr
 
 ---
 
+## 2026-11-28 · Notebook 3.3: máscara frente a descriptor
+
+- **Plan**: fijado antes de calcular (F-49), con la referencia (50 flores), con el consenso (358 flores), dentro de cada flor y entre métodos.
+- **Resultado**: la calidad de la máscara explica las diferencias entre métodos (Spearman -0,48 y -0,58), pero no el error frente al calibrador, que domina la medida manual.
+- **Figuras**: guion de la presentación acordado (P04 a P16); borrador de P13.
+- **Siguiente**: decidir el alcance del color (3.2) y las partes (2.5); estructura de la colección (4.0).
+
 ## 2026-11-28 · Notebook 3.4: robustez y comparabilidad de los rasgos
 
 - **Pruebas de F-47**: estabilidad técnica, acuerdo entre métodos, invariancia, repetibilidad biológica (F-12) y validez, en 18 rasgos de tamaño, forma y Fourier.
