@@ -1,0 +1,100 @@
+id,foto,accesion,flor,motivo_revision,decision,confianza,nota,x,y,origen
+1,IMG_9902.JPG,CIAT17364,1.0,"largo v1-v3 > 2 mm, eje > 30° del Feret",2,alta,postura: flor de lado con las alas extendidas,828.0,244.0,revisado: 2
+2,IMG_9903.JPG,CIAT17364,1.0,"largo v1-v3 > 2 mm, eje > 30° del Feret",2,alta,postura: flor de lado con las alas extendidas,783.0,272.0,revisado: 2
+3,IMG_9904.JPG,CIAT17364,1.0,eje > 30° del Feret,ambos,alta,postura: flor de lado con las alas extendidas,783.0,271.0,revisado: ambos
+4,IMG_9905.JPG,CIAT17364,2.0,largo v1-v3 > 2 mm,2,alta,,752.0,217.0,revisado: 2
+5,IMG_9906.JPG,CIAT17364,2.0,largo v1-v3 > 2 mm,2,alta,,753.0,219.0,revisado: 2
+6,IMG_0065.JPG,CIAT21699,2.0,v3 recurre a v1,ambos,alta,,867.0,637.0,revisado: ambos
+7,IMG_0066.JPG,CIAT21699,2.0,v3 recurre a v1,ambos,alta,,867.0,637.0,revisado: ambos
+8,IMG_0070.JPG,CIAT21700,1.0,v3 recurre a v1,ambos,alta,,876.0,626.0,revisado: ambos
+9,IMG_0078.JPG,CIAT21702,2.0,v3 recurre a v1,ambos,alta,,855.0,632.0,revisado: ambos
+10,IMG_0104.JPG,CIAT21815,3.0,largo v1-v3 > 2 mm,2,alta,,923.0,648.0,revisado: 2
+11,IMG_0105.JPG,CIAT21815,3.0,largo v1-v3 > 2 mm,2,alta,,904.0,680.0,revisado: 2
+12,IMG_0124.JPG,CIAT22274,2.0,v3 recurre a v1,ambos,alta,,879.0,653.0,revisado: ambos
+13,IMG_0125.JPG,CIAT22274,2.0,v3 recurre a v1,ambos,alta,,879.0,656.0,revisado: ambos
+14,IMG_0129.JPG,CIAT22420,1.0,v3 recurre a v1,ambos,alta,,895.0,573.0,revisado: ambos
+15,IMG_0130.JPG,CIAT22420,2.0,v3 recurre a v1,ambos,alta,,891.0,624.0,revisado: ambos
+16,IMG_0131.JPG,CIAT22420,2.0,v3 recurre a v1,ambos,alta,,890.0,624.0,revisado: ambos
+17,IMG_0132.JPG,CIAT22420,2.0,v3 recurre a v1,ambos,alta,,890.0,626.0,revisado: ambos
+18,IMG_0134.JPG,CIAT22420,3.0,v3 recurre a v1,ambos,alta,,908.0,592.0,revisado: ambos
+19,IMG_0136.JPG,CIAT22450,1.0,tomas de la flor > 2 mm,ambos,alta,la foto conserva el tallo unido; en las siguientes tomas está recortado,878.0,620.0,revisado: ambos
+20,IMG_0142.JPG,CIAT22450,1.0,tomas de la flor > 2 mm,ambos,alta,,874.0,680.0,revisado: ambos
+21,IMG_0143.JPG,CIAT22450,1.0,tomas de la flor > 2 mm,ambos,alta,,875.0,679.0,revisado: ambos
+22,IMG_0177.JPG,CIAT22614,1.0,v3 recurre a v1,ambos,alta,,889.0,710.0,revisado: ambos
+23,IMG_0178.JPG,CIAT22614,1.0,v3 recurre a v1,ambos,alta,,916.0,714.0,revisado: ambos
+24,IMG_0197.JPG,CIAT22617,1.0,v3 recurre a v1,ambos,alta,,930.0,723.0,revisado: ambos
+25,IMG_0198.JPG,CIAT22617,1.0,v3 recurre a v1,ambos,alta,,928.0,687.0,revisado: ambos
+26,IMG_0217.JPG,CIAT22618,2.0,v3 recurre a v1,ambos,alta,,932.0,586.0,revisado: ambos
+27,IMG_0218.JPG,CIAT22618,2.0,v3 recurre a v1,ambos,alta,,931.0,589.0,revisado: ambos
+28,IMG_0206.JPG,CIAT22619,1.0,v3 recurre a v1,ambos,alta,,904.0,637.0,revisado: ambos
+29,IMG_0235.JPG,CIAT22622,1.0,v3 recurre a v1,ambos,alta,,840.0,639.0,revisado: ambos
+30,IMG_0240.JPG,CIAT22623,1.0,v3 recurre a v1,ambos,alta,,832.0,619.0,revisado: ambos
+31,IMG_0283.JPG,CIAT22626,3.0,v3 recurre a v1,ambos,alta,,873.0,625.0,revisado: ambos
+32,IMG_0288.JPG,CIAT22627,2.0,v3 recurre a v1,ambos,alta,,913.0,640.0,revisado: ambos
+33,IMG_0332.JPG,CIAT32154,2.0,v3 recurre a v1,ambos,alta,,901.0,716.0,revisado: ambos
+34,IMG_0343.JPG,CIAT32156,1.0,v3 recurre a v1,ambos,alta,,856.0,680.0,revisado: ambos
+35,IMG_0349.JPG,CIAT32157,1.0,v3 recurre a v1,ambos,alta,,867.0,725.0,revisado: ambos
+36,IMG_0350.JPG,CIAT32157,1.0,v3 recurre a v1,ambos,alta,,894.0,693.0,revisado: ambos
+37,IMG_0460.JPG,CIAT32161,1.0,"largo v1-v3 > 2 mm, tomas de la flor > 2 mm",2,alta,,823.0,323.0,revisado: 2
+38,IMG_0461.JPG,CIAT32161,1.0,"largo v1-v3 > 2 mm, tomas de la flor > 2 mm, eje > 30° del Feret",2,alta,,767.0,317.0,revisado: 2
+39,IMG_0462.JPG,CIAT32161,1.0,"v3 recurre a v1, tomas de la flor > 2 mm, eje > 30° del Feret",copiar:37,media,,823.0,323.0,copiado de IMG_0460.JPG (IoU 0.979)
+40,IMG_0463.JPG,CIAT32161,1.0,"largo v1-v3 > 2 mm, tomas de la flor > 2 mm",2,alta,,806.0,325.0,revisado: 2
+41,IMG_0464.JPG,CIAT32161,1.0,"v3 recurre a v1, tomas de la flor > 2 mm, eje > 30° del Feret",copiar:40,media,,806.0,325.0,copiado de IMG_0463.JPG (IoU 0.966)
+42,IMG_0465.JPG,CIAT32161,2.0,"v3 recurre a v1, eje > 30° del Feret",copiar:43,media,,,,ninguno: la copia de IMG_0466.JPG no procede (IoU 0.847)
+43,IMG_0466.JPG,CIAT32161,2.0,"v3 recurre a v1, eje > 30° del Feret",ambos,alta,,818.0,311.0,revisado: ambos
+44,IMG_0467.JPG,CIAT32161,3.0,"v3 recurre a v1, tomas de la flor > 2 mm, eje > 30° del Feret",copiar:45,media,,844.0,262.0,copiado de IMG_0468.JPG (IoU 0.978)
+45,IMG_0468.JPG,CIAT32161,3.0,"largo v1-v3 > 2 mm, tomas de la flor > 2 mm",2,alta,,844.0,262.0,revisado: 2
+46,IMG_0501.JPG,CIAT32167,2.0,v3 recurre a v1,ambos,alta,,785.0,273.0,revisado: ambos
+47,IMG_0502.JPG,CIAT32167,2.0,v3 recurre a v1,ambos,alta,,784.0,275.0,revisado: ambos
+48,IMG_0555.JPG,CIAT32178,2.0,v3 recurre a v1,ambos,alta,,811.0,279.0,revisado: ambos
+49,IMG_0556.JPG,CIAT32178,3.0,largo v1-v3 > 2 mm,2,alta,,813.0,248.0,revisado: 2
+50,IMG_0557.JPG,CIAT32178,3.0,largo v1-v3 > 2 mm,2,alta,,814.0,245.0,revisado: 2
+51,IMG_0565.JPG,CIAT32179,2.0,largo v1-v3 > 2 mm,2,alta,,815.0,211.0,revisado: 2
+52,IMG_0566.JPG,CIAT32179,2.0,largo v1-v3 > 2 mm,2,alta,,816.0,206.0,revisado: 2
+53,IMG_0593.JPG,CIAT32185,2.0,tomas de la flor > 2 mm,2,alta,,790.0,242.0,revisado: 2
+54,IMG_0594.JPG,CIAT32185,2.0,tomas de la flor > 2 mm,1,media,,774.0,304.0,revisado: 1
+55,IMG_0609.JPG,CIAT32186,3.0,v3 recurre a v1,ambos,alta,,765.0,301.0,revisado: ambos
+56,IMG_0619.JPG,CIAT32188,2.0,largo v1-v3 > 2 mm,2,alta,,795.0,243.0,revisado: 2
+57,IMG_0634.JPG,CIAT32190,1.0,v3 recurre a v1,ambos,alta,,829.0,310.0,revisado: ambos
+58,IMG_0635.JPG,CIAT32190,2.0,v3 recurre a v1,ambos,alta,,787.0,260.0,revisado: ambos
+59,IMG_0653.JPG,CIAT32194,1.0,v3 recurre a v1,ambos,alta,,849.0,293.0,revisado: ambos
+60,IMG_0654.JPG,CIAT32194,2.0,v3 recurre a v1,ambos,alta,,868.0,264.0,revisado: ambos
+61,IMG_0684.JPG,CIAT32199,3.0,v3 recurre a v1,ambos,alta,,812.0,267.0,revisado: ambos
+62,IMG_0693.JPG,CIAT32200,2.0,largo v1-v3 > 2 mm,2,alta,postura: alas extendidas,824.0,323.0,revisado: 2
+63,IMG_0694.JPG,CIAT32200,3.0,v3 recurre a v1,ambos,alta,,795.0,341.0,revisado: ambos
+64,IMG_0695.JPG,CIAT32200,3.0,v3 recurre a v1,ambos,alta,,795.0,340.0,revisado: ambos
+65,IMG_0696.JPG,CIAT32204,1.0,v3 recurre a v1,ambos,alta,,811.0,313.0,revisado: ambos
+66,IMG_0715.JPG,CIAT32205,3.0,v3 recurre a v1,ambos,alta,,861.0,293.0,revisado: ambos
+67,IMG_0716.JPG,CIAT32205,3.0,v3 recurre a v1,ambos,alta,,863.0,260.0,revisado: ambos
+68,IMG_9757.JPG,CIAT768,1.0,v3 recurre a v1,ambos,alta,,819.0,722.0,revisado: ambos
+69,IMG_9771.JPG,CIAT772,2.0,tomas de la flor > 2 mm,2,alta,flor vuelta a fotografiar tras una pausa: cambio real por marchitez,727.0,700.0,revisado: 2
+70,IMG_9772.JPG,CIAT772,2.0,tomas de la flor > 2 mm,2,alta,flor vuelta a fotografiar tras una pausa: cambio real por marchitez,727.0,701.0,revisado: 2
+71,IMG_9773.JPG,CIAT772,3.0,tomas de la flor > 2 mm,2,alta,flor vuelta a fotografiar tras una pausa: cambio real por marchitez,803.0,749.0,revisado: 2
+72,IMG_9774.JPG,CIAT772,3.0,tomas de la flor > 2 mm,2,alta,flor vuelta a fotografiar tras una pausa: cambio real por marchitez,804.0,749.0,revisado: 2
+73,IMG_9775.JPG,CIAT772,3.0,tomas de la flor > 2 mm,2,alta,flor vuelta a fotografiar tras una pausa: cambio real por marchitez,828.0,745.0,revisado: 2
+74,IMG_9776.JPG,CIAT772,3.0,tomas de la flor > 2 mm,2,alta,flor vuelta a fotografiar tras una pausa: cambio real por marchitez,821.0,747.0,revisado: 2
+75,IMG_9777.JPG,CIAT772,3.0,tomas de la flor > 2 mm,2,alta,flor vuelta a fotografiar tras una pausa: cambio real por marchitez,865.0,743.0,revisado: 2
+76,IMG_9778.JPG,CIAT772,3.0,tomas de la flor > 2 mm,2,alta,flor vuelta a fotografiar tras una pausa: cambio real por marchitez,866.0,742.0,revisado: 2
+77,IMG_9779.JPG,CIAT772,3.0,tomas de la flor > 2 mm,2,alta,flor vuelta a fotografiar tras una pausa: cambio real por marchitez,865.0,742.0,revisado: 2
+78,IMG_9780.JPG,CIAT772,3.0,tomas de la flor > 2 mm,2,alta,flor vuelta a fotografiar tras una pausa: cambio real por marchitez,862.0,742.0,revisado: 2
+79,IMG_9781.JPG,CIAT772,3.0,tomas de la flor > 2 mm,2,alta,flor vuelta a fotografiar tras una pausa: cambio real por marchitez,865.0,740.0,revisado: 2
+80,IMG_9782.JPG,CIAT772,3.0,tomas de la flor > 2 mm,2,alta,flor vuelta a fotografiar tras una pausa: cambio real por marchitez,866.0,741.0,revisado: 2
+81,IMG_9783.JPG,CIAT772,3.0,tomas de la flor > 2 mm,2,alta,flor vuelta a fotografiar tras una pausa: cambio real por marchitez,868.0,741.0,revisado: 2
+82,IMG_9784.JPG,CIAT772,3.0,tomas de la flor > 2 mm,2,alta,flor vuelta a fotografiar tras una pausa: cambio real por marchitez,865.0,741.0,revisado: 2
+83,IMG_9785.JPG,CIAT772,3.0,tomas de la flor > 2 mm,2,alta,flor vuelta a fotografiar tras una pausa: cambio real por marchitez,865.0,741.0,revisado: 2
+84,IMG_9786.JPG,CIAT772,3.0,tomas de la flor > 2 mm,2,alta,flor vuelta a fotografiar tras una pausa: cambio real por marchitez,865.0,740.0,revisado: 2
+85,IMG_9787.JPG,CIAT772,3.0,tomas de la flor > 2 mm,2,alta,flor vuelta a fotografiar tras una pausa: cambio real por marchitez,862.0,740.0,revisado: 2
+86,IMG_9789.JPG,CIAT772,2.0,tomas de la flor > 2 mm,2,alta,flor vuelta a fotografiar tras una pausa: cambio real por marchitez,813.0,739.0,revisado: 2
+87,IMG_9790.JPG,CIAT772,2.0,tomas de la flor > 2 mm,2,alta,flor vuelta a fotografiar tras una pausa: cambio real por marchitez,814.0,738.0,revisado: 2
+88,IMG_9791.JPG,CIAT772,3.0,tomas de la flor > 2 mm,2,alta,flor vuelta a fotografiar tras una pausa: cambio real por marchitez,828.0,738.0,revisado: 2
+89,IMG_9806.JPG,CIAT7757,3.0,"largo v1-v3 > 2 mm, eje > 30° del Feret",1,alta,,770.0,594.0,revisado: 1
+90,IMG_9808.JPG,CIAT7757,3.0,largo v1-v3 > 2 mm,1,alta,,773.0,595.0,revisado: 1
+91,IMG_9834.JPG,CIAT7759,3.0,v3 recurre a v1,ambos,alta,,819.0,726.0,revisado: ambos
+92,IMG_9856.JPG,CIAT9135,1.0,v3 recurre a v1,ambos,alta,,822.0,659.0,revisado: ambos
+93,IMG_9869.JPG,CIAT9336,3.0,v3 recurre a v1,ambos,media,,783.0,636.0,revisado: ambos
+94,IMG_9870.JPG,CIAT9336,3.0,v3 recurre a v1,ambos,media,,782.0,635.0,revisado: ambos
+95,IMG_9893.JPG,CIAT9434,2.0,v3 recurre a v1,ambos,alta,,814.0,656.0,revisado: ambos
+96,IMG_9898.JPG,CIAT9466,1.0,v3 recurre a v1,ambos,alta,,765.0,663.0,revisado: ambos
+97,IMG_9817.JPG,CIAT955,2.0,largo v1-v3 > 2 mm,1,media,ningún candidato en la punta; v1 deja el eje casi vertical,865.0,656.0,revisado: 1
+98,IMG_9818.JPG,CIAT955,2.0,largo v1-v3 > 2 mm,1,media,ídem #97,982.0,612.0,revisado: 1
+99,IMG_9819.JPG,CIAT955,2.0,largo v1-v3 > 2 mm,1,media,ídem #97,865.0,677.0,revisado: 1

@@ -4,6 +4,14 @@ Registro cronológico del trabajo, una entrada por sesión, la más reciente arr
 
 ---
 
+## 2026-11-27 · Notebook 3.1: cierre
+
+- **Pedúnculo**: la detección por tramo recto fallaba en flores de lado; nueva detección con esqueleto y color, revisada a la vista en 99 fotos y común a los cuatro métodos (precisión de F-46). Se corrigió y archivó una versión con IMG_0465 mal asignada.
+- **Resultado**: los cuatro métodos son equivalentes frente al calibrador (diferencias < 0,09 mm en el largo y < 0,03 mm en el ancho, calibrados).
+- **Repetibilidad**: en el largo la imagen distingue las accesiones mejor que el calibrador (ICC 0,53 frente a 0,37), también sin el efecto del día y con los cuatro métodos; en el ancho son equivalentes.
+- **Diferencias grandes**: largo, sobre todo posibles errores del calibrador; ancho, sobre todo la variedad de alas agrandadas con las alas extendidas (precisión de F-35).
+- **Siguiente**: robustez de los rasgos (3.4, F-47) y máscara frente a descriptor (3.3).
+
 ## 2026-11-27 · Notebook 3.1 (avance): tamaño frente al calibrador
 
 - **Primera validación**: los cuatro métodos difieren entre sí en 0,1 a 0,3 mm, y del calibrador en 3 a 8 mm; el orden entre métodos dependía del signo del sesgo.
