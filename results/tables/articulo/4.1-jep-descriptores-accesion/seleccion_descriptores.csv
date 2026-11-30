@@ -1,0 +1,31 @@
+,rasgo,grupo_redundancia,r_media_F12,elegido,familia
+0,largo,0,0.7720430156844851,False,imagen interpretable
+1,ancho,0,0.7995135519824422,False,imagen interpretable
+2,razon_LA,0,0.7286825954831243,False,imagen interpretable
+3,area,0,0.7955784392043951,False,imagen interpretable
+4,perimetro,0,0.8289464371358903,True,imagen interpretable
+5,area_envolvente,0,0.8041398900589528,False,imagen interpretable
+6,efd_d1,0,0.813829787574925,False,imagen interpretable
+7,solidez,1,0.6526483739375905,True,imagen interpretable
+8,petalo_L,2,0.9133337576172664,False,imagen interpretable
+9,petalo_a,2,0.9003046768125902,False,imagen interpretable
+10,paleta_C1_clr,2,0.9042091433217208,False,imagen interpretable
+11,paleta_C4_clr,2,0.8687469169409713,False,imagen interpretable
+12,partes_pigmentado_clr,2,0.9171228614544428,False,imagen interpretable
+13,partes_zona_clara_clr,2,0.918529013187659,True,imagen interpretable
+14,petalo_b,3,0.9096609308577086,True,imagen interpretable
+15,paleta_C2_clr,4,0.9239749950109092,True,imagen interpretable
+16,partes_verde_clr,4,0.7983978532031204,False,imagen interpretable
+17,paleta_C3_clr,5,0.78044700542413,True,imagen interpretable
+0,Flower Length (mm),0,0.6974152913272461,True,manual
+1,Flower Width (mm),1,0.8310509892738667,True,manual
+2,Calyx Length (mm),2,0.7376473654792879,True,manual
+3,Calyx Width (mm),3,0.7668060641932811,True,manual
+4,Wing Length (mm),4,0.9347816880238794,True,manual
+5,Wing Width (mm),5,0.9528202142510172,True,manual
+6,Vexillum Length (mm),6,0.839625955107138,True,manual
+7,Vexillum Width (mm),7,0.8337007641465923,True,manual
+8,Pistil Length (mm),8,0.8333368017411913,True,manual
+9,Pistil Width (mm),9,0.802155788975741,True,manual
+10,Style Length (mm),10,0.7613117304615372,True,manual
+11,Stamen Length (mm),11,0.8875685310388174,True,manual

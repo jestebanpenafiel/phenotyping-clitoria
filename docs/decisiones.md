@@ -463,3 +463,12 @@ Cada decisión que cambia cómo se miden, procesan, interpretan o guardan los da
 - **Terminología**: descriptores manuales, rasgos de imagen interpretables y características profundas.
 - **Precisa**: F-25, F-50.
 - **Estado**: vigente.
+
+- **Precisión del nivel (2026-11-29, antes de calcular el nivel completo)**: el análisis principal se hace en toda la colección (incluidas las accesiones blancas); el de las accesiones de color queda como secundario (4.0-C10b). Motivo: excluir las blancas solo se justificaba en los conjuntos con color, donde la separación blanca frente a color es conocida (F-51) y tapa la estructura fina; en los conjuntos sin color, excluirlas retiraba el 15 % de la colección y su variación de tamaño y forma (en 4.0-C03 apareció un grupo de 5 blancas pequeñas). Decidido después de ver el nivel de color, y declarado así; la regla de decisión, las métricas y los nulos no cambian. La redundancia de los descriptores manuales se calcula en toda la colección.
+
+### F-55 · Organización de la etapa 4: exploración y notebooks ejecutables
+- **Fecha**: 2026-11-29.
+- **Decisión**: el notebook 4.0 queda como exploración: respalda F-50 y F-54, que citan sus celdas, pero no se ejecuta de principio a fin (celdas corregidas por otras, funciones redefinidas y variables que cambian de valor). Los resultados válidos se reproducen en dos notebooks ejecutables, que leen solo tablas guardadas y terminan con una comprobación frente a la exploración: **4.1-jep-descriptores-accesion** (las tres familias de descriptores por accesión, los factores y el diagnóstico de los encoders) y **4.2-jep-tipos-florales** (F-54 en toda la colección como análisis principal y en las accesiones de color como secundario, con sus figuras). El Grad-CAM de 4.1 usa direcciones fenotípicas (alas agrandadas frente al resto, P-20; blancas frente a color), no grupos. Las cifras de la etapa 4 salen de las tablas de 4.1 y 4.2.
+- **Motivo**: trazabilidad y reproducibilidad del repositorio; cada cifra de la presentación con un notebook limpio detrás.
+- **Precisa**: F-23, F-54.
+- **Estado**: vigente.

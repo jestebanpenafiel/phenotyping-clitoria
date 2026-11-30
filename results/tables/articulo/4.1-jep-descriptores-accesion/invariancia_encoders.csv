@@ -1,0 +1,16 @@
+encoder,perturbacion,cambio_relativo
+resnet50,voltear,0.39463162
+resnet50,girar +10,0.4495962
+resnet50,girar -10,0.51479006
+resnet50,"escala 1,05",0.46924606
+resnet50,"escala 0,95",0.42383832
+mobilenetv2,voltear,0.37709236
+mobilenetv2,girar +10,0.48629588
+mobilenetv2,girar -10,0.467998
+mobilenetv2,"escala 1,05",0.4219183
+mobilenetv2,"escala 0,95",0.35819387
+autoencoder,voltear,0.5940585
+autoencoder,girar +10,0.4133675
+autoencoder,girar -10,0.4425652
+autoencoder,"escala 1,05",0.22217798
+autoencoder,"escala 0,95",0.21996991
