@@ -4,6 +4,21 @@ Registro cronológico del trabajo, una entrada por sesión, la más reciente arr
 
 ---
 
+## 2026-11-29 · Notebook 4.2: tipos florales
+
+- **Análisis**: F-54 en toda la colección y en las de color, con k-means, Ward y HDBSCAN, nulos, estabilidad de Hennig y variabilidad con la semilla.
+- **Resultado**: tres tipos florales (blancas frente a color, blancas pequeñas y variedad de alas agrandadas) y el resto continuo; el encoder agrupa como las medidas manuales y ve las alas agrandadas que los rasgos de imagen no ven.
+- **Estructura jerárquica**: el árbol de las tres familias juntas, cortado en 4 grupos, reproduce las cuatro clases (ARI 0,96): primero el color, después el tamaño o el ala.
+- **Limitaciones**: el nulo barajado rompe las correlaciones (k-means corta el continuo); las decisiones en el límite dependen de la semilla.
+- **Siguiente**: conjunto de datos (5.0), figuras y cifras (5.1), demostración de inferencia (5.2) y presentación.
+
+## 2026-11-29 · Notebook 4.1: descriptores por accesión y diagnóstico de los encoders
+
+- **Reorganización**: el 4.0 queda como exploración; los resultados válidos se rehacen en notebooks ejecutables (F-55). El nivel principal de F-54 pasa a toda la colección.
+- **Tres familias de descriptores**: 6 rasgos de imagen, 12 descriptores manuales y las características de tres encoders; todo reproduce la exploración.
+- **Encoders**: sensibles al giro; captan el color y el tamaño, no la forma fina; las redes preentrenadas miran las alas y el pétalo.
+- **Registro**: Cortex XDR bloquea los bloques largos de PowerShell; el registro se hace desde Python.
+
 ## 2026-11-28 · Notebook 2.5: partes de la flor
 
 - **Reglas de color**: bien en el pigmentado; mal en la zona clara (la mancha amarilla sale verde) y en el verde de las blancas (el crema sale verde).

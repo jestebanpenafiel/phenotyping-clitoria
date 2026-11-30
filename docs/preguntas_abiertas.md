@@ -88,6 +88,7 @@ Lo que todavía no sabemos, no hemos verificado o no hemos decidido. Cada pregun
 - **Relacionada con**: F-24, F-25.
 - **Respuesta parcial (2026-11-24)**: la variedad de alas agrandadas (F-16) se puede definir solo por fenotipo: ancho de ala del calibrador mayor que el doble de la mediana de la colección, con un hueco natural entre las accesiones que lo cumplen (`VA-85`) y las demás. Es un primer morfotipo fenotípico; falta decidir si entra como factor de contraste en el objetivo 3 (F-25). Evidencia: `0.3-jep-validacion-repetibilidad`, celdas 0.3-C24 y 0.3-C25.
 
+- **Precisión (2026-11-29, 4.2)**: en toda la colección aparece un segundo morfotipo fenotípico, las blancas pequeñas (5 o 6 accesiones; flores pequeñas en todos sus órganos), sin color y con los descriptores manuales, firme en todas las semillas; la variedad de alas agrandadas se mantiene como tipo dentro de las flores de color, con estabilidad en el límite. La colección tiene una estructura jerárquica de dos niveles: color, y después tamaño o ala. Ambos morfotipos se definen solo con fenotipo (F-24).
 ### P-22 · ¿Puede la imagen contar los folíolos?
 - **Pregunta**: el conteo de folíolos de la imagen (`n_foliolos`) no concuerda con el del calibrador: subestima y apenas se correlaciona, probablemente porque los folíolos que se tocan se unen en la máscara.
 - **Por qué importa**: el número de folíolos es un descriptor de la colección que hoy no se obtiene de la imagen.
