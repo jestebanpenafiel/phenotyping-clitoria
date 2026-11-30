@@ -80,6 +80,7 @@ Lo que todavía no sabemos, no hemos verificado o no hemos decidido. Cada pregun
 - **Cómo se resuelve**: definir la agrupación antes de ver los resultados de la etapa 4 y registrarla como decisión.
 - **Relacionada con**: F-25.
 
+- **Respuesta (2026-11-28, antes de agrupar)**: regiones por continente: América (COL, MEX, ATG, DOM, BRA, PER, KNA, BLZ, GTM; 22 accesiones con flor), Asia (THA, VNM; 8) y África (KEN; 4). Solo 34 de las 126 accesiones con flor tienen pasaporte; el contraste por región es exploratorio y las accesiones sin país no entran en él. Decisión en F-50.
 ### P-20 · ¿Cómo se definen morfotipos fenotípicos?
 - **Pregunta**: qué criterio solo fenotípico define morfotipos (por ejemplo, la variedad de alas agrandadas, F-16), sin usar los grupos de redundancia genética.
 - **Por qué importa**: el objetivo 3 los necesita como factor de contraste; los grupos R1 a R6 son genéticos (F-24).

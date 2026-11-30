@@ -1,0 +1,601 @@
+fila,columna,ARI,nivel,metodo
+M,M,1.0,toda la colección,k-means
+I,M,0.40741400819818213,toda la colección,k-means
+E,M,0.7365565296855813,toda la colección,k-means
+M+I+E,M,0.40741400819818213,toda la colección,k-means
+M sin color,M,1.0,toda la colección,k-means
+I sin color,M,0.21335454505280835,toda la colección,k-means
+M+I sin color,M,1.0,toda la colección,k-means
+ref · white vs coloured,M,0.3830974829561407,toda la colección,k-means
+ref · enlarged wings,M,-0.04559748427672956,toda la colección,k-means
+ref · small whites,M,0.8970660894525092,toda la colección,k-means
+M,I,0.40741400819818213,toda la colección,k-means
+I,I,1.0,toda la colección,k-means
+E,I,0.37905159324624554,toda la colección,k-means
+M+I+E,I,1.0,toda la colección,k-means
+M sin color,I,0.40741400819818213,toda la colección,k-means
+I sin color,I,0.06793493785144741,toda la colección,k-means
+M+I sin color,I,0.40741400819818213,toda la colección,k-means
+ref · white vs coloured,I,0.9579588709953302,toda la colección,k-means
+ref · enlarged wings,I,-0.060417037961147745,toda la colección,k-means
+ref · small whites,I,0.3471989802007603,toda la colección,k-means
+M,E,0.7365565296855813,toda la colección,k-means
+I,E,0.37905159324624554,toda la colección,k-means
+E,E,1.0,toda la colección,k-means
+M+I+E,E,0.37905159324624554,toda la colección,k-means
+M sin color,E,0.7365565296855813,toda la colección,k-means
+I sin color,E,0.13982235684171748,toda la colección,k-means
+M+I sin color,E,0.7365565296855813,toda la colección,k-means
+ref · white vs coloured,E,0.35629741103110646,toda la colección,k-means
+ref · enlarged wings,E,-0.04877630865008425,toda la colección,k-means
+ref · small whites,E,0.6274834437086093,toda la colección,k-means
+M,M+I+E,0.40741400819818213,toda la colección,k-means
+I,M+I+E,1.0,toda la colección,k-means
+E,M+I+E,0.37905159324624554,toda la colección,k-means
+M+I+E,M+I+E,1.0,toda la colección,k-means
+M sin color,M+I+E,0.40741400819818213,toda la colección,k-means
+I sin color,M+I+E,0.06793493785144741,toda la colección,k-means
+M+I sin color,M+I+E,0.40741400819818213,toda la colección,k-means
+ref · white vs coloured,M+I+E,0.9579588709953302,toda la colección,k-means
+ref · enlarged wings,M+I+E,-0.060417037961147745,toda la colección,k-means
+ref · small whites,M+I+E,0.3471989802007603,toda la colección,k-means
+M,M sin color,1.0,toda la colección,k-means
+I,M sin color,0.40741400819818213,toda la colección,k-means
+E,M sin color,0.7365565296855813,toda la colección,k-means
+M+I+E,M sin color,0.40741400819818213,toda la colección,k-means
+M sin color,M sin color,1.0,toda la colección,k-means
+I sin color,M sin color,0.21335454505280835,toda la colección,k-means
+M+I sin color,M sin color,1.0,toda la colección,k-means
+ref · white vs coloured,M sin color,0.3830974829561407,toda la colección,k-means
+ref · enlarged wings,M sin color,-0.04559748427672956,toda la colección,k-means
+ref · small whites,M sin color,0.8970660894525092,toda la colección,k-means
+M,I sin color,0.21335454505280835,toda la colección,k-means
+I,I sin color,0.06793493785144741,toda la colección,k-means
+E,I sin color,0.13982235684171748,toda la colección,k-means
+M+I+E,I sin color,0.06793493785144741,toda la colección,k-means
+M sin color,I sin color,0.21335454505280835,toda la colección,k-means
+I sin color,I sin color,1.0,toda la colección,k-means
+M+I sin color,I sin color,0.21335454505280835,toda la colección,k-means
+ref · white vs coloured,I sin color,0.08417515704724132,toda la colección,k-means
+ref · enlarged wings,I sin color,0.1483936541605904,toda la colección,k-means
+ref · small whites,I sin color,0.22993556815819946,toda la colección,k-means
+M,M+I sin color,1.0,toda la colección,k-means
+I,M+I sin color,0.40741400819818213,toda la colección,k-means
+E,M+I sin color,0.7365565296855813,toda la colección,k-means
+M+I+E,M+I sin color,0.40741400819818213,toda la colección,k-means
+M sin color,M+I sin color,1.0,toda la colección,k-means
+I sin color,M+I sin color,0.21335454505280835,toda la colección,k-means
+M+I sin color,M+I sin color,1.0,toda la colección,k-means
+ref · white vs coloured,M+I sin color,0.3830974829561407,toda la colección,k-means
+ref · enlarged wings,M+I sin color,-0.04559748427672956,toda la colección,k-means
+ref · small whites,M+I sin color,0.8970660894525092,toda la colección,k-means
+M,ref · white vs coloured,0.3830974829561407,toda la colección,k-means
+I,ref · white vs coloured,0.9579588709953302,toda la colección,k-means
+E,ref · white vs coloured,0.35629741103110646,toda la colección,k-means
+M+I+E,ref · white vs coloured,0.9579588709953302,toda la colección,k-means
+M sin color,ref · white vs coloured,0.3830974829561407,toda la colección,k-means
+I sin color,ref · white vs coloured,0.08417515704724132,toda la colección,k-means
+M+I sin color,ref · white vs coloured,0.3830974829561407,toda la colección,k-means
+ref · white vs coloured,ref · white vs coloured,1.0,toda la colección,k-means
+ref · enlarged wings,ref · white vs coloured,-0.060366817927668286,toda la colección,k-means
+ref · small whites,ref · white vs coloured,0.3257734930917446,toda la colección,k-means
+M,ref · enlarged wings,-0.04559748427672956,toda la colección,k-means
+I,ref · enlarged wings,-0.060417037961147745,toda la colección,k-means
+E,ref · enlarged wings,-0.04877630865008425,toda la colección,k-means
+M+I+E,ref · enlarged wings,-0.060417037961147745,toda la colección,k-means
+M sin color,ref · enlarged wings,-0.04559748427672956,toda la colección,k-means
+I sin color,ref · enlarged wings,0.1483936541605904,toda la colección,k-means
+M+I sin color,ref · enlarged wings,-0.04559748427672956,toda la colección,k-means
+ref · white vs coloured,ref · enlarged wings,-0.060366817927668286,toda la colección,k-means
+ref · enlarged wings,ref · enlarged wings,1.0,toda la colección,k-means
+ref · small whites,ref · enlarged wings,-0.041691174740606546,toda la colección,k-means
+M,ref · small whites,0.8970660894525092,toda la colección,k-means
+I,ref · small whites,0.3471989802007603,toda la colección,k-means
+E,ref · small whites,0.6274834437086093,toda la colección,k-means
+M+I+E,ref · small whites,0.3471989802007603,toda la colección,k-means
+M sin color,ref · small whites,0.8970660894525092,toda la colección,k-means
+I sin color,ref · small whites,0.22993556815819946,toda la colección,k-means
+M+I sin color,ref · small whites,0.8970660894525092,toda la colección,k-means
+ref · white vs coloured,ref · small whites,0.3257734930917446,toda la colección,k-means
+ref · enlarged wings,ref · small whites,-0.041691174740606546,toda la colección,k-means
+ref · small whites,ref · small whites,1.0,toda la colección,k-means
+M,M,1.0,toda la colección,Ward
+I,M,0.9579588709953302,toda la colección,Ward
+E,M,0.8990224978124663,toda la colección,Ward
+M+I+E,M,0.9579588709953302,toda la colección,Ward
+M sin color,M,0.3257734930917446,toda la colección,Ward
+I sin color,M,0.04800225070933671,toda la colección,Ward
+M+I sin color,M,0.3830974829561407,toda la colección,Ward
+ref · white vs coloured,M,0.9177807868222935,toda la colección,Ward
+ref · enlarged wings,M,-0.060366817927668286,toda la colección,Ward
+ref · small whites,M,0.3257734930917446,toda la colección,Ward
+M,I,0.9579588709953302,toda la colección,Ward
+I,I,1.0,toda la colección,Ward
+E,I,0.9385120349278231,toda la colección,Ward
+M+I+E,I,1.0,toda la colección,Ward
+M sin color,I,0.3471989802007603,toda la colección,Ward
+I sin color,I,0.048265631663550176,toda la colección,Ward
+M+I sin color,I,0.40741400819818213,toda la colección,Ward
+ref · white vs coloured,I,0.9579588709953302,toda la colección,Ward
+ref · enlarged wings,I,-0.060417037961147745,toda la colección,Ward
+ref · small whites,I,0.3471989802007603,toda la colección,Ward
+M,E,0.8990224978124663,toda la colección,Ward
+I,E,0.9385120349278231,toda la colección,Ward
+E,E,1.0,toda la colección,Ward
+M+I+E,E,0.9385120349278231,toda la colección,Ward
+M sin color,E,0.3576176183531434,toda la colección,Ward
+I sin color,E,0.05537260830860764,toda la colección,Ward
+M+I sin color,E,0.42217426047913315,toda la colección,Ward
+ref · white vs coloured,E,0.8990224978124663,toda la colección,Ward
+ref · enlarged wings,E,-0.06419999578186625,toda la colección,Ward
+ref · small whites,E,0.3576176183531434,toda la colección,Ward
+M,M+I+E,0.9579588709953302,toda la colección,Ward
+I,M+I+E,1.0,toda la colección,Ward
+E,M+I+E,0.9385120349278231,toda la colección,Ward
+M+I+E,M+I+E,1.0,toda la colección,Ward
+M sin color,M+I+E,0.3471989802007603,toda la colección,Ward
+I sin color,M+I+E,0.048265631663550176,toda la colección,Ward
+M+I sin color,M+I+E,0.40741400819818213,toda la colección,Ward
+ref · white vs coloured,M+I+E,0.9579588709953302,toda la colección,Ward
+ref · enlarged wings,M+I+E,-0.060417037961147745,toda la colección,Ward
+ref · small whites,M+I+E,0.3471989802007603,toda la colección,Ward
+M,M sin color,0.3257734930917446,toda la colección,Ward
+I,M sin color,0.3471989802007603,toda la colección,Ward
+E,M sin color,0.3576176183531434,toda la colección,Ward
+M+I+E,M sin color,0.3471989802007603,toda la colección,Ward
+M sin color,M sin color,1.0,toda la colección,Ward
+I sin color,M sin color,0.07207633205059814,toda la colección,Ward
+M+I sin color,M sin color,0.8970660894525092,toda la colección,Ward
+ref · white vs coloured,M sin color,0.3257734930917446,toda la colección,Ward
+ref · enlarged wings,M sin color,-0.041691174740606546,toda la colección,Ward
+ref · small whites,M sin color,0.7779849261654939,toda la colección,Ward
+M,I sin color,0.04800225070933671,toda la colección,Ward
+I,I sin color,0.048265631663550176,toda la colección,Ward
+E,I sin color,0.05537260830860764,toda la colección,Ward
+M+I+E,I sin color,0.048265631663550176,toda la colección,Ward
+M sin color,I sin color,0.07207633205059814,toda la colección,Ward
+I sin color,I sin color,1.0,toda la colección,Ward
+M+I sin color,I sin color,0.0919677101565713,toda la colección,Ward
+ref · white vs coloured,I sin color,0.043493618223944035,toda la colección,Ward
+ref · enlarged wings,I sin color,0.07104530716478724,toda la colección,Ward
+ref · small whites,I sin color,0.09286781015835978,toda la colección,Ward
+M,M+I sin color,0.3830974829561407,toda la colección,Ward
+I,M+I sin color,0.40741400819818213,toda la colección,Ward
+E,M+I sin color,0.42217426047913315,toda la colección,Ward
+M+I+E,M+I sin color,0.40741400819818213,toda la colección,Ward
+M sin color,M+I sin color,0.8970660894525092,toda la colección,Ward
+I sin color,M+I sin color,0.0919677101565713,toda la colección,Ward
+M+I sin color,M+I sin color,1.0,toda la colección,Ward
+ref · white vs coloured,M+I sin color,0.3830974829561407,toda la colección,Ward
+ref · enlarged wings,M+I sin color,-0.04559748427672956,toda la colección,Ward
+ref · small whites,M+I sin color,0.8970660894525092,toda la colección,Ward
+M,ref · white vs coloured,0.9177807868222935,toda la colección,Ward
+I,ref · white vs coloured,0.9579588709953302,toda la colección,Ward
+E,ref · white vs coloured,0.8990224978124663,toda la colección,Ward
+M+I+E,ref · white vs coloured,0.9579588709953302,toda la colección,Ward
+M sin color,ref · white vs coloured,0.3257734930917446,toda la colección,Ward
+I sin color,ref · white vs coloured,0.043493618223944035,toda la colección,Ward
+M+I sin color,ref · white vs coloured,0.3830974829561407,toda la colección,Ward
+ref · white vs coloured,ref · white vs coloured,1.0,toda la colección,Ward
+ref · enlarged wings,ref · white vs coloured,-0.060366817927668286,toda la colección,Ward
+ref · small whites,ref · white vs coloured,0.3257734930917446,toda la colección,Ward
+M,ref · enlarged wings,-0.060366817927668286,toda la colección,Ward
+I,ref · enlarged wings,-0.060417037961147745,toda la colección,Ward
+E,ref · enlarged wings,-0.06419999578186625,toda la colección,Ward
+M+I+E,ref · enlarged wings,-0.060417037961147745,toda la colección,Ward
+M sin color,ref · enlarged wings,-0.041691174740606546,toda la colección,Ward
+I sin color,ref · enlarged wings,0.07104530716478724,toda la colección,Ward
+M+I sin color,ref · enlarged wings,-0.04559748427672956,toda la colección,Ward
+ref · white vs coloured,ref · enlarged wings,-0.060366817927668286,toda la colección,Ward
+ref · enlarged wings,ref · enlarged wings,1.0,toda la colección,Ward
+ref · small whites,ref · enlarged wings,-0.041691174740606546,toda la colección,Ward
+M,ref · small whites,0.3257734930917446,toda la colección,Ward
+I,ref · small whites,0.3471989802007603,toda la colección,Ward
+E,ref · small whites,0.3576176183531434,toda la colección,Ward
+M+I+E,ref · small whites,0.3471989802007603,toda la colección,Ward
+M sin color,ref · small whites,0.7779849261654939,toda la colección,Ward
+I sin color,ref · small whites,0.09286781015835978,toda la colección,Ward
+M+I sin color,ref · small whites,0.8970660894525092,toda la colección,Ward
+ref · white vs coloured,ref · small whites,0.3257734930917446,toda la colección,Ward
+ref · enlarged wings,ref · small whites,-0.041691174740606546,toda la colección,Ward
+ref · small whites,ref · small whites,1.0,toda la colección,Ward
+M,M,1.0,toda la colección,HDBSCAN
+I,M,0.513052394752192,toda la colección,HDBSCAN
+E,M,,toda la colección,HDBSCAN
+M+I+E,M,0.7114686082815055,toda la colección,HDBSCAN
+M sin color,M,0.3341576352842849,toda la colección,HDBSCAN
+I sin color,M,-0.0706168218657088,toda la colección,HDBSCAN
+M+I sin color,M,-0.09631255951751137,toda la colección,HDBSCAN
+ref · white vs coloured,M,0.6799242137844017,toda la colección,HDBSCAN
+ref · enlarged wings,M,0.2923854875701167,toda la colección,HDBSCAN
+ref · small whites,M,0.24481820041871874,toda la colección,HDBSCAN
+M,I,0.513052394752192,toda la colección,HDBSCAN
+I,I,1.0,toda la colección,HDBSCAN
+E,I,,toda la colección,HDBSCAN
+M+I+E,I,0.5636766565470311,toda la colección,HDBSCAN
+M sin color,I,0.044141402409088204,toda la colección,HDBSCAN
+I sin color,I,-0.04306604708525117,toda la colección,HDBSCAN
+M+I sin color,I,0.08161731728961708,toda la colección,HDBSCAN
+ref · white vs coloured,I,0.5884314511491737,toda la colección,HDBSCAN
+ref · enlarged wings,I,0.017755846101314064,toda la colección,HDBSCAN
+ref · small whites,I,0.14708907935214124,toda la colección,HDBSCAN
+M,E,,toda la colección,HDBSCAN
+I,E,,toda la colección,HDBSCAN
+E,E,,toda la colección,HDBSCAN
+M+I+E,E,,toda la colección,HDBSCAN
+M sin color,E,,toda la colección,HDBSCAN
+I sin color,E,,toda la colección,HDBSCAN
+M+I sin color,E,,toda la colección,HDBSCAN
+ref · white vs coloured,E,,toda la colección,HDBSCAN
+ref · enlarged wings,E,,toda la colección,HDBSCAN
+ref · small whites,E,,toda la colección,HDBSCAN
+M,M+I+E,0.7114686082815055,toda la colección,HDBSCAN
+I,M+I+E,0.5636766565470311,toda la colección,HDBSCAN
+E,M+I+E,,toda la colección,HDBSCAN
+M+I+E,M+I+E,1.0,toda la colección,HDBSCAN
+M sin color,M+I+E,0.015175931139103179,toda la colección,HDBSCAN
+I sin color,M+I+E,-0.03851428620256031,toda la colección,HDBSCAN
+M+I sin color,M+I+E,-0.11131761066713707,toda la colección,HDBSCAN
+ref · white vs coloured,M+I+E,0.9523729899549067,toda la colección,HDBSCAN
+ref · enlarged wings,M+I+E,-0.061394163224030136,toda la colección,HDBSCAN
+ref · small whites,M+I+E,0.3553203801184674,toda la colección,HDBSCAN
+M,M sin color,0.3341576352842849,toda la colección,HDBSCAN
+I,M sin color,0.044141402409088204,toda la colección,HDBSCAN
+E,M sin color,,toda la colección,HDBSCAN
+M+I+E,M sin color,0.015175931139103179,toda la colección,HDBSCAN
+M sin color,M sin color,1.0,toda la colección,HDBSCAN
+I sin color,M sin color,-0.042085145256589705,toda la colección,HDBSCAN
+M+I sin color,M sin color,-0.07101951960489655,toda la colección,HDBSCAN
+ref · white vs coloured,M sin color,-0.0013081583490171058,toda la colección,HDBSCAN
+ref · enlarged wings,M sin color,0.9153376128662436,toda la colección,HDBSCAN
+ref · small whites,M sin color,0.12249150517896819,toda la colección,HDBSCAN
+M,I sin color,-0.0706168218657088,toda la colección,HDBSCAN
+I,I sin color,-0.04306604708525117,toda la colección,HDBSCAN
+E,I sin color,,toda la colección,HDBSCAN
+M+I+E,I sin color,-0.03851428620256031,toda la colección,HDBSCAN
+M sin color,I sin color,-0.042085145256589705,toda la colección,HDBSCAN
+I sin color,I sin color,1.0,toda la colección,HDBSCAN
+M+I sin color,I sin color,0.11211555468212636,toda la colección,HDBSCAN
+ref · white vs coloured,I sin color,-0.03979873940385559,toda la colección,HDBSCAN
+ref · enlarged wings,I sin color,-0.034212018986774936,toda la colección,HDBSCAN
+ref · small whites,I sin color,-0.03829495487537164,toda la colección,HDBSCAN
+M,M+I sin color,-0.09631255951751137,toda la colección,HDBSCAN
+I,M+I sin color,0.08161731728961708,toda la colección,HDBSCAN
+E,M+I sin color,,toda la colección,HDBSCAN
+M+I+E,M+I sin color,-0.11131761066713707,toda la colección,HDBSCAN
+M sin color,M+I sin color,-0.07101951960489655,toda la colección,HDBSCAN
+I sin color,M+I sin color,0.11211555468212636,toda la colección,HDBSCAN
+M+I sin color,M+I sin color,1.0,toda la colección,HDBSCAN
+ref · white vs coloured,M+I sin color,-0.11021230743433126,toda la colección,HDBSCAN
+ref · enlarged wings,M+I sin color,-0.06297727915527482,toda la colección,HDBSCAN
+ref · small whites,M+I sin color,-0.05519655940005619,toda la colección,HDBSCAN
+M,ref · white vs coloured,0.6799242137844017,toda la colección,HDBSCAN
+I,ref · white vs coloured,0.5884314511491737,toda la colección,HDBSCAN
+E,ref · white vs coloured,,toda la colección,HDBSCAN
+M+I+E,ref · white vs coloured,0.9523729899549067,toda la colección,HDBSCAN
+M sin color,ref · white vs coloured,-0.0013081583490171058,toda la colección,HDBSCAN
+I sin color,ref · white vs coloured,-0.03979873940385559,toda la colección,HDBSCAN
+M+I sin color,ref · white vs coloured,-0.11021230743433126,toda la colección,HDBSCAN
+ref · white vs coloured,ref · white vs coloured,1.0,toda la colección,HDBSCAN
+ref · enlarged wings,ref · white vs coloured,-0.060366817927668286,toda la colección,HDBSCAN
+ref · small whites,ref · white vs coloured,0.3257734930917446,toda la colección,HDBSCAN
+M,ref · enlarged wings,0.2923854875701167,toda la colección,HDBSCAN
+I,ref · enlarged wings,0.017755846101314064,toda la colección,HDBSCAN
+E,ref · enlarged wings,,toda la colección,HDBSCAN
+M+I+E,ref · enlarged wings,-0.061394163224030136,toda la colección,HDBSCAN
+M sin color,ref · enlarged wings,0.9153376128662436,toda la colección,HDBSCAN
+I sin color,ref · enlarged wings,-0.034212018986774936,toda la colección,HDBSCAN
+M+I sin color,ref · enlarged wings,-0.06297727915527482,toda la colección,HDBSCAN
+ref · white vs coloured,ref · enlarged wings,-0.060366817927668286,toda la colección,HDBSCAN
+ref · enlarged wings,ref · enlarged wings,1.0,toda la colección,HDBSCAN
+ref · small whites,ref · enlarged wings,-0.041691174740606546,toda la colección,HDBSCAN
+M,ref · small whites,0.24481820041871874,toda la colección,HDBSCAN
+I,ref · small whites,0.14708907935214124,toda la colección,HDBSCAN
+E,ref · small whites,,toda la colección,HDBSCAN
+M+I+E,ref · small whites,0.3553203801184674,toda la colección,HDBSCAN
+M sin color,ref · small whites,0.12249150517896819,toda la colección,HDBSCAN
+I sin color,ref · small whites,-0.03829495487537164,toda la colección,HDBSCAN
+M+I sin color,ref · small whites,-0.05519655940005619,toda la colección,HDBSCAN
+ref · white vs coloured,ref · small whites,0.3257734930917446,toda la colección,HDBSCAN
+ref · enlarged wings,ref · small whites,-0.041691174740606546,toda la colección,HDBSCAN
+ref · small whites,ref · small whites,1.0,toda la colección,HDBSCAN
+M,M,1.0,color,k-means
+I,M,-0.01422273246323565,color,k-means
+E,M,0.08619867598732081,color,k-means
+M+I+E,M,0.4456987931847434,color,k-means
+M sin color,M,1.0,color,k-means
+I sin color,M,0.06656995522130936,color,k-means
+M+I sin color,M,0.06656995522130936,color,k-means
+ref · white vs coloured,M,,color,k-means
+ref · enlarged wings,M,0.18241859435744862,color,k-means
+ref · small whites,M,,color,k-means
+M,I,-0.01422273246323565,color,k-means
+I,I,1.0,color,k-means
+E,I,-0.010662923463237444,color,k-means
+M+I+E,I,0.23077270877605463,color,k-means
+M sin color,I,-0.01422273246323565,color,k-means
+I sin color,I,-0.08725830680513974,color,k-means
+M+I sin color,I,-0.08725830680513974,color,k-means
+ref · white vs coloured,I,,color,k-means
+ref · enlarged wings,I,-0.06522755984103774,color,k-means
+ref · small whites,I,,color,k-means
+M,E,0.08619867598732081,color,k-means
+I,E,-0.010662923463237444,color,k-means
+E,E,1.0,color,k-means
+M+I+E,E,0.09508568061039403,color,k-means
+M sin color,E,0.08619867598732081,color,k-means
+I sin color,E,0.04150396986959795,color,k-means
+M+I sin color,E,0.04150396986959795,color,k-means
+ref · white vs coloured,E,,color,k-means
+ref · enlarged wings,E,0.044086147936064995,color,k-means
+ref · small whites,E,,color,k-means
+M,M+I+E,0.4456987931847434,color,k-means
+I,M+I+E,0.23077270877605463,color,k-means
+E,M+I+E,0.09508568061039403,color,k-means
+M+I+E,M+I+E,1.0,color,k-means
+M sin color,M+I+E,0.4456987931847434,color,k-means
+I sin color,M+I+E,0.033930069707981216,color,k-means
+M+I sin color,M+I+E,0.033930069707981216,color,k-means
+ref · white vs coloured,M+I+E,,color,k-means
+ref · enlarged wings,M+I+E,0.1276962342754527,color,k-means
+ref · small whites,M+I+E,,color,k-means
+M,M sin color,1.0,color,k-means
+I,M sin color,-0.01422273246323565,color,k-means
+E,M sin color,0.08619867598732081,color,k-means
+M+I+E,M sin color,0.4456987931847434,color,k-means
+M sin color,M sin color,1.0,color,k-means
+I sin color,M sin color,0.06656995522130936,color,k-means
+M+I sin color,M sin color,0.06656995522130936,color,k-means
+ref · white vs coloured,M sin color,,color,k-means
+ref · enlarged wings,M sin color,0.18241859435744862,color,k-means
+ref · small whites,M sin color,,color,k-means
+M,I sin color,0.06656995522130936,color,k-means
+I,I sin color,-0.08725830680513974,color,k-means
+E,I sin color,0.04150396986959795,color,k-means
+M+I+E,I sin color,0.033930069707981216,color,k-means
+M sin color,I sin color,0.06656995522130936,color,k-means
+I sin color,I sin color,1.0,color,k-means
+M+I sin color,I sin color,1.0,color,k-means
+ref · white vs coloured,I sin color,,color,k-means
+ref · enlarged wings,I sin color,0.16159192951734402,color,k-means
+ref · small whites,I sin color,,color,k-means
+M,M+I sin color,0.06656995522130936,color,k-means
+I,M+I sin color,-0.08725830680513974,color,k-means
+E,M+I sin color,0.04150396986959795,color,k-means
+M+I+E,M+I sin color,0.033930069707981216,color,k-means
+M sin color,M+I sin color,0.06656995522130936,color,k-means
+I sin color,M+I sin color,1.0,color,k-means
+M+I sin color,M+I sin color,1.0,color,k-means
+ref · white vs coloured,M+I sin color,,color,k-means
+ref · enlarged wings,M+I sin color,0.16159192951734402,color,k-means
+ref · small whites,M+I sin color,,color,k-means
+M,ref · white vs coloured,,color,k-means
+I,ref · white vs coloured,,color,k-means
+E,ref · white vs coloured,,color,k-means
+M+I+E,ref · white vs coloured,,color,k-means
+M sin color,ref · white vs coloured,,color,k-means
+I sin color,ref · white vs coloured,,color,k-means
+M+I sin color,ref · white vs coloured,,color,k-means
+ref · white vs coloured,ref · white vs coloured,,color,k-means
+ref · enlarged wings,ref · white vs coloured,,color,k-means
+ref · small whites,ref · white vs coloured,,color,k-means
+M,ref · enlarged wings,0.18241859435744862,color,k-means
+I,ref · enlarged wings,-0.06522755984103774,color,k-means
+E,ref · enlarged wings,0.044086147936064995,color,k-means
+M+I+E,ref · enlarged wings,0.1276962342754527,color,k-means
+M sin color,ref · enlarged wings,0.18241859435744862,color,k-means
+I sin color,ref · enlarged wings,0.16159192951734402,color,k-means
+M+I sin color,ref · enlarged wings,0.16159192951734402,color,k-means
+ref · white vs coloured,ref · enlarged wings,,color,k-means
+ref · enlarged wings,ref · enlarged wings,1.0,color,k-means
+ref · small whites,ref · enlarged wings,,color,k-means
+M,ref · small whites,,color,k-means
+I,ref · small whites,,color,k-means
+E,ref · small whites,,color,k-means
+M+I+E,ref · small whites,,color,k-means
+M sin color,ref · small whites,,color,k-means
+I sin color,ref · small whites,,color,k-means
+M+I sin color,ref · small whites,,color,k-means
+ref · white vs coloured,ref · small whites,,color,k-means
+ref · enlarged wings,ref · small whites,,color,k-means
+ref · small whites,ref · small whites,,color,k-means
+M,M,1.0,color,Ward
+I,M,-0.03815593275731764,color,Ward
+E,M,0.24004836826596987,color,Ward
+M+I+E,M,0.08449609110837414,color,Ward
+M sin color,M,0.12487870566568311,color,Ward
+I sin color,M,0.04891751439635627,color,Ward
+M+I sin color,M,0.19876706603510727,color,Ward
+ref · white vs coloured,M,,color,Ward
+ref · enlarged wings,M,0.24004836826596987,color,Ward
+ref · small whites,M,,color,Ward
+M,I,-0.03815593275731764,color,Ward
+I,I,1.0,color,Ward
+E,I,-0.06806775755292867,color,Ward
+M+I+E,I,0.3182381414996691,color,Ward
+M sin color,I,-0.004791416917358425,color,Ward
+I sin color,I,-0.07813057542804663,color,Ward
+M+I sin color,I,-0.05978435991641613,color,Ward
+ref · white vs coloured,I,,color,Ward
+ref · enlarged wings,I,-0.06806775755292867,color,Ward
+ref · small whites,I,,color,Ward
+M,E,0.24004836826596987,color,Ward
+I,E,-0.06806775755292867,color,Ward
+E,E,1.0,color,Ward
+M+I+E,E,0.16682898792717482,color,Ward
+M sin color,E,0.22186418932633398,color,Ward
+I sin color,E,0.15062495798851333,color,Ward
+M+I sin color,E,0.8947371923240448,color,Ward
+ref · white vs coloured,E,,color,Ward
+ref · enlarged wings,E,1.0,color,Ward
+ref · small whites,E,,color,Ward
+M,M+I+E,0.08449609110837414,color,Ward
+I,M+I+E,0.3182381414996691,color,Ward
+E,M+I+E,0.16682898792717482,color,Ward
+M+I+E,M+I+E,1.0,color,Ward
+M sin color,M+I+E,0.5495130067943095,color,Ward
+I sin color,M+I+E,-0.005044792718533161,color,Ward
+M+I sin color,M+I+E,0.13664627827737144,color,Ward
+ref · white vs coloured,M+I+E,,color,Ward
+ref · enlarged wings,M+I+E,0.16682898792717482,color,Ward
+ref · small whites,M+I+E,,color,Ward
+M,M sin color,0.12487870566568311,color,Ward
+I,M sin color,-0.004791416917358425,color,Ward
+E,M sin color,0.22186418932633398,color,Ward
+M+I+E,M sin color,0.5495130067943095,color,Ward
+M sin color,M sin color,1.0,color,Ward
+I sin color,M sin color,0.05187629280258984,color,Ward
+M+I sin color,M sin color,0.1832638904093085,color,Ward
+ref · white vs coloured,M sin color,,color,Ward
+ref · enlarged wings,M sin color,0.22186418932633398,color,Ward
+ref · small whites,M sin color,,color,Ward
+M,I sin color,0.04891751439635627,color,Ward
+I,I sin color,-0.07813057542804663,color,Ward
+E,I sin color,0.15062495798851333,color,Ward
+M+I+E,I sin color,-0.005044792718533161,color,Ward
+M sin color,I sin color,0.05187629280258984,color,Ward
+I sin color,I sin color,1.0,color,Ward
+M+I sin color,I sin color,0.1687262930776128,color,Ward
+ref · white vs coloured,I sin color,,color,Ward
+ref · enlarged wings,I sin color,0.15062495798851333,color,Ward
+ref · small whites,I sin color,,color,Ward
+M,M+I sin color,0.19876706603510727,color,Ward
+I,M+I sin color,-0.05978435991641613,color,Ward
+E,M+I sin color,0.8947371923240448,color,Ward
+M+I+E,M+I sin color,0.13664627827737144,color,Ward
+M sin color,M+I sin color,0.1832638904093085,color,Ward
+I sin color,M+I sin color,0.1687262930776128,color,Ward
+M+I sin color,M+I sin color,1.0,color,Ward
+ref · white vs coloured,M+I sin color,,color,Ward
+ref · enlarged wings,M+I sin color,0.8947371923240448,color,Ward
+ref · small whites,M+I sin color,,color,Ward
+M,ref · white vs coloured,,color,Ward
+I,ref · white vs coloured,,color,Ward
+E,ref · white vs coloured,,color,Ward
+M+I+E,ref · white vs coloured,,color,Ward
+M sin color,ref · white vs coloured,,color,Ward
+I sin color,ref · white vs coloured,,color,Ward
+M+I sin color,ref · white vs coloured,,color,Ward
+ref · white vs coloured,ref · white vs coloured,,color,Ward
+ref · enlarged wings,ref · white vs coloured,,color,Ward
+ref · small whites,ref · white vs coloured,,color,Ward
+M,ref · enlarged wings,0.24004836826596987,color,Ward
+I,ref · enlarged wings,-0.06806775755292867,color,Ward
+E,ref · enlarged wings,1.0,color,Ward
+M+I+E,ref · enlarged wings,0.16682898792717482,color,Ward
+M sin color,ref · enlarged wings,0.22186418932633398,color,Ward
+I sin color,ref · enlarged wings,0.15062495798851333,color,Ward
+M+I sin color,ref · enlarged wings,0.8947371923240448,color,Ward
+ref · white vs coloured,ref · enlarged wings,,color,Ward
+ref · enlarged wings,ref · enlarged wings,1.0,color,Ward
+ref · small whites,ref · enlarged wings,,color,Ward
+M,ref · small whites,,color,Ward
+I,ref · small whites,,color,Ward
+E,ref · small whites,,color,Ward
+M+I+E,ref · small whites,,color,Ward
+M sin color,ref · small whites,,color,Ward
+I sin color,ref · small whites,,color,Ward
+M+I sin color,ref · small whites,,color,Ward
+ref · white vs coloured,ref · small whites,,color,Ward
+ref · enlarged wings,ref · small whites,,color,Ward
+ref · small whites,ref · small whites,,color,Ward
+M,M,1.0,color,HDBSCAN
+I,M,0.12735704961637387,color,HDBSCAN
+E,M,,color,HDBSCAN
+M+I+E,M,,color,HDBSCAN
+M sin color,M,0.7747670861338337,color,HDBSCAN
+I sin color,M,0.0030323470956251084,color,HDBSCAN
+M+I sin color,M,-0.047869471273631295,color,HDBSCAN
+ref · white vs coloured,M,,color,HDBSCAN
+ref · enlarged wings,M,0.7703815867870889,color,HDBSCAN
+ref · small whites,M,,color,HDBSCAN
+M,I,0.12735704961637387,color,HDBSCAN
+I,I,1.0,color,HDBSCAN
+E,I,,color,HDBSCAN
+M+I+E,I,,color,HDBSCAN
+M sin color,I,0.09801084064070355,color,HDBSCAN
+I sin color,I,0.1069126630400417,color,HDBSCAN
+M+I sin color,I,0.2064996395270746,color,HDBSCAN
+ref · white vs coloured,I,,color,HDBSCAN
+ref · enlarged wings,I,0.09518144591197106,color,HDBSCAN
+ref · small whites,I,,color,HDBSCAN
+M,E,,color,HDBSCAN
+I,E,,color,HDBSCAN
+E,E,,color,HDBSCAN
+M+I+E,E,,color,HDBSCAN
+M sin color,E,,color,HDBSCAN
+I sin color,E,,color,HDBSCAN
+M+I sin color,E,,color,HDBSCAN
+ref · white vs coloured,E,,color,HDBSCAN
+ref · enlarged wings,E,,color,HDBSCAN
+ref · small whites,E,,color,HDBSCAN
+M,M+I+E,,color,HDBSCAN
+I,M+I+E,,color,HDBSCAN
+E,M+I+E,,color,HDBSCAN
+M+I+E,M+I+E,,color,HDBSCAN
+M sin color,M+I+E,,color,HDBSCAN
+I sin color,M+I+E,,color,HDBSCAN
+M+I sin color,M+I+E,,color,HDBSCAN
+ref · white vs coloured,M+I+E,,color,HDBSCAN
+ref · enlarged wings,M+I+E,,color,HDBSCAN
+ref · small whites,M+I+E,,color,HDBSCAN
+M,M sin color,0.7747670861338337,color,HDBSCAN
+I,M sin color,0.09801084064070355,color,HDBSCAN
+E,M sin color,,color,HDBSCAN
+M+I+E,M sin color,,color,HDBSCAN
+M sin color,M sin color,1.0,color,HDBSCAN
+I sin color,M sin color,-0.033687921316498386,color,HDBSCAN
+M+I sin color,M sin color,-0.07285650659649072,color,HDBSCAN
+ref · white vs coloured,M sin color,,color,HDBSCAN
+ref · enlarged wings,M sin color,0.9953977187422649,color,HDBSCAN
+ref · small whites,M sin color,,color,HDBSCAN
+M,I sin color,0.0030323470956251084,color,HDBSCAN
+I,I sin color,0.1069126630400417,color,HDBSCAN
+E,I sin color,,color,HDBSCAN
+M+I+E,I sin color,,color,HDBSCAN
+M sin color,I sin color,-0.033687921316498386,color,HDBSCAN
+I sin color,I sin color,1.0,color,HDBSCAN
+M+I sin color,I sin color,0.3713399238411677,color,HDBSCAN
+ref · white vs coloured,I sin color,,color,HDBSCAN
+ref · enlarged wings,I sin color,-0.03255265622760718,color,HDBSCAN
+ref · small whites,I sin color,,color,HDBSCAN
+M,M+I sin color,-0.047869471273631295,color,HDBSCAN
+I,M+I sin color,0.2064996395270746,color,HDBSCAN
+E,M+I sin color,,color,HDBSCAN
+M+I+E,M+I sin color,,color,HDBSCAN
+M sin color,M+I sin color,-0.07285650659649072,color,HDBSCAN
+I sin color,M+I sin color,0.3713399238411677,color,HDBSCAN
+M+I sin color,M+I sin color,1.0,color,HDBSCAN
+ref · white vs coloured,M+I sin color,,color,HDBSCAN
+ref · enlarged wings,M+I sin color,-0.07123698857102412,color,HDBSCAN
+ref · small whites,M+I sin color,,color,HDBSCAN
+M,ref · white vs coloured,,color,HDBSCAN
+I,ref · white vs coloured,,color,HDBSCAN
+E,ref · white vs coloured,,color,HDBSCAN
+M+I+E,ref · white vs coloured,,color,HDBSCAN
+M sin color,ref · white vs coloured,,color,HDBSCAN
+I sin color,ref · white vs coloured,,color,HDBSCAN
+M+I sin color,ref · white vs coloured,,color,HDBSCAN
+ref · white vs coloured,ref · white vs coloured,,color,HDBSCAN
+ref · enlarged wings,ref · white vs coloured,,color,HDBSCAN
+ref · small whites,ref · white vs coloured,,color,HDBSCAN
+M,ref · enlarged wings,0.7703815867870889,color,HDBSCAN
+I,ref · enlarged wings,0.09518144591197106,color,HDBSCAN
+E,ref · enlarged wings,,color,HDBSCAN
+M+I+E,ref · enlarged wings,,color,HDBSCAN
+M sin color,ref · enlarged wings,0.9953977187422649,color,HDBSCAN
+I sin color,ref · enlarged wings,-0.03255265622760718,color,HDBSCAN
+M+I sin color,ref · enlarged wings,-0.07123698857102412,color,HDBSCAN
+ref · white vs coloured,ref · enlarged wings,,color,HDBSCAN
+ref · enlarged wings,ref · enlarged wings,1.0,color,HDBSCAN
+ref · small whites,ref · enlarged wings,,color,HDBSCAN
+M,ref · small whites,,color,HDBSCAN
+I,ref · small whites,,color,HDBSCAN
+E,ref · small whites,,color,HDBSCAN
+M+I+E,ref · small whites,,color,HDBSCAN
+M sin color,ref · small whites,,color,HDBSCAN
+I sin color,ref · small whites,,color,HDBSCAN
+M+I sin color,ref · small whites,,color,HDBSCAN
+ref · white vs coloured,ref · small whites,,color,HDBSCAN
+ref · enlarged wings,ref · small whites,,color,HDBSCAN
+ref · small whites,ref · small whites,,color,HDBSCAN

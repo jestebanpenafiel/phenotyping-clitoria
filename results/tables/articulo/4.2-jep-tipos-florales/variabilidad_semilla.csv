@@ -1,0 +1,14 @@
+nivel,conjunto,metodo,Jaccard_min_principal,Jaccard_min_semillas,rango,pasa_0.75_en,decision_principal
+toda la colección,M,k-means,0.7438013053706624,"[np.float64(0.699), np.float64(0.637), np.float64(0.681), np.float64(0.656), np.float64(0.651)]",0.637-0.699,0 de 5,continuo
+toda la colección,M,Ward,0.7756024171906524,"[np.float64(0.773), np.float64(0.736), np.float64(0.816), np.float64(0.78), np.float64(0.798)]",0.736-0.816,4 de 5,continuo
+toda la colección,M+I+E,HDBSCAN,0.8244038461538462,"[np.float64(0.806), np.float64(0.812), np.float64(0.826), np.float64(0.839), np.float64(0.829)]",0.806-0.839,5 de 5,tipos florales
+toda la colección,M sin color,k-means,0.7095867098861993,"[np.float64(0.699), np.float64(0.637), np.float64(0.681), np.float64(0.656), np.float64(0.651)]",0.637-0.699,0 de 5,continuo
+toda la colección,M sin color,Ward,0.8278715461388095,"[np.float64(0.815), np.float64(0.821), np.float64(0.817), np.float64(0.829), np.float64(0.818)]",0.815-0.829,5 de 5,tipos florales
+toda la colección,I sin color,k-means,0.6834138977529173,"[np.float64(0.64), np.float64(0.653), np.float64(0.684), np.float64(0.627), np.float64(0.72)]",0.627-0.720,0 de 5,continuo
+toda la colección,M+I sin color,k-means,0.6989572431827689,"[np.float64(0.724), np.float64(0.697), np.float64(0.689), np.float64(0.696), np.float64(0.716)]",0.689-0.724,0 de 5,continuo
+color,I,k-means,0.7000349661165204,"[np.float64(0.75), np.float64(0.699), np.float64(0.682), np.float64(0.766), np.float64(0.709)]",0.682-0.766,2 de 5,continuo
+color,I,HDBSCAN,0.7012698412698413,"[np.float64(0.604), np.float64(0.665), np.float64(0.639), np.float64(0.641), np.float64(0.634)]",0.604-0.665,0 de 5,continuo
+color,E,Ward,0.7847536861967009,"[np.float64(0.739), np.float64(0.684), np.float64(0.714), np.float64(0.784), np.float64(0.781)]",0.684-0.784,2 de 5,tipos florales
+color,M+I+E,k-means,0.7923863223289964,"[np.float64(0.777), np.float64(0.811), np.float64(0.769), np.float64(0.806), np.float64(0.786)]",0.769-0.811,5 de 5,tipos florales
+color,M sin color,k-means,0.8337965368312247,"[np.float64(0.866), np.float64(0.847), np.float64(0.84), np.float64(0.855), np.float64(0.863)]",0.840-0.866,5 de 5,tipos florales
+color,M+I sin color,Ward,0.7833368148556524,"[np.float64(0.735), np.float64(0.718), np.float64(0.776), np.float64(0.766), np.float64(0.872)]",0.718-0.872,3 de 5,tipos florales

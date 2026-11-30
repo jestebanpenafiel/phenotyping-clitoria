@@ -1,0 +1,15 @@
+conjunto,metodo,grupos_exploracion,grupos_4.2,Jaccard_min_exploracion,Jaccard_min_4.2,decision_exploracion,decision_4.2
+M,Ward,3,3,0.503,0.5298174236805353,continuo,continuo
+M,HDBSCAN,2,2,0.094,0.11233333333333334,continuo,continuo
+I,Ward,2,2,0.829,0.8571586755813098,continuo,continuo
+I,HDBSCAN,2,2,0.581,0.7012698412698413,continuo,continuo
+E,Ward,2,2,0.677,0.7847536861967009,continuo,tipos florales
+E,HDBSCAN,0,0,,,continuo,continuo
+M+I+E,Ward,4,4,0.416,0.3973756605342142,continuo,continuo
+M+I+E,HDBSCAN,0,0,,,continuo,continuo
+M sin color,Ward,3,3,0.579,0.5479588584860554,continuo,continuo
+M sin color,HDBSCAN,2,2,0.105,0.12121212121212122,continuo,continuo
+I sin color,Ward,2,2,0.572,0.5363619144919575,continuo,continuo
+I sin color,HDBSCAN,3,3,0.302,0.33286501641422794,continuo,continuo
+M+I sin color,Ward,2,2,0.762,0.7833368148556524,tipos florales,tipos florales
+M+I sin color,HDBSCAN,2,2,0.252,0.22277736276937044,continuo,continuo
