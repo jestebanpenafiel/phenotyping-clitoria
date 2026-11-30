@@ -4,6 +4,13 @@ Registro cronológico del trabajo, una entrada por sesión, la más reciente arr
 
 ---
 
+## 2026-11-30 · Notebook 5.3: animaciones de los métodos
+
+- **Animaciones**: cinco por flor (clásico, Random Forest, U-Net, aprendizaje de la U-Net y SAM), con datos reales y los modelos guardados, para tres flores (violeta azulada, blanca y púrpura), todas con el pedúnculo abajo.
+- **Estilo**: contorno con filo blanco en los pasos y fondo atenuado en el final, tras explorar tres estilos (precisión de F-26).
+- **Organización**: las figuras de hiperparámetros pasan al 5.1.
+- **Siguiente**: figuras definitivas y cifras (5.1) e inferencia (5.2).
+
 ## 2026-11-30 · Notebook 5.0: conjunto de datos, muestra y diccionario
 
 - **Muestra**: cinco accesiones, una por clase de la estructura, con flores derechas y todas giradas con el pedúnculo abajo (precisión de F-43).

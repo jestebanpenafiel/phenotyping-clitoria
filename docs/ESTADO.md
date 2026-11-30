@@ -20,7 +20,7 @@ Caracterización por imagen de la colección de *Clitoria ternatea* del banco de
 | 2 · Segmentación | 2.0 a 2.4 hechos: máscaras de los cuatro métodos, evaluación frente a la referencia y costos (F-44); 2.5 hecho: partes con Random Forest al nivel de las anotadoras (F-53) |
 | 3 · Descriptores | 3.0 y 3.1 hechos: correspondencia revisada, definiciones de F-46 y validación frente al calibrador (métodos equivalentes; F-48); 3.4 hecho: tamaño y alargamiento robustos, forma fina dependiente del método (F-47); 3.3 hecho: la calidad de la máscara no predice el error frente al calibrador; las diferencias entre métodos vienen sobre todo de la convención de borde (F-49); 3.2 hecho: color robusto e independiente del método; reproduce el grupo y el orden RHS (F-51) |
 | 4 · Estructura | 4.0 exploración; 4.1 y 4.2 hechos: tres familias de descriptores; estructura jerárquica con tres tipos florales (blancas frente a color, blancas pequeñas, alas agrandadas) y el resto continuo (F-54, F-55) |
-| 5 · Datos y comunicación | 5.0 hecho: muestra de cinco accesiones, README de datos y diccionario (F-43); 5.1, 5.2 y 5.3 en curso |
+| 5 · Datos y comunicación | 5.0 hecho (muestra, README de datos y diccionario; F-43); 5.3 hecho (animaciones de los métodos); 5.1 y 5.2 en curso |
 
 ## Calendario
 | día | trabajo |
