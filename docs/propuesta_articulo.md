@@ -14,7 +14,7 @@ Evaluar si la caracterización por imagen reproduce la caracterización manual d
 ## Objetivos específicos
 1. **Segmentación.** Comparar cuatro métodos de segmentación de flores (pipeline clásico, Random Forest por píxel, U-Net con codificador MobileNetV2 entrenada en CPU y SAM ViT-B sin entrenar; F-38) por su acuerdo con una referencia asistida (IoU, Dice, HD95; F-36) y por sus tiempos de entrenamiento e inferencia (F-39).
 2. **Descriptores.** Validar los descriptores florales de cada método frente a la medición manual: tamaño frente al calibrador, flor a flor (F-34); color calibrado: sensibilidad al método con ΔE2000 y clasificación del grupo RHS (F-40); y proporción de cada región de color (pétalo pigmentado, zona clara y partes verdes), comparando las reglas existentes con un Random Forest multiclase (F-41). Determinar si el acuerdo de la máscara predice el error del descriptor.
-3. **Colección y datos.** Describir la estructura fenotípica de la colección con descriptores manuales y de imagen, contrastada con factores no genómicos (F-25), y preparar el conjunto de imágenes, máscaras y medidas de referencia.
+3. **Colección y datos.** Describir la estructura fenotípica de la colección a partir de tres familias de descriptores (manuales, del calibrador y la carta RHS; de imagen interpretables; y características aprendidas por redes profundas), por separado y combinadas; determinar si definen tipos florales estables, coherentes e independientes de las condiciones de captura, o una variación continua, contrastada con factores no genómicos (F-25); y preparar el conjunto de imágenes, máscaras y medidas de referencia (F-54).
 
 ## Productos
 | | proyecto final de la asignatura | artículo para CIAT |
