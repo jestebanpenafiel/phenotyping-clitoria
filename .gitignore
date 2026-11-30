@@ -39,3 +39,7 @@ _archivo/
 
 # Pesos de modelos (SAM y otros); no se versionan (F-18)
 models/
+
+# Muestra versionada del conjunto de datos (F-43)
+!data/muestra/
+!data/muestra/**

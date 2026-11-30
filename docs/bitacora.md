@@ -4,6 +4,12 @@ Registro cronológico del trabajo, una entrada por sesión, la más reciente arr
 
 ---
 
+## 2026-11-30 · Notebook 5.0: conjunto de datos, muestra y diccionario
+
+- **Muestra**: cinco accesiones, una por clase de la estructura, con flores derechas y todas giradas con el pedúnculo abajo (precisión de F-43).
+- **Documentación**: ``data/README.md`` (contenido y cómo obtener los datos completos) y ``docs/diccionario_datos.md``.
+- **Siguiente**: animaciones de los métodos (5.3), figuras y cifras (5.1) e inferencia (5.2).
+
 ## 2026-11-29 · Notebook 4.2: tipos florales
 
 - **Análisis**: F-54 en toda la colección y en las de color, con k-means, Ward y HDBSCAN, nulos, estabilidad de Hennig y variabilidad con la semilla.
