@@ -1,4 +1,4 @@
-# Propuesta de artículo — *From calipers to neural networks*
+# Propuesta de artículo — Medición manual y modelos de aprendizaje automático y profundo (F-56)
 
 *Acordada el 2026-11-25. Alcance y productos: F-42. Las cifras se citan por su identificador en `docs/cifras_clave.csv`.*
 
