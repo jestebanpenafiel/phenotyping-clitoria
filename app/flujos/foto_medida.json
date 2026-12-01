@@ -1,0 +1,73 @@
+{
+  "schema_version": 2,
+  "diagram_type": "workflow",
+  "meta": {
+    "title": "De la foto a la medida: una flor, cuatro métodos",
+    "locale": "es",
+    "quality_profile": "showcase",
+    "feedback_links": false,
+    "output": "foto_medida.html",
+    "legend": {
+      "entries": {
+        "external": { "label": "Entrada o referencia externa" },
+        "backend": { "label": "Paso de cálculo" },
+        "security": { "label": "Método de segmentación" },
+        "database": { "label": "Descriptor resultante" }
+      }
+    }
+  },
+  "lanes": [
+    { "id": "entrada", "label": "Entrada" },
+    { "id": "reglas", "label": "Reglas" },
+    { "id": "rf", "label": "Random Forest" },
+    { "id": "unet", "label": "U-Net" },
+    { "id": "sam", "label": "SAM" },
+    { "id": "medida", "label": "Tamaño" },
+    { "id": "color", "label": "Color" }
+  ],
+  "phases": [
+    { "id": "captura", "label": "Captura y escala", "fromCol": 0, "toCol": 1 },
+    { "id": "segmentacion", "label": "Segmentación", "fromCol": 2, "toCol": 3, "variant": "emphasis" },
+    { "id": "descriptores", "label": "Descriptores y validación", "fromCol": 4, "toCol": 5 }
+  ],
+  "mainPath": ["raw", "carta", "unet_m", "eje", "largo", "calibrador"],
+  "nodes": [
+    { "id": "raw", "lane": "entrada", "col": 0, "type": "external", "label": "Foto RAW", "sublabel": "fotobox, fondo gris",
+      "explanation": "Cada flor se fotografía en RAW (.CR3) con la carta de color y un cuadro de 2 cm. El RAW se decodifica en dos versiones: lineal, para medir el color, y sRGB, para segmentar (F-02). 804 fotos de flor de 126 accesiones." },
+    { "id": "carta", "lane": "entrada", "col": 1, "type": "backend", "label": "Carta y cuadro", "sublabel": "escala en px/mm",
+      "explanation": "Se detecta la carta de color y el cuadro de 2 cm: el cuadro da la escala de cada foto en píxeles por milímetro (F-05); la carta, el gris con el que se calibra el color (F-09). Sin cuadro, se usa la escala del fotobox y la foto queda marcada." },
+    { "id": "reglas_m", "lane": "reglas", "col": 2, "type": "security", "label": "Reglas", "sublabel": "fondo local + umbral k",
+      "explanation": "Sin entrenamiento: modela el fondo con un polinomio de color, barre el umbral k de 2 a 40 y elige donde el área deja de caer; retira la sombra pegada al borde (F-06, F-08). IoU mediano 0,981 frente a la referencia (SG-01); 2 jornadas de desarrollo y 9,9 s por foto (SG-26, SG-27)." },
+    { "id": "rf_m", "lane": "rf", "col": 2, "type": "security", "label": "Random Forest", "sublabel": "31 rasgos por píxel",
+      "explanation": "Aprendizaje automático: 31 rasgos de color, textura, bordes y distancia al fondo por píxel; 100 árboles. Hiperparámetros por validación cruzada anidada y agrupada por accesión: 10 de 24 combinaciones, la misma elegida en los 5 pliegues (HP-01 a HP-04). IoU mediano 0,983 (SG-07); 2,0 h de entrenamiento (SG-28)." },
+    { "id": "unet_m", "lane": "unet", "col": 2, "type": "security", "label": "U-Net", "sublabel": "MobileNetV2 + decodificador",
+      "explanation": "Aprendizaje profundo: codificador MobileNetV2 preentrenado en ImageNet y decodificador en U, entrenados en CPU. Rejilla de tasa y épocas sobre 20 accesiones de validación (HP-08, HP-09). IoU mediano 0,981 (SG-13); 12,8 h de entrenamiento y 2,4 s por foto (SG-31, SG-33)." },
+    { "id": "sam_m", "lane": "sam", "col": 3, "type": "security", "label": "SAM ViT-B", "sublabel": "modelo fundacional",
+      "explanation": "No se entrena con nuestras flores: segmenta lo que se le indica, un recuadro y un punto tomados de las reglas. Da tres candidatas y se elige la de mayor IoU estimada. IoU mediano 0,989, el más alto (SG-19); hereda la indicación del clásico." },
+    { "id": "eje", "lane": "medida", "col": 4, "type": "backend", "label": "Eje anatómico", "sublabel": "extremo del pedúnculo",
+      "explanation": "En cada máscara se busca el extremo del pedúnculo por las ramas de su esqueleto, y el eje va de ese extremo al centroide (F-46). Largo: extensión a lo largo del eje; ancho: la cuerda más larga del estandarte, perpendicular al eje." },
+    { "id": "largo", "lane": "medida", "col": 5, "type": "database", "label": "Largo y ancho", "sublabel": "calibrados (F-48)",
+      "explanation": "Un factor por método lleva la imagen a la definición del calibrador (F-48): 1,09 en el largo y 0,97 en el ancho con la U-Net (TM-13, TM-37). Error mediano del largo: 2,6 mm, el 4,2 % de la flor (TM-51, TM-53)." },
+    { "id": "petalo", "lane": "color", "col": 4, "type": "backend", "label": "Color del pétalo", "sublabel": "L*, a*, b* calibrados",
+      "explanation": "El color se mide sobre el RAW lineal, normalizado por el gris de la carta (o del fondo) y con una matriz de color (F-09). Los cuatro métodos dan prácticamente el mismo color: ΔE2000 mediano de 0,003 a 0,034 frente a las reglas (CR-22 a CR-28)." },
+    { "id": "rhs", "lane": "color", "col": 5, "type": "database", "label": "Orden en la carta RHS", "sublabel": "L* frente al número",
+      "explanation": "En el violeta azulado, la luminosidad del pétalo ordena el número RHS anotado a mano: Spearman 0,69 [0,58; 0,77] en 295 flores (CR-01 a CR-04). No hay conversión directa a códigos RHS (P-05)." },
+    { "id": "calibrador", "lane": "entrada", "col": 5, "type": "external", "label": "Calibrador", "sublabel": "medida manual",
+      "explanation": "La medida manual de cada flor, emparejada con su foto por el orden de captura (F-34): 358 flores. Es la referencia independiente de toda segmentación, con la que se mide la exactitud del descriptor." }
+  ],
+  "edges": [
+    { "id": "e-raw-carta", "from": "raw", "to": "carta", "variant": "emphasis" },
+    { "id": "e-carta-reglas", "from": "carta", "to": "reglas_m", "label": "imagen" },
+    { "id": "e-carta-rf", "from": "carta", "to": "rf_m" },
+    { "id": "e-carta-unet", "from": "carta", "to": "unet_m", "variant": "emphasis" },
+    { "id": "e-reglas-sam", "from": "reglas_m", "to": "sam_m", "label": "recuadro + punto", "variant": "dashed", "role": "branch" },
+    { "id": "e-reglas-eje", "from": "reglas_m", "to": "eje" },
+    { "id": "e-rf-eje", "from": "rf_m", "to": "eje" },
+    { "id": "e-unet-eje", "from": "unet_m", "to": "eje", "label": "máscara", "variant": "emphasis" },
+    { "id": "e-sam-eje", "from": "sam_m", "to": "eje" },
+    { "id": "e-eje-largo", "from": "eje", "to": "largo", "variant": "emphasis" },
+    { "id": "e-eje-petalo", "from": "eje", "to": "petalo", "label": "máscara" },
+    { "id": "e-petalo-rhs", "from": "petalo", "to": "rhs" },
+    { "id": "e-largo-cal", "from": "largo", "to": "calibrador", "label": "error", "variant": "emphasis", "role": "return" }
+  ]
+}

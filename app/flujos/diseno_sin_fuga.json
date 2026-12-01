@@ -1,0 +1,216 @@
+{
+ "schema_version": 2,
+ "diagram_type": "workflow",
+ "meta": {
+  "title": "Cómo evaluamos sin fuga: partición, ajuste y validación",
+  "locale": "es",
+  "quality_profile": "showcase",
+  "feedback_links": false,
+  "output": "diseno_sin_fuga.html",
+  "legend": {
+   "entries": {
+    "external": {
+     "label": "Datos o referencia"
+    },
+    "backend": {
+     "label": "Paso del diseño"
+    },
+    "security": {
+     "label": "Control de fuga"
+    },
+    "database": {
+     "label": "Resultado evaluado"
+    }
+   }
+  }
+ },
+ "lanes": [
+  {
+   "id": "coleccion",
+   "label": "Colección"
+  },
+  {
+   "id": "entreno",
+   "label": "101 accesiones"
+  },
+  {
+   "id": "prueba",
+   "label": "25 accesiones de prueba"
+  },
+  {
+   "id": "evaluacion",
+   "label": "Evaluación"
+  }
+ ],
+ "phases": [
+  {
+   "id": "particion",
+   "label": "Partición",
+   "fromCol": 0,
+   "toCol": 1
+  },
+  {
+   "id": "ajuste",
+   "label": "Ajuste sin fuga",
+   "fromCol": 2,
+   "toCol": 3,
+   "variant": "emphasis"
+  },
+  {
+   "id": "evaluar",
+   "label": "Dos flujos de evaluación",
+   "fromCol": 4,
+   "toCol": 5
+  }
+ ],
+ "mainPath": [
+  "coleccion_n",
+  "particion_n",
+  "cv",
+  "busqueda",
+  "finales",
+  "mascara"
+ ],
+ "nodes": [
+  {
+   "id": "coleccion_n",
+   "lane": "coleccion",
+   "col": 0,
+   "type": "external",
+   "label": "126 accesiones",
+   "sublabel": "804 fotos de flor",
+   "explanation": "Banco de germoplasma de CIAT. Cada accesión se fotografió en un solo día (P-04), así que la accesión está anidada en el día de fotografía."
+  },
+  {
+   "id": "particion_n",
+   "lane": "coleccion",
+   "col": 1,
+   "type": "security",
+   "label": "Partición por accesión",
+   "sublabel": "por día y grupo de color",
+   "explanation": "Todas las fotos de una accesión van al mismo conjunto, también las tomas repetidas de una flor (F-27). Se estratifica por día y por grupo de color, con flores blancas y de la variedad de alas agrandadas en prueba (F-33). Semilla 2026."
+  },
+  {
+   "id": "cv",
+   "lane": "entreno",
+   "col": 2,
+   "type": "security",
+   "label": "Validación cruzada",
+   "sublabel": "5 pliegues por accesión",
+   "explanation": "Las 101 accesiones forman 5 pliegues agrupados por accesión y estratificados por día y color (F-37). Toda transformación aprendida se ajusta solo con entrenamiento. Las predicciones fuera de pliegue dan descriptores sin fuga para las 101. Esos descriptores fuera de pliegue, con los de los modelos finales en las 25 de prueba, son los que se comparan con el calibrador."
+  },
+  {
+   "id": "busqueda",
+   "lane": "entreno",
+   "col": 3,
+   "type": "backend",
+   "label": "Hiperparámetros",
+   "sublabel": "anidada y rejilla corta",
+   "explanation": "Random Forest: búsqueda anidada y agrupada dentro de cada pliegue, 10 de 24 combinaciones; la misma elegida en los 5 pliegues (HP-01 a HP-04). U-Net: rejilla de tasa y épocas sobre 20 accesiones de validación, declarada como búsqueda limitada por el costo en CPU (HP-08 a HP-13)."
+  },
+  {
+   "id": "finales",
+   "lane": "entreno",
+   "col": 4,
+   "type": "backend",
+   "label": "Modelos finales",
+   "sublabel": "entrenados con las 101",
+   "explanation": "Con los hiperparámetros elegidos, cada método se entrena con las 101 accesiones y predice las 25 de prueba, que nunca se usaron para entrenar ni para ajustar."
+  },
+  {
+   "id": "flores_prueba",
+   "lane": "prueba",
+   "col": 2,
+   "type": "external",
+   "label": "50 flores de prueba",
+   "sublabel": "2 por accesión, al azar",
+   "explanation": "Dos flores por accesión de prueba, elegidas al azar, en la primera foto de cada flor (F-33). Diez las anotan las dos personas, para medir cuánto difieren."
+  },
+  {
+   "id": "referencia",
+   "lane": "prueba",
+   "col": 3,
+   "type": "backend",
+   "label": "Referencia asistida",
+   "sublabel": "Smart Select + corrección",
+   "explanation": "Contorno y partes trazados en Roboflow con Smart Select y corregidos a mano, en sesiones separadas (F-36). Limitación declarada: no es independiente de SAM, de la misma familia que Smart Select; por eso la exactitud se mide también frente al calibrador."
+  },
+  {
+   "id": "mascara",
+   "lane": "evaluacion",
+   "col": 5,
+   "type": "database",
+   "label": "Máscara frente a referencia",
+   "sublabel": "IoU, Dice, HD95",
+   "explanation": "Acuerdo de cada método con la referencia en las 50 flores de prueba, con intervalos que remuestrean accesiones (2 000 remuestreos, semilla 2026). IoU mediano de 0,981 a 0,989 (SG-01 a SG-21)."
+  },
+  {
+   "id": "descriptor",
+   "lane": "evaluacion",
+   "col": 4,
+   "type": "database",
+   "label": "Frente al calibrador",
+   "sublabel": "descriptor · 358 flores",
+   "explanation": "Tamaño frente al calibrador, flor a flor: MAE, Bland-Altman y concordancia de Lin (F-34, F-35); color frente a la carta RHS (F-40). La calidad de la máscara no predice el error frente al calibrador (F-49; TM-65 a TM-70)."
+  }
+ ],
+ "edges": [
+  {
+   "id": "d-col-part",
+   "from": "coleccion_n",
+   "to": "particion_n",
+   "variant": "emphasis"
+  },
+  {
+   "id": "d-part-cv",
+   "from": "particion_n",
+   "to": "cv",
+   "label": "101",
+   "variant": "emphasis"
+  },
+  {
+   "id": "d-part-prueba",
+   "from": "particion_n",
+   "to": "flores_prueba",
+   "label": "25",
+   "variant": "security",
+   "role": "branch"
+  },
+  {
+   "id": "d-cv-busq",
+   "from": "cv",
+   "to": "busqueda",
+   "variant": "emphasis"
+  },
+  {
+   "id": "d-busq-fin",
+   "from": "busqueda",
+   "to": "finales",
+   "variant": "emphasis"
+  },
+  {
+   "id": "d-prueba-ref",
+   "from": "flores_prueba",
+   "to": "referencia"
+  },
+  {
+   "id": "d-fin-masc",
+   "from": "finales",
+   "to": "mascara",
+   "label": "predice",
+   "variant": "emphasis"
+  },
+  {
+   "id": "d-ref-masc",
+   "from": "referencia",
+   "to": "mascara",
+   "label": "compara"
+  },
+  {
+   "id": "d-fin-desc",
+   "from": "finales",
+   "to": "descriptor",
+   "label": "101 + 25"
+  }
+ ]
+}
