@@ -5,6 +5,8 @@ Volver a correrlo cada vez que cambien las tablas. Para no cambiar los identific
 las cifras nuevas se agregan al final de su bloque.
 """
 import json
+import sys
+sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 import subprocess
 from datetime import datetime
 from pathlib import Path
