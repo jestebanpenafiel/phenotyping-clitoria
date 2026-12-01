@@ -1,0 +1,16 @@
+cifra,valor,unidad,calculo
+ARI entre las cuatro clases y el corte del árbol de Ward de M+I+E en 4 grupos,0.9628783293321274,ARI,"4.2: tres familias, distancia de Gower"
+accesiones en el árbol,126.0,accesiones,toda la colección
+variables del árbol,40.0,variables,"12 manuales numéricas, 2 grupos RHS, 6 de imagen y 20 componentes de ResNet-50"
+contribución de la familia manual a la separación de los 4 grupos,31.942477079851493,%,descomposición de Gower; incluye los grupos RHS
+contribución de la familia de imagen,55.495592126690944,%,descomposición de Gower
+contribución de la familia ResNet-50,12.561930793457565,%,descomposición de Gower
+contribución de los grupos RHS (estandarte y ala),16.509618994904255,%,descomposición de Gower
+"contribución del color medido en la imagen (zona clara, b* del pétalo, verde amarillento y violeta claro)",49.391761223031544,%,descomposición de Gower
+"variables numéricas que, con los grupos RHS, explican el 90 % de la separación",18.0,variables,orden por contribución
+contribución de I:partes_zona_clara_clr,14.520440792119189,%,descomposición de Gower
+contribución de I:petalo_b,12.255496525784485,%,descomposición de Gower
+contribución de I:paleta_C2_clr,12.048905792253755,%,descomposición de Gower
+contribución de I:paleta_C3_clr,10.566918112874113,%,descomposición de Gower
+contribución de I:perimetro,3.5527340339300584,%,descomposición de Gower
+contribución de E:PC1,3.4748560628921754,%,descomposición de Gower

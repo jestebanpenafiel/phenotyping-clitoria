@@ -127,6 +127,12 @@ Lo que todavía no sabemos, no hemos verificado o no hemos decidido. Cada pregun
 - **Cómo se resuelve**: escribir en la guía una definición operativa de la mancha y del margen del pétalo (siguiendo la convención de A), comparar los contornos de las dos anotadoras en las flores blancas, rehacer las flores de B y medir de nuevo el techo y el acuerdo; para el artículo de CIAT.
 - **Evidencia**: notebook ``2.5-jep-partes-flor``, celdas 2.5-C03 y 2.5-C04e a C04k.
 
+### P-26 · ¿Por qué la imagen estandarizada de CIAT32209 se ve defectuosa?
+- **Pregunta**: la imagen que recibieron los encoders para CIAT32209 (IMG_0730) se ve grisácea y con bordes irregulares, pero el control de calidad de las máscaras (3.4) no la marca como defectuosa.
+- **Por qué importa**: esa imagen alimentó las características de ResNet-50, MobileNetV2 y el autoencoder del objetivo 3; si el control no la detectó, puede haber otras.
+- **Cómo se resuelve**: revisar su máscara de consenso y su imagen estandarizada; buscar otras con un criterio sobre la propia imagen (fracción de fondo gris dentro de la silueta); repetir el análisis de 4.2 sin ellas como sensibilidad.
+- **Efecto esperado**: pequeño (una accesión de 126; la estructura se sostiene con las tres familias). Detectada en 5.1-C20h, al elegir las flores de la figura P12.
+
 ## Resueltas
 
 ### P-23 · ¿Qué midió el calibrador como ancho de vaina? — resuelta 2026-11-24

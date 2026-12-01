@@ -4,6 +4,20 @@ Registro cronológico del trabajo, una entrada por sesión, la más reciente arr
 
 ---
 
+## 2026-11-30 · Notebook 5.4: cifras clave
+
+- **Generador**: seis bloques nuevos (SG, HP, TM, CR, PT, ES; 177 cifras) con el formato de ``generar_cifras_clave.py``; 367 cifras en total, sin errores ni identificadores movidos (precisión de F-21).
+- **Estructura**: ARI y contribuciones guardados en ``estructura_resumen.csv``; por familias, imagen 55,5 %, manual 31,9 % y ResNet-50 12,6 % de la separación.
+- **Siguiente**: demostración de inferencia (5.2), diapositivas, video y README.
+
+## 2026-11-30 · Notebook 5.1: figuras definitivas y tablas
+
+- **Organización**: tres destinos y dos idiomas por figura, catálogo único y copias con el nombre del marcador de Claude Design (precisión de F-26); guion en ``docs/guion_presentacion.md``.
+- **Figuras y tablas**: acuerdo de la máscara, entrenamiento de la U-Net, calibración del tamaño (distribución acumulada del error, en lugar de cajas y quintiles, que se descartaron), color frente a la carta RHS, partes y estructura (variables que explican el 90 % de la separación, flores a escala); tablas de la búsqueda del Random Forest, la rejilla de la U-Net, el costo, el error frente al calibrador, el color y las partes.
+- **Interpretación**: el tamaño manual aporta más que el de la imagen al árbol conjunto, por el diseño (peso por familia, redundancia) y porque el calibrador mide órganos que la foto no ve; la imagen reemplaza al calibrador en lo que ve, no en los órganos internos.
+- **Incidencias de Git**: el 5.3 llegó a 189 MB por las salidas (se limpiaron); el commit 991f4f3 había subido el 4.0 incompleto (completado en 41e12f9); el 5.0 y el 5.3 se guardaron con sus celdas en 3f0f8d2.
+- **Cifras**: registradas después en 5.4. **Pendiente**: diapositivas 01, 02 y 04; respaldo. P-26 abierta.
+
 ## 2026-11-30 · Notebook 5.3: animaciones de los métodos
 
 - **Animaciones**: cinco por flor (clásico, Random Forest, U-Net, aprendizaje de la U-Net y SAM), con datos reales y los modelos guardados, para tres flores (violeta azulada, blanca y púrpura), todas con el pedúnculo abajo.
