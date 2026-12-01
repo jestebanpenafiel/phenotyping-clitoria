@@ -4,6 +4,13 @@ Registro cronológico del trabajo, una entrada por sesión, la más reciente arr
 
 ---
 
+## 2026-11-30 · Notebook 5.2: demostración de inferencia
+
+- **Script**: ``scripts/medir_flor.py`` mide una flor de principio a fin desde su RAW (escala, U-Net, extremo del pedúnculo automático, largo y ancho calibrados, color del pétalo y grupo de color), con figura (pedúnculo abajo) e informe.
+- **Demostración**: CIAT32175 (IMG_0545), de prueba y típica: largo 57,7 mm (calibrador 54,0) y ancho 29,3 mm (calibrador 27,5), iguales al análisis; de 4 a 7 s en CPU.
+- **Límite**: requiere el protocolo de captura (carta y cuadro de escala).
+- **Siguiente**: aplicación de demostración en Streamlit, diapositivas (Claude Design), video, README con la declaración de uso de IA y ensayo.
+
 ## 2026-11-30 · Notebook 5.4: cifras clave
 
 - **Generador**: seis bloques nuevos (SG, HP, TM, CR, PT, ES; 177 cifras) con el formato de ``generar_cifras_clave.py``; 367 cifras en total, sin errores ni identificadores movidos (precisión de F-21).
