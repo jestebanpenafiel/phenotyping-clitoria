@@ -1,0 +1,267 @@
+{
+ "schema_version": 2,
+ "diagram_type": "workflow",
+ "meta": {
+  "title": "From photo to measurement: one flower, four methods",
+  "locale": "en",
+  "quality_profile": "showcase",
+  "feedback_links": false,
+  "output": "foto_medida_en.html",
+  "legend": {
+   "entries": {
+    "external": {
+     "label": "Input or external reference"
+    },
+    "backend": {
+     "label": "Computation step"
+    },
+    "security": {
+     "label": "Segmentation method"
+    },
+    "database": {
+     "label": "Resulting descriptor"
+    }
+   }
+  }
+ },
+ "lanes": [
+  {
+   "id": "entrada",
+   "label": "Input"
+  },
+  {
+   "id": "reglas",
+   "label": "Rules"
+  },
+  {
+   "id": "rf",
+   "label": "Random Forest"
+  },
+  {
+   "id": "unet",
+   "label": "U-Net"
+  },
+  {
+   "id": "sam",
+   "label": "SAM"
+  },
+  {
+   "id": "medida",
+   "label": "Size"
+  },
+  {
+   "id": "color",
+   "label": "Colour"
+  }
+ ],
+ "phases": [
+  {
+   "id": "captura",
+   "label": "Capture and scale",
+   "fromCol": 0,
+   "toCol": 1
+  },
+  {
+   "id": "segmentacion",
+   "label": "Segmentation",
+   "fromCol": 2,
+   "toCol": 3,
+   "variant": "emphasis"
+  },
+  {
+   "id": "descriptores",
+   "label": "Descriptors and validation",
+   "fromCol": 4,
+   "toCol": 5
+  }
+ ],
+ "mainPath": [
+  "raw",
+  "carta",
+  "unet_m",
+  "eje",
+  "largo",
+  "calibrador"
+ ],
+ "nodes": [
+  {
+   "id": "raw",
+   "lane": "entrada",
+   "col": 0,
+   "type": "external",
+   "label": "RAW photo",
+   "sublabel": "photo box, grey background",
+   "explanation": "Each flower is photographed in RAW (.CR3) with the colour chart and a 2 cm square. The RAW is decoded twice: linear, to measure colour, and sRGB, to segment (F-02). 804 flower photos from 126 accessions."
+  },
+  {
+   "id": "carta",
+   "lane": "entrada",
+   "col": 1,
+   "type": "backend",
+   "label": "Chart and square",
+   "sublabel": "scale in px/mm",
+   "explanation": "The colour chart and the 2 cm square are detected: the square gives each photo's scale in pixels per millimetre (F-05); the chart, the grey used to calibrate colour (F-09). Without the square, the photo box scale is used and the photo is flagged."
+  },
+  {
+   "id": "reglas_m",
+   "lane": "reglas",
+   "col": 2,
+   "type": "security",
+   "label": "Rules",
+   "sublabel": "background + threshold k",
+   "explanation": "No training: models the background with a colour polynomial, sweeps the threshold k from 2 to 40 and picks where the area stops falling; removes the shadow attached to the edge (F-06, F-08). Median IoU 0.981 against the reference (SG-01); 2 working days of development and 9.9 s per photo (SG-26, SG-27)."
+  },
+  {
+   "id": "rf_m",
+   "lane": "rf",
+   "col": 2,
+   "type": "security",
+   "label": "Random Forest",
+   "sublabel": "31 pixel features",
+   "explanation": "Machine learning: 31 colour, texture, edge and background-distance features per pixel; 100 trees. Hyperparameters by nested cross-validation grouped by accession: 10 of 24 combinations, the same one chosen in the 5 folds (HP-01 to HP-04). Median IoU 0.983 (SG-07); 2.0 h of training (SG-28)."
+  },
+  {
+   "id": "unet_m",
+   "lane": "unet",
+   "col": 2,
+   "type": "security",
+   "label": "U-Net",
+   "sublabel": "MobileNetV2 + decoder",
+   "explanation": "Deep learning: MobileNetV2 encoder pretrained on ImageNet and a U-shaped decoder, trained on CPU. Learning-rate and epoch grid on 20 validation accessions (HP-08, HP-09). Median IoU 0.981 (SG-13); 12.8 h of training and 2.4 s per photo (SG-31, SG-33)."
+  },
+  {
+   "id": "sam_m",
+   "lane": "sam",
+   "col": 3,
+   "type": "security",
+   "label": "SAM ViT-B",
+   "sublabel": "foundation model",
+   "explanation": "Not trained on our flowers: it segments what it is prompted with, a box and a point taken from the rules. It returns three candidates and the one with the highest estimated IoU is chosen. Median IoU 0.989, the highest (SG-19); it inherits the prompt from the classical method."
+  },
+  {
+   "id": "eje",
+   "lane": "medida",
+   "col": 4,
+   "type": "backend",
+   "label": "Anatomical axis",
+   "sublabel": "pedicel tip",
+   "explanation": "In each mask the pedicel tip is found from the branches of its skeleton, and the axis runs from that tip to the centroid (F-46). Length: extent along the axis; width: the longest chord of the standard, perpendicular to the axis."
+  },
+  {
+   "id": "largo",
+   "lane": "medida",
+   "col": 5,
+   "type": "database",
+   "label": "Length and width",
+   "sublabel": "calibrated (F-48)",
+   "explanation": "One factor per method brings the image to the caliper's definition (F-48): 1.09 for length and 0.97 for width with the U-Net (TM-13, TM-37). Median length error: 2.6 mm, 4.2 % of the flower (TM-51, TM-53)."
+  },
+  {
+   "id": "petalo",
+   "lane": "color",
+   "col": 4,
+   "type": "backend",
+   "label": "Petal colour",
+   "sublabel": "calibrated L*, a*, b*",
+   "explanation": "Colour is measured on the linear RAW, normalised by the chart's (or the background's) grey and a colour matrix (F-09). The four methods give practically the same colour: median ΔE2000 of 0.003 to 0.034 against the rules (CR-22 to CR-28)."
+  },
+  {
+   "id": "rhs",
+   "lane": "color",
+   "col": 5,
+   "type": "database",
+   "label": "Order on the RHS chart",
+   "sublabel": "L* against the number",
+   "explanation": "In the violet-blue group, the petal's lightness orders the hand-recorded RHS number: Spearman 0.69 [0.58; 0.77] in 295 flowers (CR-01 to CR-04). There is no direct conversion to RHS codes (P-05)."
+  },
+  {
+   "id": "calibrador",
+   "lane": "entrada",
+   "col": 5,
+   "type": "external",
+   "label": "Caliper",
+   "sublabel": "manual measurement",
+   "explanation": "Each flower's manual measurement, paired with its photo by capture order (F-34): 358 flowers. It is the reference independent of any segmentation, against which descriptor accuracy is measured."
+  }
+ ],
+ "edges": [
+  {
+   "id": "e-raw-carta",
+   "from": "raw",
+   "to": "carta",
+   "variant": "emphasis"
+  },
+  {
+   "id": "e-carta-reglas",
+   "from": "carta",
+   "to": "reglas_m",
+   "label": "image"
+  },
+  {
+   "id": "e-carta-rf",
+   "from": "carta",
+   "to": "rf_m"
+  },
+  {
+   "id": "e-carta-unet",
+   "from": "carta",
+   "to": "unet_m",
+   "variant": "emphasis"
+  },
+  {
+   "id": "e-reglas-sam",
+   "from": "reglas_m",
+   "to": "sam_m",
+   "label": "box + point",
+   "variant": "dashed",
+   "role": "branch"
+  },
+  {
+   "id": "e-reglas-eje",
+   "from": "reglas_m",
+   "to": "eje"
+  },
+  {
+   "id": "e-rf-eje",
+   "from": "rf_m",
+   "to": "eje"
+  },
+  {
+   "id": "e-unet-eje",
+   "from": "unet_m",
+   "to": "eje",
+   "label": "mask",
+   "variant": "emphasis"
+  },
+  {
+   "id": "e-sam-eje",
+   "from": "sam_m",
+   "to": "eje"
+  },
+  {
+   "id": "e-eje-largo",
+   "from": "eje",
+   "to": "largo",
+   "variant": "emphasis"
+  },
+  {
+   "id": "e-eje-petalo",
+   "from": "eje",
+   "to": "petalo",
+   "label": "mask"
+  },
+  {
+   "id": "e-petalo-rhs",
+   "from": "petalo",
+   "to": "rhs"
+  },
+  {
+   "id": "e-largo-cal",
+   "from": "largo",
+   "to": "calibrador",
+   "label": "error",
+   "variant": "emphasis",
+   "role": "return"
+  }
+ ]
+}

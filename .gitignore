@@ -43,3 +43,7 @@ models/
 # Muestra versionada del conjunto de datos (F-43)
 !data/muestra/
 !data/muestra/**
+
+web/cache/
+
+web/cache/

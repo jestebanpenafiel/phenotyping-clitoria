@@ -4,6 +4,17 @@ Registro cronológico del trabajo, una entrada por sesión, la más reciente arr
 
 ---
 
+## 2026-12-01 · Título del artículo y sitio web
+
+- **Título** (F-56): «Medición manual y modelos de aprendizaje automático y profundo para comprender la variación morfológica floral en la colección de *Clitoria ternatea* de la Alianza de Bioversity International y el CIAT», en español e inglés, común al artículo del curso, al de CIAT y a la aplicación.
+- **Sitio web en FastAPI** (precisión de F-43): portada con la flor en 3D por órganos, mapa de la colección, flujos de Archify y medición en vivo con los cuatro métodos; español e inglés.
+- **Pendiente**: el recorrido del video.
+
+## 2026-11-30 · Título del artículo y de la aplicación
+
+- **Título** (F-56): «Medición manual y modelos de aprendizaje automático y profundo para comprender la variación morfológica floral en la colección de *Clitoria ternatea* de la Alianza de Bioversity International y el CIAT», en español e inglés, común al artículo del curso, al de CIAT y a la aplicación.
+- **Aplicación**: sitio en FastAPI (`web/`): portada con la flor real en 3D, mapa de la colección, flujos de Archify y medición de una flor con los cuatro métodos y registro en vivo.
+
 ## 2026-11-30 · Notebook 5.2: demostración de inferencia
 
 - **Script**: ``scripts/medir_flor.py`` mide una flor de principio a fin desde su RAW (escala, U-Net, extremo del pedúnculo automático, largo y ancho calibrados, color del pétalo y grupo de color), con figura (pedúnculo abajo) e informe.

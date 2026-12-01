@@ -1,0 +1,216 @@
+{
+ "schema_version": 2,
+ "diagram_type": "workflow",
+ "meta": {
+  "title": "How we evaluate without leakage: split, tuning and validation",
+  "locale": "en",
+  "quality_profile": "showcase",
+  "feedback_links": false,
+  "output": "diseno_sin_fuga_en.html",
+  "legend": {
+   "entries": {
+    "external": {
+     "label": "Data or reference"
+    },
+    "backend": {
+     "label": "Design step"
+    },
+    "security": {
+     "label": "Leakage control"
+    },
+    "database": {
+     "label": "Evaluated result"
+    }
+   }
+  }
+ },
+ "lanes": [
+  {
+   "id": "coleccion",
+   "label": "Collection"
+  },
+  {
+   "id": "entreno",
+   "label": "101 accessions"
+  },
+  {
+   "id": "prueba",
+   "label": "25 test accessions"
+  },
+  {
+   "id": "evaluacion",
+   "label": "Evaluation"
+  }
+ ],
+ "phases": [
+  {
+   "id": "particion",
+   "label": "Split",
+   "fromCol": 0,
+   "toCol": 1
+  },
+  {
+   "id": "ajuste",
+   "label": "Leakage-free tuning",
+   "fromCol": 2,
+   "toCol": 3,
+   "variant": "emphasis"
+  },
+  {
+   "id": "evaluar",
+   "label": "Two evaluation flows",
+   "fromCol": 4,
+   "toCol": 5
+  }
+ ],
+ "mainPath": [
+  "coleccion_n",
+  "particion_n",
+  "cv",
+  "busqueda",
+  "finales",
+  "mascara"
+ ],
+ "nodes": [
+  {
+   "id": "coleccion_n",
+   "lane": "coleccion",
+   "col": 0,
+   "type": "external",
+   "label": "126 accessions",
+   "sublabel": "804 flower photos",
+   "explanation": "Genebank of the Alliance of Bioversity International and CIAT. Each accession was photographed on a single day (P-04), so accession is nested within photo day."
+  },
+  {
+   "id": "particion_n",
+   "lane": "coleccion",
+   "col": 1,
+   "type": "security",
+   "label": "Split by accession",
+   "sublabel": "by day and colour group",
+   "explanation": "All photos of an accession go to the same set, including repeated shots of a flower (F-27). It is stratified by day and colour group, with white flowers and the enlarged-wing variety in the test set (F-33). Seed 2026."
+  },
+  {
+   "id": "cv",
+   "lane": "entreno",
+   "col": 2,
+   "type": "security",
+   "label": "Cross-validation",
+   "sublabel": "5 folds by accession",
+   "explanation": "The 101 accessions form 5 folds grouped by accession and stratified by day and colour (F-37). Every learned transformation is fitted on training data only. Out-of-fold predictions give leakage-free descriptors for the 101. Those out-of-fold descriptors, together with the final models' on the 25 test accessions, are the ones compared with the caliper."
+  },
+  {
+   "id": "busqueda",
+   "lane": "entreno",
+   "col": 3,
+   "type": "backend",
+   "label": "Hyperparameters",
+   "sublabel": "nested and short grid",
+   "explanation": "Random Forest: nested search grouped within each fold, 10 of 24 combinations; the same one chosen in the 5 folds (HP-01 to HP-04). U-Net: learning-rate and epoch grid on 20 validation accessions, declared as a search limited by CPU cost (HP-08 to HP-13)."
+  },
+  {
+   "id": "finales",
+   "lane": "entreno",
+   "col": 4,
+   "type": "backend",
+   "label": "Final models",
+   "sublabel": "trained on the 101",
+   "explanation": "With the chosen hyperparameters, each method is trained on the 101 accessions and predicts the 25 test accessions, never used for training or tuning."
+  },
+  {
+   "id": "flores_prueba",
+   "lane": "prueba",
+   "col": 2,
+   "type": "external",
+   "label": "50 test flowers",
+   "sublabel": "2 per accession, at random",
+   "explanation": "Two flowers per test accession, chosen at random, on the first photo of each flower (F-33). Ten are annotated by both people, to measure how much they differ."
+  },
+  {
+   "id": "referencia",
+   "lane": "prueba",
+   "col": 3,
+   "type": "backend",
+   "label": "Assisted reference",
+   "sublabel": "Smart Select + correction",
+   "explanation": "Outline and parts traced in Roboflow with Smart Select and corrected by hand, in separate sessions (F-36). Declared limitation: it is not independent of SAM, from the same family as Smart Select; that is why accuracy is also measured against the caliper."
+  },
+  {
+   "id": "mascara",
+   "lane": "evaluacion",
+   "col": 5,
+   "type": "database",
+   "label": "Mask vs reference",
+   "sublabel": "IoU, Dice, HD95",
+   "explanation": "Agreement of each method with the reference on the 50 test flowers, with intervals that resample accessions (2,000 resamples, seed 2026). Median IoU from 0.981 to 0.989 (SG-01 to SG-21)."
+  },
+  {
+   "id": "descriptor",
+   "lane": "evaluacion",
+   "col": 4,
+   "type": "database",
+   "label": "Against the caliper",
+   "sublabel": "descriptor · 358 flowers",
+   "explanation": "Size against the caliper, flower by flower: MAE, Bland-Altman and Lin's concordance (F-34, F-35); colour against the RHS chart (F-40). Mask quality does not predict the error against the caliper (F-49; TM-65 to TM-70)."
+  }
+ ],
+ "edges": [
+  {
+   "id": "d-col-part",
+   "from": "coleccion_n",
+   "to": "particion_n",
+   "variant": "emphasis"
+  },
+  {
+   "id": "d-part-cv",
+   "from": "particion_n",
+   "to": "cv",
+   "label": "101",
+   "variant": "emphasis"
+  },
+  {
+   "id": "d-part-prueba",
+   "from": "particion_n",
+   "to": "flores_prueba",
+   "label": "25",
+   "variant": "security",
+   "role": "branch"
+  },
+  {
+   "id": "d-cv-busq",
+   "from": "cv",
+   "to": "busqueda",
+   "variant": "emphasis"
+  },
+  {
+   "id": "d-busq-fin",
+   "from": "busqueda",
+   "to": "finales",
+   "variant": "emphasis"
+  },
+  {
+   "id": "d-prueba-ref",
+   "from": "flores_prueba",
+   "to": "referencia"
+  },
+  {
+   "id": "d-fin-masc",
+   "from": "finales",
+   "to": "mascara",
+   "label": "predicts",
+   "variant": "emphasis"
+  },
+  {
+   "id": "d-ref-masc",
+   "from": "referencia",
+   "to": "mascara",
+   "label": "compares"
+  },
+  {
+   "id": "d-fin-desc",
+   "from": "finales",
+   "to": "descriptor",
+   "label": "101 + 25"
+  }
+ ]
+}

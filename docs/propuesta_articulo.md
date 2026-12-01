@@ -2,8 +2,10 @@
 
 *Acordada el 2026-11-25. Alcance y productos: F-42. Las cifras se citan por su identificador en `docs/cifras_clave.csv`.*
 
-## Título de trabajo
-*From calipers to neural networks: digital characterization of a* Clitoria ternatea *germplasm collection* (provisional).
+## Título
+Medición manual y modelos de aprendizaje automático y profundo para comprender la variación morfológica floral en la colección de *Clitoria ternatea* de la Alianza de Bioversity International y el CIAT
+
+*Manual measurement, machine learning and deep learning models to understand floral morphological variation in the* Clitoria ternatea *collection of the Alliance of Bioversity International and CIAT* (F-56)
 
 ## Pregunta
 ¿Qué método de segmentación —reglas, aprendizaje automático, aprendizaje profundo o un modelo fundacional— produce descriptores florales de tamaño y color que reproducen la caracterización manual, a qué costo computacional, y qué estructura de la colección revelan esos descriptores frente a los manuales?

@@ -1,0 +1,121 @@
+<!-- destino: web/static/index.html -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Medición manual y aprendizaje automático y profundo · Clitoria ternatea</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'><circle cx='20' cy='17' r='13' fill='%234B3FA0'/><circle cx='20' cy='19' r='5' fill='%23F4C81E'/><rect x='18.5' y='28' width='3' height='10' fill='%238FBE41'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/estilo.css">
+<script src="/static/textos.js"></script>
+</head>
+<body>
+<header class="nav" id="nav">
+  <a class="marca" href="#inicio"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="16" r="12" fill="#4B3FA0"/><ellipse cx="20" cy="19" rx="5" ry="6" fill="#F2F0E8"/><circle cx="20" cy="21" r="2.4" fill="#F4C81E"/><rect x="18.6" y="27" width="2.8" height="11" rx="1.4" fill="#8FBE41"/></svg><span>clitoria<em>·fenotipado</em></span></a>
+  <nav>
+    <a href="#inicio" data-t="nav.inicio">Inicio</a><a href="#coleccion" data-t="nav.coleccion">La colección</a><a href="#flujos" data-t="nav.flujos">Flujos</a><a href="#medir" data-t="nav.medir">Medir una flor</a><a href="/docs" target="_blank" data-t="nav.api">API</a>
+    <a class="gh" href="https://github.com/jestebanpenafiel/phenotyping-clitoria" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span data-t="nav.repo">Repositorio</span></a>
+    <button class="idioma" type="button" onclick="cambiarIdioma()" data-t="nav.idioma" data-tt="nav.idioma_t">EN</button>
+  </nav>
+</header>
+
+<section class="hero" id="inicio">
+  <div class="franja"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+  <svg class="piso" aria-hidden="true" width="100%" height="100%"><defs><pattern id="rombo" width="84" height="48" patternUnits="userSpaceOnUse"><path d="M0 24L42 0L84 24M0 24L42 48L84 24" fill="none" stroke="rgba(228,233,238,.09)" stroke-width="0.8"/></pattern></defs><rect width="100%" height="100%" fill="url(#rombo)"/></svg>
+  <div class="foco" id="foco"></div>
+  <div class="hero-malla">
+    <div class="copia">
+      <p class="ceja sube" style="animation-delay:.05s"><span class="punto"></span><span data-th="hero.ceja"></span></p>
+      <h1 class="sube" style="animation-delay:.12s" data-th="hero.titulo"></h1>
+      <p class="cuerpo sube" style="animation-delay:.2s" data-th="hero.cuerpo"></p>
+      <p class="etiqueta-hallazgo sube" style="animation-delay:.28s" data-th="hero.hallazgo"></p>
+      <div class="metricas" id="metricas"></div>
+      <div class="botones sube" style="animation-delay:.6s">
+        <a class="btn primario" href="#medir"><span data-t="hero.medir"></span> <span>→</span></a>
+        <a class="btn" href="#coleccion" data-t="hero.explorar"></a>
+        <a class="btn" href="https://github.com/jestebanpenafiel/phenotyping-clitoria" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span data-t="hero.github"></span></a>
+      </div>
+    </div>
+    <div class="escena" id="escena">
+      <div class="halo"></div>
+      <canvas id="lienzo" aria-label="Clitoria ternatea 3D"></canvas>
+      <svg class="lineas" id="lineas"></svg>
+      <div class="cargando" id="cargando" data-t="flor.cargando"></div>
+      <p class="nota-flor" id="nota-flor"></p>
+      <div class="pista"><span data-t="flor.pista"></span><button class="btn mini" id="boton" type="button"></button></div>
+    </div>
+  </div>
+</section>
+
+<section class="seccion" id="coleccion">
+  <div class="cabecera">
+    <p class="rotulo" data-t="col.rotulo"></p>
+    <h2 data-t="col.titulo"></h2>
+    <p class="sub" data-t="col.sub"></p>
+  </div>
+  <div class="cifras-mapa" id="cifras-mapa"></div>
+  <div class="barra">
+    <div class="grupo-chips" id="modos"><span class="etq-chip" data-t="col.colorear"></span></div>
+    <input class="buscar" id="buscar" type="search" data-tp="col.buscar" autocomplete="off">
+  </div>
+  <div class="mapa-malla">
+    <div class="mapa-caja">
+      <svg id="mapa" role="img"></svg>
+      <div class="leyenda" id="leyenda"></div>
+      <div class="tooltip" id="tooltip"></div>
+      <div class="zoom"><button id="zmas" type="button">+</button><button id="zmenos" type="button">−</button><button id="zcero" type="button">⟲</button></div>
+    </div>
+    <aside class="ficha" id="ficha"><div class="ficha-vacia"><span>◎</span><span data-t="col.vacia"></span></div></aside>
+  </div>
+  <div class="sin-origen"><p class="rotulo" data-t="col.sin_origen"></p><div class="grupo-chips" id="sin-origen"></div></div>
+</section>
+
+<section class="seccion" id="flujos">
+  <div class="cabecera">
+    <p class="rotulo" data-t="flu.rotulo"></p>
+    <h2 data-t="flu.titulo"></h2>
+    <p class="sub" data-t="flu.sub"></p>
+  </div>
+  <div class="grupo-chips" id="pestanas"></div>
+  <div class="marco-flujo"><iframe id="flujo" title="Archify" loading="lazy"></iframe></div>
+</section>
+
+<section class="seccion" id="medir">
+  <div class="cabecera">
+    <p class="rotulo" data-t="med.rotulo"></p>
+    <h2 data-t="med.titulo"></h2>
+    <p class="sub" data-t="med.sub"></p>
+  </div>
+  <div class="medir-malla">
+    <div class="medir-entrada">
+      <div class="estado-modelos" id="estado-modelos"><span class="luz"></span><span id="estado-texto" data-t="med.consultando"></span></div>
+      <p class="rotulo" data-t="med.prueba"></p>
+      <div class="ejemplos" id="ejemplos"></div>
+      <p class="rotulo" style="margin-top:18px" data-t="med.subir"></p>
+      <label class="soltar" id="soltar"><input type="file" id="archivo" accept=".cr3,.CR3,.jpg,.jpeg,.png" hidden>
+        <span class="icono">⬆</span><span data-t="med.soltar"></span><small id="archivo-nombre"></small></label>
+      <p class="aviso-jpg" id="aviso-jpg" hidden data-t="med.aviso_jpg"></p>
+      <button class="btn primario ancho" id="analizar" type="button" disabled><span data-t="med.analizar"></span> <span>→</span></button>
+    </div>
+    <div class="terminal" id="terminal"><div class="tt" data-t="med.term"></div><div id="lineas-term"><div class="tenue" data-t="med.esperando"></div></div><span class="cursor" id="cursor">▌</span></div>
+  </div>
+  <div id="resultado" hidden>
+    <div class="medidas" id="medidas"></div>
+    <div class="res-malla">
+      <figure class="juntas"><img id="juntas" alt=""><figcaption><span data-t="med.juntas"></span> <i style="--c:#8A93A0"></i><span data-t="med.reglas"></span> <i style="--c:#8FBE41"></i>Random Forest <i style="--c:#2A9F72"></i>U-Net <i style="--c:#0B6353"></i>SAM</figcaption></figure>
+      <div class="res-pasos"><div class="grupo-chips" id="pestanas-medir"></div><div id="panel-medir"></div></div>
+    </div>
+  </div>
+</section>
+
+<footer class="pie"><span data-th="pie.texto"></span><a href="https://github.com/jestebanpenafiel/phenotyping-clitoria" target="_blank" data-t="pie.repo"></a></footer>
+
+<script src="/static/vendor/d3.min.js"></script>
+<script src="/static/vendor/paises.js"></script>
+<script src="/static/flor3d.js"></script>
+<script src="/static/app.js"></script>
+<script src="/static/medir.js"></script>
+</body>
+</html>
